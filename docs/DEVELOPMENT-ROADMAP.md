@@ -47,7 +47,7 @@ Known acceptance limits:
 - The 97 weapon, ammunition, armor, barding, and shield weights have explicit Fantasy Companion Item UUID or barding-table references. The 108 magic-item base weights remain marked provisional because the approved catalog does not substantiate them. Verify against an authoritative source before changing values; do not infer weights from icon names.
 - Curated artwork metadata records Drive file IDs and source folders, but individual Game-icons.net author/title attribution and redistribution rights still need confirmation. Provisional images are development assets, not final release art.
 - The v0.2.0 DEV prerelease is published. In the user's Foundry world, the component initializer successfully created and validated all 268 components. Masterwork preflight then stopped before writing any masterwork documents because SWADE's `activities` field is a `SetField` while the source JSON stores it as an array.
-- A local v0.2.1-dev.1 hotfix now treats those equivalent values consistently and exercises Set-backed activities in tests. It must be published and rerun in the user's DEV world before masterwork live acceptance is claimed. The existing 268 component documents should be preserved and validated on retry.
+- The v0.2.1-dev.1 hotfix is published; it treats those equivalent values consistently and exercises Set-backed activities in tests. It must be installed and rerun in the user's DEV world before masterwork live acceptance is claimed. The existing 268 component documents should be preserved and validated on retry.
 - Native masterwork LevelDB contents and sample Item inspection remain unverified.
 
 ### v0.3.0 — Enchanted Item Library
