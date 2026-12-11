@@ -51,7 +51,10 @@ function getPack(name) {
 
 function equalValue(actual, expected) {
   if (expected === null) return actual === null || actual === undefined;
-  if (Array.isArray(expected)) return Array.isArray(actual) && actual.length === expected.length && expected.every((value, index) => equalValue(actual[index], value));
+  if (Array.isArray(expected)) {
+    const values = actual instanceof Set ? [...actual] : actual;
+    return Array.isArray(values) && values.length === expected.length && expected.every((value, index) => equalValue(values[index], value));
+  }
   if (expected && typeof expected === 'object') return actual && typeof actual === 'object' && Object.keys(expected).every(key => equalValue(actual[key], expected[key]));
   return actual === expected;
 }
@@ -116,7 +119,11 @@ export async function initializeMasterwork() {
           continue;
         }
         const source = foundry.utils.deepClone(d); const probe = new ItemClass(source, { pack:pack.collection, strict:true });
-        if (probe.invalid || differences(probe, d).length) throw fail('SchemaMismatch', { name:d.name });
+        const fields = differences(probe, d);
+        if (probe.invalid || fields.length) {
+          console.error(`${ID} | SWADE schema preflight`, { name:d.name, invalid:probe.invalid, fields, validationFailures:probe.validationFailures });
+          throw fail('SchemaMismatch', { name:d.name, detail:fields.join(', ') || 'invalid document model; see console details' });
+        }
         missing.push(source);
       }
       work.push({ pack, missing });

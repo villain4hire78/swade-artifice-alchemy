@@ -6,13 +6,13 @@ import { initializeLibrary, validateLibrary } from '../scripts/library.js';
 
 const ID = 'swade-artifice-alchemy';
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
-const manifest = read('module.json'); const packIndex = read('data/masterwork-pack-index.json'); const refs = read('data/masterwork-index.json');
+const manifest = read('module.json'); const packageMeta = read('package.json'); const packIndex = read('data/masterwork-pack-index.json'); const refs = read('data/masterwork-index.json');
 const docs = packIndex.flatMap(pack => read(pack.source)); const byKey = new Map(docs.map(doc => [doc.flags[ID].key, doc]));
 const expectedCounts = { 'masterwork-weapons':66, 'masterwork-armor-shields':31, 'masterwork-magic-items':108 };
 const artwork = read('data/masterwork-asset-map.json'); const artworkByPath = new Map(artwork.map(entry => [entry.destination, entry]));
 
 test('manifest registers masterwork packs beneath the expected folder and preserves all canonical references', () => {
-  assert.equal(manifest.version, '0.2.0'); assert.equal(manifest.compatibility.minimum, '14');
+  assert.equal(manifest.version, packageMeta.version); assert.equal(manifest.compatibility.minimum, '14');
   assert.equal(manifest.packs.length, 13); assert.equal(docs.length, 205); assert.equal(new Set(docs.map(doc => doc._id)).size, 205);
   assert.equal(Object.keys(refs).length, 205);
   const folder = manifest.packFolders[0].folders.find(entry => entry.name === 'Masterwork Items');
@@ -65,7 +65,11 @@ test('masterwork ammunition retains native SWADE gear ammunition fields', () => 
 });
 
 class MockItem {
-  constructor(data) { Object.assign(this, structuredClone(data)); this.id = this._id; }
+  constructor(data) {
+    const clone = structuredClone(data);
+    if (Array.isArray(clone.system?.activities)) clone.system.activities = new Set(clone.system.activities);
+    Object.assign(this, clone); this.id = this._id;
+  }
   getFlag(namespace, key) { return this.flags?.[namespace]?.[key]; }
   static async createDocuments(data, options) {
     assert.equal(options.keepId, true); const pack = game.packs.get(options.pack); assert.equal(pack.locked, false);

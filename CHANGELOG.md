@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1-dev.1 — SWADE schema compatibility
+- Fixed masterwork initialization preflight to compare SWADE SetField `activities` values against their JSON array sources.
+- Added regression coverage for Set-backed activity values and detailed diagnostics for any remaining SWADE schema mismatch.
+- Bumped the DEV prerelease version so Foundry can distinguish the fix from the already installed v0.2.0 build.
+
 ## 0.2.0 — DEV masterwork library
 - Registered three masterwork Item compendiums under the `Masterwork Items` folder.
 - Added strict GM-only masterwork initialization, validation, and stable UUID lookup APIs; added combined library initialization and validation.

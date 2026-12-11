@@ -10,7 +10,7 @@
     "PackMissing": "Missing or invalid Item compendium: {pack}.",
     "AlreadyRunning": "Component initialization is already running in this client.",
     "Conflict": "Existing or altered document in {pack}: {name}. No automatic overwrites are permitted. Back up and review the pack.",
-    "SchemaMismatch": "The installed SWADE schema does not preserve the expected data for {name}.",
+    "SchemaMismatch": "The installed SWADE schema does not preserve the expected data for {name}: {detail}.",
     "CreateMismatch": "Foundry did not return the expected document IDs in {pack}. Review the pack before retrying.",
     "ValidationFailed": "The component validation report contains errors.",
     "Initialized": "Created {created} components; {total} verified in the library.",

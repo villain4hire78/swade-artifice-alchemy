@@ -31,7 +31,7 @@ All compendiums are organized under **SWADE Artifice & Alchemy**, with sections 
 
 268 component Items in 10 compendiums, bundled component artwork, permanent UUIDs, initialization and validation APIs, and a prerelease workflow. The repository roadmap records prior successful live initialization and validation in Foundry 14.371 / SWADE 6.0.4.
 
-### v0.2.0 — Masterwork Item Library — current review candidate
+### v0.2.0 — Masterwork Item Library — DEV prerelease; v0.2.1-dev.1 hotfix
 
 Implemented locally on `main`:
 
@@ -46,8 +46,9 @@ Known acceptance limits:
 
 - The 97 weapon, ammunition, armor, barding, and shield weights have explicit Fantasy Companion Item UUID or barding-table references. The 108 magic-item base weights remain marked provisional because the approved catalog does not substantiate them. Verify against an authoritative source before changing values; do not infer weights from icon names.
 - Curated artwork metadata records Drive file IDs and source folders, but individual Game-icons.net author/title attribution and redistribution rights still need confirmation. Provisional images are development assets, not final release art.
-- This checkout has not yet been installed or initialized in the target Foundry world. Native LevelDB pack databases and live schema acceptance remain unverified. Do not infer live success from mock tests.
-- No v0.2.0 prerelease has been committed or published.
+- The v0.2.0 DEV prerelease is published. In the user's Foundry world, the component initializer successfully created and validated all 268 components. Masterwork preflight then stopped before writing any masterwork documents because SWADE's `activities` field is a `SetField` while the source JSON stores it as an array.
+- A local v0.2.1-dev.1 hotfix now treats those equivalent values consistently and exercises Set-backed activities in tests. It must be published and rerun in the user's DEV world before masterwork live acceptance is claimed. The existing 268 component documents should be preserved and validated on retry.
+- Native masterwork LevelDB contents and sample Item inspection remain unverified.
 
 ### v0.3.0 — Enchanted Item Library
 
@@ -100,6 +101,6 @@ Release the full 1,169-document, 47-compendium library with final artwork and ri
 - [ ] Confirm the 17 unmatched art files or replace them with approved final art.
 - [ ] Verify individual artwork attribution and distribution rights.
 - [ ] Establish authoritative weights for magic-item bases; keep unsupported values flagged provisional.
-- [ ] Install the review package into a disposable Foundry 14.371 / SWADE 6.0.4 DEV world.
-- [ ] Initialize and validate all 13 compendiums, inspect sample Items, and compile native LevelDB packs.
-- [ ] Review the finished changes and approve the commit, push, and DEV prerelease.
+- [x] Install the DEV package into Foundry 14.371 / SWADE 6.0.4 and initialize/validate the 10 component compendiums.
+- [ ] Install v0.2.1-dev.1, then initialize and validate the 3 masterwork compendiums alongside the existing components; inspect sample Items and verify native LevelDB packs.
+- [x] Review and approve the v0.2.0 implementation, commit, push, and initial DEV prerelease.
