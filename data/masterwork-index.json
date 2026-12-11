@@ -1,0 +1,1027 @@
+{
+  "base/hand-axe": {
+    "id": "13772e86e7d335ff",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.13772e86e7d335ff"
+  },
+  "base/battle-axe": {
+    "id": "df161cb391260f2c",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.df161cb391260f2c"
+  },
+  "base/great-axe": {
+    "id": "38a2c52016bd37ed",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.38a2c52016bd37ed"
+  },
+  "base/chakram": {
+    "id": "3851cf394ecb1586",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.3851cf394ecb1586"
+  },
+  "base/light-club": {
+    "id": "f2dc9a89bf12c765",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f2dc9a89bf12c765"
+  },
+  "base/heavy-club": {
+    "id": "62d1883d1a15eb63",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.62d1883d1a15eb63"
+  },
+  "base/cutlass": {
+    "id": "cf6fb760d156e019",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.cf6fb760d156e019"
+  },
+  "base/dagger-knife": {
+    "id": "9b336fc10fa4eea8",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.9b336fc10fa4eea8"
+  },
+  "base/flail": {
+    "id": "9086e2921b719161",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.9086e2921b719161"
+  },
+  "base/heavy-flail": {
+    "id": "002cd428af8616f8",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.002cd428af8616f8"
+  },
+  "base/falchion": {
+    "id": "9d560d3839827db8",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.9d560d3839827db8"
+  },
+  "base/glaive": {
+    "id": "4eda32f20664680b",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.4eda32f20664680b"
+  },
+  "base/guisarme": {
+    "id": "b622692cd4109718",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.b622692cd4109718"
+  },
+  "base/halberd": {
+    "id": "565305baf27b34a2",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.565305baf27b34a2"
+  },
+  "base/katana": {
+    "id": "a3c9fdc94f01105d",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.a3c9fdc94f01105d"
+  },
+  "base/lance": {
+    "id": "f2b7ad821d9d32a5",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f2b7ad821d9d32a5"
+  },
+  "base/light-mace": {
+    "id": "bec0e12f49b360bb",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.bec0e12f49b360bb"
+  },
+  "base/heavy-mace": {
+    "id": "5aa19eb9b2042090",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.5aa19eb9b2042090"
+  },
+  "base/mancatcher": {
+    "id": "90b5924f9813df46",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.90b5924f9813df46"
+  },
+  "base/meteor-hammer": {
+    "id": "f0d36e54be27b7d3",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f0d36e54be27b7d3"
+  },
+  "base/morningstar": {
+    "id": "5746ab2cc2e0a3f9",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.5746ab2cc2e0a3f9"
+  },
+  "base/maul": {
+    "id": "89f6979a0e9320b3",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.89f6979a0e9320b3"
+  },
+  "base/pike": {
+    "id": "8338c0dba0eb81a2",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.8338c0dba0eb81a2"
+  },
+  "base/rapier": {
+    "id": "748c6093606f5060",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.748c6093606f5060"
+  },
+  "base/ranseur": {
+    "id": "607dd94c9dd8d72f",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.607dd94c9dd8d72f"
+  },
+  "base/sap": {
+    "id": "d4abfc52361e037d",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.d4abfc52361e037d"
+  },
+  "base/scimitar": {
+    "id": "638dc38e85322bb6",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.638dc38e85322bb6"
+  },
+  "base/scythe": {
+    "id": "46f27eb7f531682a",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.46f27eb7f531682a"
+  },
+  "base/sickle": {
+    "id": "55cd3a773d5c8c50",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.55cd3a773d5c8c50"
+  },
+  "base/short-spear-javelin": {
+    "id": "e2262277619adefa",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.e2262277619adefa"
+  },
+  "base/spear": {
+    "id": "c28b2901a51140d7",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.c28b2901a51140d7"
+  },
+  "base/spiked-chain": {
+    "id": "2081f2d988faf004",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.2081f2d988faf004"
+  },
+  "base/spiked-gauntlet": {
+    "id": "bf8a243df5e1cff0",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.bf8a243df5e1cff0"
+  },
+  "base/quarterstaff": {
+    "id": "7f29e10b02acd107",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.7f29e10b02acd107"
+  },
+  "base/bastard-sword": {
+    "id": "1bd75a4ad2b6b285",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.1bd75a4ad2b6b285"
+  },
+  "base/great-sword": {
+    "id": "7b393afb1580b4c8",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.7b393afb1580b4c8"
+  },
+  "base/hook-sword": {
+    "id": "b3b4c1955ae44c09",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.b3b4c1955ae44c09"
+  },
+  "base/long-sword": {
+    "id": "dcadddbad7f64056",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.dcadddbad7f64056"
+  },
+  "base/short-sword": {
+    "id": "dd45e5df9ae7cd18",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.dd45e5df9ae7cd18"
+  },
+  "base/trident": {
+    "id": "f7f6243f60604a7a",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f7f6243f60604a7a"
+  },
+  "base/warhammer": {
+    "id": "c69111c205572646",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.c69111c205572646"
+  },
+  "base/whip": {
+    "id": "1f05727f0b61b137",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.1f05727f0b61b137"
+  },
+  "base/bolas": {
+    "id": "4bc9cb2255223f18",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.4bc9cb2255223f18"
+  },
+  "base/blowgun": {
+    "id": "eeff03a47c00994c",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.eeff03a47c00994c"
+  },
+  "base/short-bow": {
+    "id": "18b3c2733749d216",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.18b3c2733749d216"
+  },
+  "base/long-bow": {
+    "id": "f266b08885c04d96",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f266b08885c04d96"
+  },
+  "base/composite-bow": {
+    "id": "01aa223d2d074ce6",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.01aa223d2d074ce6"
+  },
+  "base/hand-crossbow": {
+    "id": "5c476b8ebdcdb015",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.5c476b8ebdcdb015"
+  },
+  "base/repeating-hand-crossbow": {
+    "id": "acf60e137df16d02",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.acf60e137df16d02"
+  },
+  "base/light-crossbow": {
+    "id": "a9d4eac1079140de",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.a9d4eac1079140de"
+  },
+  "base/repeating-light-crossbow": {
+    "id": "cec8cdaf96bc8118",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.cec8cdaf96bc8118"
+  },
+  "base/heavy-crossbow": {
+    "id": "f9f34fda83632ea7",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f9f34fda83632ea7"
+  },
+  "base/repeating-heavy-crossbow": {
+    "id": "b70189ae6347cf73",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.b70189ae6347cf73"
+  },
+  "base/weighted-net": {
+    "id": "23183612a597e5e9",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.23183612a597e5e9"
+  },
+  "base/shuriken": {
+    "id": "c250d0a31783da6f",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.c250d0a31783da6f"
+  },
+  "base/sling": {
+    "id": "d2896c385cf6c1eb",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.d2896c385cf6c1eb"
+  },
+  "base/blunderbuss": {
+    "id": "eba893553394b0c1",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.eba893553394b0c1"
+  },
+  "base/flintlock-pistol": {
+    "id": "5131a3e8e8b5d8f6",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.5131a3e8e8b5d8f6"
+  },
+  "base/musket": {
+    "id": "b888089180d0b402",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.b888089180d0b402"
+  },
+  "base/arrow": {
+    "id": "b4647794e0d2880f",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.b4647794e0d2880f"
+  },
+  "base/bolt": {
+    "id": "57ed3f6e6320d265",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.57ed3f6e6320d265"
+  },
+  "base/dart": {
+    "id": "908dc951ed3cf150",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.908dc951ed3cf150"
+  },
+  "base/flammable-arrow": {
+    "id": "d88b12cba55e62bb",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.d88b12cba55e62bb"
+  },
+  "base/flammable-bolt": {
+    "id": "e470ab4a0f07e690",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.e470ab4a0f07e690"
+  },
+  "base/black-powder-shot": {
+    "id": "e058bbdb1ef82be5",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.e058bbdb1ef82be5"
+  },
+  "base/sling-stone": {
+    "id": "f9f5e98797c70130",
+    "pack": "masterwork-weapons",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-weapons.Item.f9f5e98797c70130"
+  },
+  "base/cloth-hooded-cloak": {
+    "id": "52440dc263971b7a",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.52440dc263971b7a"
+  },
+  "base/cloth-leggings": {
+    "id": "66637e2d5a3a8ba7",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.66637e2d5a3a8ba7"
+  },
+  "base/cloth-tunic": {
+    "id": "409acaa96bb5fd21",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.409acaa96bb5fd21"
+  },
+  "base/armored-robe-with-hooded-cloak": {
+    "id": "8bdbef4794b461a3",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.8bdbef4794b461a3"
+  },
+  "base/leather-tunic-or-jacket": {
+    "id": "1a5362b7f49014be",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.1a5362b7f49014be"
+  },
+  "base/leather-leggings": {
+    "id": "405610f34b79656c",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.405610f34b79656c"
+  },
+  "base/leather-or-natural-cap": {
+    "id": "e1af9505903ff103",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.e1af9505903ff103"
+  },
+  "base/natural-shirt": {
+    "id": "cea78609fa19fd79",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.cea78609fa19fd79"
+  },
+  "base/natural-leggings": {
+    "id": "4d51df3ed5976985",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.4d51df3ed5976985"
+  },
+  "base/chain-shirt": {
+    "id": "210973dd6c8b4749",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.210973dd6c8b4749"
+  },
+  "base/chain-leggings": {
+    "id": "d9623246f79dc8e3",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.d9623246f79dc8e3"
+  },
+  "base/chain-hood-or-pot-helm": {
+    "id": "6fed403a85d615b4",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.6fed403a85d615b4"
+  },
+  "base/bronze-corselet": {
+    "id": "e6ff4fbc700b0991",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.e6ff4fbc700b0991"
+  },
+  "base/bronze-greaves": {
+    "id": "35c734263ca6c026",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.35c734263ca6c026"
+  },
+  "base/bronze-vambraces": {
+    "id": "3aa6c74eec49ebd9",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.3aa6c74eec49ebd9"
+  },
+  "base/bronze-helmet": {
+    "id": "6e1bcf6c132386d9",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.6e1bcf6c132386d9"
+  },
+  "base/breastplate": {
+    "id": "a26fd1a59a115f84",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.a26fd1a59a115f84"
+  },
+  "base/plate-greaves": {
+    "id": "cd7ce10f3fd85bf0",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.cd7ce10f3fd85bf0"
+  },
+  "base/plate-vambraces-or-gauntlets": {
+    "id": "a56c813f643793a1",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.a56c813f643793a1"
+  },
+  "base/heavy-helm": {
+    "id": "4eca18b7df718c56",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.4eca18b7df718c56"
+  },
+  "base/enclosed-heavy-helm": {
+    "id": "af154bea5487dff4",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.af154bea5487dff4"
+  },
+  "base/padded-barding": {
+    "id": "9e1de4d8e4375578",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.9e1de4d8e4375578"
+  },
+  "base/leather-barding": {
+    "id": "63694dddc3c3afb4",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.63694dddc3c3afb4"
+  },
+  "base/chain-or-scale-barding": {
+    "id": "607a9d8c2e120d86",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.607a9d8c2e120d86"
+  },
+  "base/bronze-barding": {
+    "id": "07e8239531ad7a36",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.07e8239531ad7a36"
+  },
+  "base/plate-barding": {
+    "id": "3a935edb99190d62",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.3a935edb99190d62"
+  },
+  "base/buckler-targ": {
+    "id": "4223ed058a8b3470",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.4223ed058a8b3470"
+  },
+  "base/round-shield": {
+    "id": "289eb66603f1cf67",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.289eb66603f1cf67"
+  },
+  "base/kite-shield": {
+    "id": "5de5b6dad3890ded",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.5de5b6dad3890ded"
+  },
+  "base/tower-shield": {
+    "id": "f97c9591872b31b6",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.f97c9591872b31b6"
+  },
+  "base/pavise": {
+    "id": "148567561b517ca5",
+    "pack": "masterwork-armor-shields",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-armor-shields.Item.148567561b517ca5"
+  },
+  "base/ring": {
+    "id": "ac0e945761102906",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.ac0e945761102906"
+  },
+  "base/diamond-ring": {
+    "id": "56a90d4adf221fc6",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.56a90d4adf221fc6"
+  },
+  "base/big-diamond-ring": {
+    "id": "95533630923da8da",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.95533630923da8da"
+  },
+  "base/engagement-ring": {
+    "id": "1fa8980f7d18353e",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.1fa8980f7d18353e"
+  },
+  "base/globe-ring": {
+    "id": "223db64dcbbc01ae",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.223db64dcbbc01ae"
+  },
+  "base/skull-ring": {
+    "id": "e88619cf226186df",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e88619cf226186df"
+  },
+  "base/skull-signet": {
+    "id": "e6ae8dcecfedcc6a",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e6ae8dcecfedcc6a"
+  },
+  "base/cloud-ring": {
+    "id": "6bdd79c2058317be",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.6bdd79c2058317be"
+  },
+  "base/fire-ring": {
+    "id": "5c271b1546d6cc5f",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.5c271b1546d6cc5f"
+  },
+  "base/frozen-ring": {
+    "id": "22612e0a2721c0cd",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.22612e0a2721c0cd"
+  },
+  "base/swirl-ring": {
+    "id": "867454612b6fd354",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.867454612b6fd354"
+  },
+  "base/power-ring": {
+    "id": "412ace2b862e1769",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.412ace2b862e1769"
+  },
+  "base/linked-rings": {
+    "id": "05b8ab312dc4679f",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.05b8ab312dc4679f"
+  },
+  "base/transportation-rings": {
+    "id": "307936046f00ec35",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.307936046f00ec35"
+  },
+  "base/heart-necklace": {
+    "id": "7aeb5cbc8de5409d",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.7aeb5cbc8de5409d"
+  },
+  "base/pearl-necklace": {
+    "id": "9427cf0bb635692c",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.9427cf0bb635692c"
+  },
+  "base/emerald-necklace": {
+    "id": "928b4c85d8471e6c",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.928b4c85d8471e6c"
+  },
+  "base/gem-necklace": {
+    "id": "bd4c97c27eeec1f3",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.bd4c97c27eeec1f3"
+  },
+  "base/double-necklace": {
+    "id": "274d7bac0d23ce3a",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.274d7bac0d23ce3a"
+  },
+  "base/intricate-necklace": {
+    "id": "552c92d253f509a0",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.552c92d253f509a0"
+  },
+  "base/feather-necklace": {
+    "id": "cf85e88221556607",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.cf85e88221556607"
+  },
+  "base/primitive-necklace": {
+    "id": "a0d63527c727dc45",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.a0d63527c727dc45"
+  },
+  "base/necklace": {
+    "id": "5a36026916143093",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.5a36026916143093"
+  },
+  "base/gem-chain": {
+    "id": "ed3653ebd46ad07d",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.ed3653ebd46ad07d"
+  },
+  "base/gem-pendant": {
+    "id": "99fd6ed23f26e305",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.99fd6ed23f26e305"
+  },
+  "base/tribal-pendant": {
+    "id": "85a75d2bfc0c21a3",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.85a75d2bfc0c21a3"
+  },
+  "base/pendant-key": {
+    "id": "5c591054db0d84ad",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.5c591054db0d84ad"
+  },
+  "base/earrings": {
+    "id": "9677becc08320b21",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.9677becc08320b21"
+  },
+  "base/crystal-earrings": {
+    "id": "adfa6af1318414a8",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.adfa6af1318414a8"
+  },
+  "base/heart-earrings": {
+    "id": "0f7132cf05aad714",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.0f7132cf05aad714"
+  },
+  "base/drop-earrings": {
+    "id": "9acfc398d2ce04d4",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.9acfc398d2ce04d4"
+  },
+  "base/pearl-earring": {
+    "id": "03bfe8ffb33afc7a",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.03bfe8ffb33afc7a"
+  },
+  "base/jewel-crown": {
+    "id": "d7786c9b378c8650",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.d7786c9b378c8650"
+  },
+  "base/tiara": {
+    "id": "f4b03cec6b8992f6",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.f4b03cec6b8992f6"
+  },
+  "base/robe": {
+    "id": "92ab40552c0cda94",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.92ab40552c0cda94"
+  },
+  "base/cloak": {
+    "id": "cd1d4b6a6e387843",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.cd1d4b6a6e387843"
+  },
+  "base/wing-cloak": {
+    "id": "a92fd531ffda8828",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.a92fd531ffda8828"
+  },
+  "base/magic-hat": {
+    "id": "c1073fc266023cc9",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.c1073fc266023cc9"
+  },
+  "base/pointy-hat": {
+    "id": "81bb62a16874686d",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.81bb62a16874686d"
+  },
+  "base/warlock-hood": {
+    "id": "996b702875d299f8",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.996b702875d299f8"
+  },
+  "base/boots": {
+    "id": "759598ccdd2c735b",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.759598ccdd2c735b"
+  },
+  "base/gloves": {
+    "id": "ed8e314590146928",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.ed8e314590146928"
+  },
+  "base/crystal-wand": {
+    "id": "e28e9139372331ec",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e28e9139372331ec"
+  },
+  "base/lunar-wand": {
+    "id": "9d336df710dbf883",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.9d336df710dbf883"
+  },
+  "base/orb-wand": {
+    "id": "5ef2b37134b37bc0",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.5ef2b37134b37bc0"
+  },
+  "base/fairy-wand": {
+    "id": "d1a6baae3dab3817",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.d1a6baae3dab3817"
+  },
+  "base/wizard-staff": {
+    "id": "e2ab57d94065f46b",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e2ab57d94065f46b"
+  },
+  "base/crescent-staff": {
+    "id": "c19b04d3adccab65",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.c19b04d3adccab65"
+  },
+  "base/skull-staff": {
+    "id": "b30afce7fb1b06fd",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.b30afce7fb1b06fd"
+  },
+  "base/winged-scepter": {
+    "id": "2c1b4884c9763b08",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.2c1b4884c9763b08"
+  },
+  "base/concentration-orb": {
+    "id": "c16538bd5b8ea55a",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.c16538bd5b8ea55a"
+  },
+  "base/dragon-orb": {
+    "id": "0e78ab9c8a2a70b0",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.0e78ab9c8a2a70b0"
+  },
+  "base/frozen-orb": {
+    "id": "26cc1d23bfe78e5a",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.26cc1d23bfe78e5a"
+  },
+  "base/orb-direction": {
+    "id": "983761bf7635f1ca",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.983761bf7635f1ca"
+  },
+  "base/triorb": {
+    "id": "4ee2b0745ae608f1",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.4ee2b0745ae608f1"
+  },
+  "base/double-ringed-orb": {
+    "id": "b8014ffe2e6980e7",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.b8014ffe2e6980e7"
+  },
+  "base/extraction-orb": {
+    "id": "42bea69f8038a54d",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.42bea69f8038a54d"
+  },
+  "base/unstable-orb": {
+    "id": "8fba0c2b60d32dd6",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.8fba0c2b60d32dd6"
+  },
+  "base/smoking-orb": {
+    "id": "c80d4f17d1a910fb",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.c80d4f17d1a910fb"
+  },
+  "base/crystal-ball": {
+    "id": "ea0d2a2e4a4c23f2",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.ea0d2a2e4a4c23f2"
+  },
+  "base/crystal-eye": {
+    "id": "e99d82000ac85f99",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e99d82000ac85f99"
+  },
+  "base/crystal-cluster": {
+    "id": "ac33164e9c0dcdea",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.ac33164e9c0dcdea"
+  },
+  "base/crystal-growth": {
+    "id": "69e81b1177913356",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.69e81b1177913356"
+  },
+  "base/crystal-bars": {
+    "id": "7ea17fc80ac46547",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.7ea17fc80ac46547"
+  },
+  "base/crystal-shine": {
+    "id": "61392019f04797c0",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.61392019f04797c0"
+  },
+  "base/floating-crystal": {
+    "id": "153cbddb22860e57",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.153cbddb22860e57"
+  },
+  "base/fire-gem": {
+    "id": "43c06bc77410713c",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.43c06bc77410713c"
+  },
+  "base/gems": {
+    "id": "bfb5c4473a07fe84",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.bfb5c4473a07fe84"
+  },
+  "base/glowing-artifact": {
+    "id": "5f2231143bb685be",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.5f2231143bb685be"
+  },
+  "base/mirror-mirror": {
+    "id": "7400aef32c2310fc",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.7400aef32c2310fc"
+  },
+  "base/shinto-shrine-mirror": {
+    "id": "e124c1792db94620",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e124c1792db94620"
+  },
+  "base/compass": {
+    "id": "36f4894e70670bb4",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.36f4894e70670bb4"
+  },
+  "base/astrolabe": {
+    "id": "af3a71ccdaadf262",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.af3a71ccdaadf262"
+  },
+  "base/magic-broom": {
+    "id": "d3695ffbcf39bd89",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.d3695ffbcf39bd89"
+  },
+  "base/magic-lamp": {
+    "id": "463ae0c75e65faad",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.463ae0c75e65faad"
+  },
+  "base/magic-satchel-holding": {
+    "id": "b312a4e69e82ba58",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.b312a4e69e82ba58"
+  },
+  "base/voodoo-doll": {
+    "id": "e3d8b172a4a12a44",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e3d8b172a4a12a44"
+  },
+  "base/holy-symbol": {
+    "id": "f0b6f7635b0c1768",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.f0b6f7635b0c1768"
+  },
+  "base/holy-grail": {
+    "id": "1275fc67e8998b5d",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.1275fc67e8998b5d"
+  },
+  "base/jeweled-chalice": {
+    "id": "20ba08fc65904f74",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.20ba08fc65904f74"
+  },
+  "base/pentacle": {
+    "id": "3ba13167b70a0c34",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.3ba13167b70a0c34"
+  },
+  "base/pentagram-rose": {
+    "id": "fc7731ff58c258b4",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.fc7731ff58c258b4"
+  },
+  "base/moon-orbit": {
+    "id": "25c35c0e56a76e88",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.25c35c0e56a76e88"
+  },
+  "base/rune-stone": {
+    "id": "c0aeae4cc058647c",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.c0aeae4cc058647c"
+  },
+  "base/heart-key": {
+    "id": "a250e882c94243e6",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.a250e882c94243e6"
+  },
+  "base/skull-in-jar": {
+    "id": "7f9b8aee360e87eb",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.7f9b8aee360e87eb"
+  },
+  "base/cauldron": {
+    "id": "8e123085133b37d9",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.8e123085133b37d9"
+  },
+  "base/black-book": {
+    "id": "72db6068e001d0d9",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.72db6068e001d0d9"
+  },
+  "base/white-book": {
+    "id": "f14d12b1261ff065",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.f14d12b1261ff065"
+  },
+  "base/secret-book": {
+    "id": "69ddcdb5ef055351",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.69ddcdb5ef055351"
+  },
+  "base/evil-book": {
+    "id": "8f181f37f2162a0f",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.8f181f37f2162a0f"
+  },
+  "base/open-book": {
+    "id": "f8141fc296acb232",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.f8141fc296acb232"
+  },
+  "base/book-aura": {
+    "id": "e53adcee8af51db7",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.e53adcee8af51db7"
+  },
+  "base/book-storm": {
+    "id": "030d263e52a35760",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.030d263e52a35760"
+  },
+  "base/burning-book": {
+    "id": "0779c3af8d030e6e",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.0779c3af8d030e6e"
+  },
+  "base/book-cover": {
+    "id": "1a5124fe5e78b8c0",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.1a5124fe5e78b8c0"
+  },
+  "base/spell-book": {
+    "id": "8209defb214edaf6",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.8209defb214edaf6"
+  },
+  "base/ring-box": {
+    "id": "7b538b322b40d701",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.7b538b322b40d701"
+  },
+  "base/bracers": {
+    "id": "b6c070ecd93b4777",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.b6c070ecd93b4777"
+  },
+  "base/torc": {
+    "id": "23cc8eabeae7b3c1",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.23cc8eabeae7b3c1"
+  },
+  "base/goggles": {
+    "id": "244600603de1b29b",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.244600603de1b29b"
+  },
+  "base/badge": {
+    "id": "f969c0f8df9f19fd",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.f969c0f8df9f19fd"
+  },
+  "base/belt": {
+    "id": "14ab43c48a6b04ee",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.14ab43c48a6b04ee"
+  },
+  "base/carpet": {
+    "id": "9c4c47dea8f58e47",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.9c4c47dea8f58e47"
+  },
+  "base/musical-instrument": {
+    "id": "ba771270743df36d",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.ba771270743df36d"
+  },
+  "base/rod": {
+    "id": "397016a588dcb479",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.397016a588dcb479"
+  },
+  "base/lantern": {
+    "id": "cf514347e494dc66",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.cf514347e494dc66"
+  },
+  "base/dice-bag": {
+    "id": "92de401e05864226",
+    "pack": "masterwork-magic-items",
+    "uuid": "Compendium.swade-artifice-alchemy.masterwork-magic-items.Item.92de401e05864226"
+  }
+}

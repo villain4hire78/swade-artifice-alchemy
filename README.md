@@ -94,3 +94,14 @@ This address is not live until a prerelease has been published and its workflow 
 ### Compendium organization
 
 All module packs are grouped under **SWADE Artifice & Alchemy** in the Compendium sidebar, with the initial ten packs in **Crafting Components**. Future masterwork, finished item and recipe packs will use subfolders under the same root. Foundry initializes manifest pack folders once per world; existing worlds may need a manual folder rename.
+
+
+## v0.2.0 draft — masterwork artwork integration
+
+This repository snapshot includes draft masterwork document sources and bundled **provisional** artwork for the 205 approved masterwork base items:
+
+- 66 masterwork weapons and ammunition
+- 31 masterwork armor, barding, and shields
+- 108 masterwork magic item bases
+
+The masterwork icons are development placeholders generated locally and bundled at their final module paths so that document image references can be validated now. They are not the final curated Game-icons.net masterwork set.

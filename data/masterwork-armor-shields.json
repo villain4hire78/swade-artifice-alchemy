@@ -1,0 +1,1403 @@
+[
+  {
+    "_id": "52440dc263971b7a",
+    "name": "Masterwork Cloth Hooded Cloak",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/cloak_hood_armor.png",
+    "system": {
+      "armor": 1,
+      "minStr": "d4",
+      "locations": {
+        "arms": false,
+        "head": true,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 5,
+      "equippable": true,
+      "price": 155.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-cloth-hooded-cloak",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cloth-hooded-cloak",
+        "form": "Armor",
+        "normalPriceGp": 5.0,
+        "priceGp": 155.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0002",
+        "originalMinStr": "d4",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/cloak_hood_armor.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "66637e2d5a3a8ba7",
+    "name": "Masterwork Cloth Leggings",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/leggings.png",
+    "system": {
+      "armor": 1,
+      "minStr": "d4",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": true,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 5,
+      "equippable": true,
+      "price": 155.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-cloth-leggings",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cloth-leggings",
+        "form": "Armor",
+        "normalPriceGp": 5.0,
+        "priceGp": 155.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0003",
+        "originalMinStr": "d4",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/leggings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "409acaa96bb5fd21",
+    "name": "Masterwork Cloth Tunic",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/tunic_cloth_armor.png",
+    "system": {
+      "armor": 1,
+      "minStr": "d4",
+      "locations": {
+        "arms": true,
+        "head": false,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 5,
+      "equippable": true,
+      "price": 160.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-cloth-tunic",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cloth-tunic",
+        "form": "Armor",
+        "normalPriceGp": 10.0,
+        "priceGp": 160.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0004",
+        "originalMinStr": "d4",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/tunic_cloth_armor.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "8bdbef4794b461a3",
+    "name": "Masterwork Armored Robe with Hooded Cloak",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/cloak_hood_armor.png",
+    "system": {
+      "armor": 1,
+      "minStr": "d4",
+      "locations": {
+        "arms": true,
+        "head": true,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 8,
+      "equippable": true,
+      "price": 160.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-armored-robe-with-hooded-cloak",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/armored-robe-with-hooded-cloak",
+        "form": "Armor",
+        "normalPriceGp": 10.0,
+        "priceGp": 160.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0005",
+        "originalMinStr": "d4",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/cloak_hood_armor.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "1a5362b7f49014be",
+    "name": "Masterwork Leather Tunic or Jacket",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/leather_tunic_jacket.png",
+    "system": {
+      "armor": 2,
+      "minStr": "d4",
+      "locations": {
+        "arms": true,
+        "head": false,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 11,
+      "equippable": true,
+      "price": 170.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-leather-tunic-or-jacket",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/leather-tunic-or-jacket",
+        "form": "Armor",
+        "normalPriceGp": 20.0,
+        "priceGp": 170.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0006",
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/leather_tunic_jacket.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "405610f34b79656c",
+    "name": "Masterwork Leather Leggings",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/leggings.png",
+    "system": {
+      "armor": 2,
+      "minStr": "d4",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": true,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 8,
+      "equippable": true,
+      "price": 170.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-leather-leggings",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/leather-leggings",
+        "form": "Armor",
+        "normalPriceGp": 20.0,
+        "priceGp": 170.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0007",
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/leggings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e1af9505903ff103",
+    "name": "Masterwork Leather or Natural Cap",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/cap_helmet.png",
+    "system": {
+      "armor": 2,
+      "minStr": "d4",
+      "locations": {
+        "arms": false,
+        "head": true,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 1,
+      "equippable": true,
+      "price": 160.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-leather-or-natural-cap",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/leather-or-natural-cap",
+        "form": "Armor",
+        "normalPriceGp": 10.0,
+        "priceGp": 160.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0008",
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/cap_helmet.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cea78609fa19fd79",
+    "name": "Masterwork Natural Shirt",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/natural_shirt.png",
+    "system": {
+      "armor": 2,
+      "minStr": "d4",
+      "locations": {
+        "arms": true,
+        "head": false,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 10,
+      "equippable": true,
+      "price": 170.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-natural-shirt",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/natural-shirt",
+        "form": "Armor",
+        "normalPriceGp": 20.0,
+        "priceGp": 170.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0009",
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/natural_shirt.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "4d51df3ed5976985",
+    "name": "Masterwork Natural Leggings",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/leggings.png",
+    "system": {
+      "armor": 2,
+      "minStr": "d4",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": true,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 7,
+      "equippable": true,
+      "price": 170.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-natural-leggings",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/natural-leggings",
+        "form": "Armor",
+        "normalPriceGp": 20.0,
+        "priceGp": 170.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0010",
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/leggings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "210973dd6c8b4749",
+    "name": "Masterwork Chain Shirt",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/chain_shirt.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": true,
+        "head": false,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 22,
+      "equippable": true,
+      "price": 250.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-chain-shirt",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/chain-shirt",
+        "form": "Armor",
+        "normalPriceGp": 100.0,
+        "priceGp": 250.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0011",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/chain_shirt.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d9623246f79dc8e3",
+    "name": "Masterwork Chain Leggings",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/leggings.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": true,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 10,
+      "equippable": true,
+      "price": 250.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-chain-leggings",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/chain-leggings",
+        "form": "Armor",
+        "normalPriceGp": 100.0,
+        "priceGp": 250.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0012",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/leggings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "6fed403a85d615b4",
+    "name": "Masterwork Chain Hood or Pot Helm",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/chain_hood_pot_helm.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": false,
+        "head": true,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 3,
+      "equippable": true,
+      "price": 200.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-chain-hood-or-pot-helm",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/chain-hood-or-pot-helm",
+        "form": "Armor",
+        "normalPriceGp": 50.0,
+        "priceGp": 200.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0013",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/chain_hood_pot_helm.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e6ff4fbc700b0991",
+    "name": "Masterwork Bronze Corselet",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/breastplate.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 13,
+      "equippable": true,
+      "price": 350.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-bronze-corselet",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bronze-corselet",
+        "form": "Armor",
+        "normalPriceGp": 200.0,
+        "priceGp": 350.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0014",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/breastplate.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "35c734263ca6c026",
+    "name": "Masterwork Bronze Greaves",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/greaves.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": true,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 6,
+      "equippable": true,
+      "price": 350.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-bronze-greaves",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bronze-greaves",
+        "form": "Armor",
+        "normalPriceGp": 200.0,
+        "priceGp": 350.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0015",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/greaves.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "3aa6c74eec49ebd9",
+    "name": "Masterwork Bronze Vambraces",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/vambraces.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": true,
+        "head": false,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 5,
+      "equippable": true,
+      "price": 250.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-bronze-vambraces",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bronze-vambraces",
+        "form": "Armor",
+        "normalPriceGp": 100.0,
+        "priceGp": 250.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0016",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/vambraces.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "6e1bcf6c132386d9",
+    "name": "Masterwork Bronze Helmet",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/cap_helmet.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d6",
+      "locations": {
+        "arms": false,
+        "head": true,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 6,
+      "equippable": true,
+      "price": 270.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-bronze-helmet",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bronze-helmet",
+        "form": "Armor",
+        "normalPriceGp": 120.0,
+        "priceGp": 270.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0017",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/cap_helmet.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a26fd1a59a115f84",
+    "name": "Masterwork Breastplate",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/breastplate.png",
+    "system": {
+      "armor": 4,
+      "minStr": "d8",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": false,
+        "torso": true
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 30,
+      "equippable": true,
+      "price": 650.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-breastplate",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/breastplate",
+        "form": "Armor",
+        "normalPriceGp": 500.0,
+        "priceGp": 650.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0018",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/breastplate.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cd7ce10f3fd85bf0",
+    "name": "Masterwork Plate Greaves",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/greaves.png",
+    "system": {
+      "armor": 4,
+      "minStr": "d8",
+      "locations": {
+        "arms": false,
+        "head": false,
+        "legs": true,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 10,
+      "equippable": true,
+      "price": 650.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-plate-greaves",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/plate-greaves",
+        "form": "Armor",
+        "normalPriceGp": 500.0,
+        "priceGp": 650.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0019",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/greaves.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a56c813f643793a1",
+    "name": "Masterwork Plate Vambraces or Gauntlets",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/vambraces.png",
+    "system": {
+      "armor": 4,
+      "minStr": "d8",
+      "locations": {
+        "arms": true,
+        "head": false,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 10,
+      "equippable": true,
+      "price": 400.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-plate-vambraces-or-gauntlets",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/plate-vambraces-or-gauntlets",
+        "form": "Armor",
+        "normalPriceGp": 250.0,
+        "priceGp": 400.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.A8eEjsQujF3o2220",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/vambraces.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "4eca18b7df718c56",
+    "name": "Masterwork Heavy Helm",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/heavy_helm.png",
+    "system": {
+      "armor": 4,
+      "minStr": "d8",
+      "locations": {
+        "arms": false,
+        "head": true,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 4,
+      "equippable": true,
+      "price": 400.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-heavy-helm",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heavy-helm",
+        "form": "Armor",
+        "normalPriceGp": 250.0,
+        "priceGp": 400.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0021",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/heavy_helm.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "af154bea5487dff4",
+    "name": "Masterwork Enclosed Heavy Helm",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/heavy_helm_enclosed.png",
+    "system": {
+      "armor": 4,
+      "minStr": "d8",
+      "locations": {
+        "arms": false,
+        "head": true,
+        "legs": false,
+        "torso": false
+      },
+      "toughness": 0,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "weight": 8,
+      "equippable": true,
+      "price": 450,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-enclosed-heavy-helm",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/enclosed-heavy-helm",
+        "form": "Armor",
+        "normalPriceGp": 300,
+        "priceGp": 450,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.P8eEjsQujF3o0022",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/heavy_helm_enclosed.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9e1de4d8e4375578",
+    "name": "Masterwork Padded Barding",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/barding_cloth.png",
+    "system": {
+      "armor": 1,
+      "minStr": "d4",
+      "weight": 30,
+      "locations": {
+        "head": true,
+        "torso": true,
+        "arms": true,
+        "legs": true
+      },
+      "equippable": true,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "toughness": 0,
+      "price": 250.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-padded-barding",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p><p>For a Size 2 mount. Adjust mundane weight and cost by 10% per Size difference. Coverage is provisionally all locations; confirm with GM.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/padded-barding",
+        "form": "Armor",
+        "normalPriceGp": 100.0,
+        "priceGp": 250.0,
+        "sourceReference": "Fantasy Companion p.55 barding table",
+        "barding": true,
+        "referenceMountSize": 2,
+        "sizeWeightCostPercent": 10,
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/barding_cloth.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "63694dddc3c3afb4",
+    "name": "Masterwork Leather Barding",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/barding_leather.png",
+    "system": {
+      "armor": 2,
+      "minStr": "d6",
+      "weight": 50,
+      "locations": {
+        "head": true,
+        "torso": true,
+        "arms": true,
+        "legs": true
+      },
+      "equippable": true,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "toughness": 0,
+      "price": 450.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-leather-barding",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p><p>For a Size 2 mount. Adjust mundane weight and cost by 10% per Size difference. Coverage is provisionally all locations; confirm with GM.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/leather-barding",
+        "form": "Armor",
+        "normalPriceGp": 300.0,
+        "priceGp": 450.0,
+        "sourceReference": "Fantasy Companion p.55 barding table",
+        "barding": true,
+        "referenceMountSize": 2,
+        "sizeWeightCostPercent": 10,
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/barding_leather.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "607a9d8c2e120d86",
+    "name": "Masterwork Chain or Scale Barding",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/barding_leather.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d8",
+      "weight": 110,
+      "locations": {
+        "head": true,
+        "torso": true,
+        "arms": true,
+        "legs": true
+      },
+      "equippable": true,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "toughness": 0,
+      "price": 650.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-chain-or-scale-barding",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p><p>For a Size 2 mount. Adjust mundane weight and cost by 10% per Size difference. Coverage is provisionally all locations; confirm with GM.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/chain-or-scale-barding",
+        "form": "Armor",
+        "normalPriceGp": 500.0,
+        "priceGp": 650.0,
+        "sourceReference": "Fantasy Companion p.55 barding table",
+        "barding": true,
+        "referenceMountSize": 2,
+        "sizeWeightCostPercent": 10,
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/barding_leather.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "07e8239531ad7a36",
+    "name": "Masterwork Bronze Barding",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/barding_leather.png",
+    "system": {
+      "armor": 3,
+      "minStr": "d8",
+      "weight": 120,
+      "locations": {
+        "head": true,
+        "torso": true,
+        "arms": true,
+        "legs": true
+      },
+      "equippable": true,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "toughness": 0,
+      "price": 1650.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-bronze-barding",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p><p>For a Size 2 mount. Adjust mundane weight and cost by 10% per Size difference. Coverage is provisionally all locations; confirm with GM.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bronze-barding",
+        "form": "Armor",
+        "normalPriceGp": 1500.0,
+        "priceGp": 1650.0,
+        "sourceReference": "Fantasy Companion p.55 barding table",
+        "barding": true,
+        "referenceMountSize": 2,
+        "sizeWeightCostPercent": 10,
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/barding_leather.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "3a935edb99190d62",
+    "name": "Masterwork Plate Barding",
+    "type": "armor",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/barding_leather.png",
+    "system": {
+      "armor": 4,
+      "minStr": "d10",
+      "weight": 130,
+      "locations": {
+        "head": true,
+        "torso": true,
+        "arms": true,
+        "legs": true
+      },
+      "equippable": true,
+      "isHeavyArmor": false,
+      "isNaturalArmor": false,
+      "toughness": 0,
+      "price": 5150.0,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-plate-barding",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p><p>For a Size 2 mount. Adjust mundane weight and cost by 10% per Size difference. Coverage is provisionally all locations; confirm with GM.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/plate-barding",
+        "form": "Armor",
+        "normalPriceGp": 5000.0,
+        "priceGp": 5150.0,
+        "sourceReference": "Fantasy Companion p.55 barding table",
+        "barding": true,
+        "referenceMountSize": 2,
+        "sizeWeightCostPercent": 10,
+        "originalMinStr": "d12",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/barding_leather.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "4223ed058a8b3470",
+    "name": "Masterwork Buckler/Targ",
+    "type": "shield",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/shield_buckler_targ.png",
+    "system": {
+      "cover": 0,
+      "parry": 1,
+      "minStr": "d4",
+      "weight": 4,
+      "equippable": true,
+      "price": 305,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-buckler-targ",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/buckler-targ",
+        "form": "Armor",
+        "normalPriceGp": 5,
+        "priceGp": 305,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.eSVI4BZBUW5B0000",
+        "originalMinStr": "d6",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/shield_buckler_targ.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "289eb66603f1cf67",
+    "name": "Masterwork Round Shield",
+    "type": "shield",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/shield_medium_round.png",
+    "system": {
+      "cover": -2,
+      "parry": 2,
+      "minStr": "d6",
+      "weight": 8,
+      "equippable": true,
+      "price": 309,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-round-shield",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/round-shield",
+        "form": "Armor",
+        "normalPriceGp": 9,
+        "priceGp": 309,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.eSVI4BZBUW5B0001",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/shield_medium_round.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5de5b6dad3890ded",
+    "name": "Masterwork Kite Shield",
+    "type": "shield",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/shield_kite.png",
+    "system": {
+      "cover": -2,
+      "parry": 2,
+      "minStr": "d6",
+      "weight": 8,
+      "equippable": true,
+      "price": 309,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-kite-shield",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/kite-shield",
+        "form": "Armor",
+        "normalPriceGp": 9,
+        "priceGp": 309,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.eSVI4BZBUW5B0001",
+        "originalMinStr": "d8",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/shield_kite.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f97c9591872b31b6",
+    "name": "Masterwork Tower Shield",
+    "type": "shield",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/shield_large_tower.png",
+    "system": {
+      "cover": -4,
+      "parry": 2,
+      "minStr": "d8",
+      "weight": 12,
+      "equippable": true,
+      "price": 320,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-tower-shield",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/tower-shield",
+        "form": "Armor",
+        "normalPriceGp": 20,
+        "priceGp": 320,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.eSVI4BZBUW5B0002",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/shield_large_tower.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "148567561b517ca5",
+    "name": "Masterwork Pavise",
+    "type": "shield",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-armor-shields/shield_pavise.png",
+    "system": {
+      "cover": -4,
+      "parry": 2,
+      "minStr": "d8",
+      "weight": 12,
+      "equippable": true,
+      "price": 320,
+      "quantity": 1,
+      "category": "Masterwork Armor",
+      "swid": "masterwork-pavise",
+      "description": "<p>Masterwork craftsmanship reduces Minimum Strength by one die type (minimum d4).</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pavise",
+        "form": "Armor",
+        "normalPriceGp": 20,
+        "priceGp": 320,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-armor.Item.eSVI4BZBUW5B0002",
+        "originalMinStr": "d10",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-armor-shields/shield_pavise.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  }
+]

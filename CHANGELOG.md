@@ -21,3 +21,15 @@
 ### Compendium organization and credits
 - Renamed the manifest root compendium folder to `SWADE Artifice & Alchemy`.
 - Clarified centralized artwork attribution and remaining provenance checks.
+
+
+## [0.2.0] - Draft
+### Added
+- Draft masterwork document source files for 205 approved masterwork base items.
+- Bundled provisional masterwork artwork under `assets/icons/masterwork-weapons`, `assets/icons/masterwork-armor-shields`, and `assets/icons/masterwork-magic-items`.
+- `data/masterwork-asset-map.json` and `data/masterwork-asset-sha256.json`.
+- `tools/verify-masterwork-assets.mjs`.
+- `.gitattributes` for cross-platform line-ending control.
+
+### Notes
+- Masterwork artwork is currently a generated development placeholder set used to eliminate broken icon references while the final curated art pass is pending.

@@ -1,0 +1,4661 @@
+[
+  {
+    "_id": "13772e86e7d335ff",
+    "name": "Masterwork Hand Axe",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/axe_hand.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "Oua8J0HaKkFjZdBr": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Fighting",
+            "override": "Fighting",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 306.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-hand-axe",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/hand-axe",
+        "form": "Weapon",
+        "normalPriceGp": 6.0,
+        "priceGp": 306.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90000",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/axe_hand.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "df161cb391260f2c",
+    "name": "Masterwork Battle Axe",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/axe_battle.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 1,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 6,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 310.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-battle-axe",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/battle-axe",
+        "form": "Weapon",
+        "normalPriceGp": 10.0,
+        "priceGp": 310.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0001",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/axe_battle.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "38a2c52016bd37ed",
+    "name": "Masterwork Great Axe",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/axe_great.png",
+    "system": {
+      "damage": "@str+d10",
+      "ap": 4,
+      "minStr": "d10",
+      "parry": -1,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 12,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 320.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-great-axe",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands; Parry \u22121.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/great-axe",
+        "form": "Weapon",
+        "normalPriceGp": 20.0,
+        "priceGp": 320.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0002",
+        "originalAP": 3,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/axe_great.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "3851cf394ecb1586",
+    "name": "Masterwork Chakram",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/chakram.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 1,
+      "range": "4/8/16",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "DXPqt9Qq": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Fighting",
+            "override": "Fighting",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 1,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 301.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-chakram",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/chakram",
+        "form": "Weapon",
+        "normalPriceGp": 1.0,
+        "priceGp": 301.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90006",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/chakram.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f2dc9a89bf12c765",
+    "name": "Masterwork Light Club",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/club.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 301.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-light-club",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/light-club",
+        "form": "Weapon",
+        "normalPriceGp": 1.0,
+        "priceGp": 301.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0004",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/club.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "62d1883d1a15eb63",
+    "name": "Masterwork Heavy Club",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/club.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 5,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 302.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-heavy-club",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heavy-club",
+        "form": "Weapon",
+        "normalPriceGp": 2.0,
+        "priceGp": 302.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0005",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/club.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cf6fb760d156e019",
+    "name": "Masterwork Cutlass",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/cutlass.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 4,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 315.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-cutlass",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cutlass",
+        "form": "Weapon",
+        "normalPriceGp": 15.0,
+        "priceGp": 315.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0006",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/cutlass.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9b336fc10fa4eea8",
+    "name": "Masterwork Dagger/Knife",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/dagger_knife.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 2,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "Oua8l2HaKkFjZdBr": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Fighting",
+            "override": "Fighting",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 1,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 302.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-dagger-knife",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/dagger-knife",
+        "form": "Weapon",
+        "normalPriceGp": 2.0,
+        "priceGp": 302.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90013",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/dagger_knife.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9086e2921b719161",
+    "name": "Masterwork Flail",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/flail.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 5,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 308.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-flail",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Ignores shield Parry bonus.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/flail",
+        "form": "Weapon",
+        "normalPriceGp": 8.0,
+        "priceGp": 308.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0008",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/flail.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "002cd428af8616f8",
+    "name": "Masterwork Heavy Flail",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/flail.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 1,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 10,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 315.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-heavy-flail",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands and ignores shield Parry bonus.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heavy-flail",
+        "form": "Weapon",
+        "normalPriceGp": 15.0,
+        "priceGp": 315.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0009",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/flail.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9d560d3839827db8",
+    "name": "Masterwork Falchion",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/falchion.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 2,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 8,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 375.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-falchion",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>When wielded with two hands, damage increases by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/falchion",
+        "form": "Weapon",
+        "normalPriceGp": 75.0,
+        "priceGp": 375.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0010",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/falchion.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "4eda32f20664680b",
+    "name": "Masterwork Glaive",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/glaive.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 1,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 10,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 308.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-glaive",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1; requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/glaive",
+        "form": "Weapon",
+        "normalPriceGp": 8.0,
+        "priceGp": 308.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0011",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/glaive.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b622692cd4109718",
+    "name": "Masterwork Guisarme",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/guisarme.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 2,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 12,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 309.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-guisarme",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1; requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/guisarme",
+        "form": "Weapon",
+        "normalPriceGp": 9.0,
+        "priceGp": 309.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0012",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/guisarme.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "565305baf27b34a2",
+    "name": "Masterwork Halberd",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/halberd.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 2,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 12,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 310.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-halberd",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1; requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/halberd",
+        "form": "Weapon",
+        "normalPriceGp": 10.0,
+        "priceGp": 310.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0013",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/halberd.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a3c9fdc94f01105d",
+    "name": "Masterwork Katana",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/katana.png",
+    "system": {
+      "damage": "@str+d6+1",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 350.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-katana",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/katana",
+        "form": "Weapon",
+        "normalPriceGp": 50.0,
+        "priceGp": 350.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0014",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/katana.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f2b7ad821d9d32a5",
+    "name": "Masterwork Lance",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/lance.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 1,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 10,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 310.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-lance",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Mounted combat only; Reach 2; AP 2 when charging before masterwork adjustment.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/lance",
+        "form": "Weapon",
+        "normalPriceGp": 10.0,
+        "priceGp": 310.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0015",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/lance.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "bec0e12f49b360bb",
+    "name": "Masterwork Light Mace",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/mace.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 4,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 305.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-light-mace",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/light-mace",
+        "form": "Weapon",
+        "normalPriceGp": 5.0,
+        "priceGp": 305.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0016",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/mace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5aa19eb9b2042090",
+    "name": "Masterwork Heavy Mace",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/mace.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 2,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 8,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 312.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-heavy-mace",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heavy-mace",
+        "form": "Weapon",
+        "normalPriceGp": 12.0,
+        "priceGp": 312.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0017",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/mace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "90b5924f9813df46",
+    "name": "Masterwork Mancatcher",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/mancatcher.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 10,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 315.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-mancatcher",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 2; two hands. On an attack raise, bind the target instead of adding bonus damage.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/mancatcher",
+        "form": "Weapon",
+        "normalPriceGp": 15.0,
+        "priceGp": 315.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0018",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/mancatcher.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f0d36e54be27b7d3",
+    "name": "Masterwork Meteor Hammer",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/meteor_hammer.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 5,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 312.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-meteor-hammer",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 2; two hands; ignores shield Parry bonus.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/meteor-hammer",
+        "form": "Weapon",
+        "normalPriceGp": 12.0,
+        "priceGp": 312.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0019",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/meteor_hammer.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5746ab2cc2e0a3f9",
+    "name": "Masterwork Morningstar",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/morningstar.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 6,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 308.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-morningstar",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/morningstar",
+        "form": "Weapon",
+        "normalPriceGp": 8.0,
+        "priceGp": 308.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0020",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/morningstar.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "89f6979a0e9320b3",
+    "name": "Masterwork Maul",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/maul.png",
+    "system": {
+      "damage": "@str+d10",
+      "ap": 3,
+      "minStr": "d10",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 10,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 312.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-maul",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Two hands; +2 damage against objects.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/maul",
+        "form": "Weapon",
+        "normalPriceGp": 12.0,
+        "priceGp": 312.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0021",
+        "originalAP": 2,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/maul.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "8338c0dba0eb81a2",
+    "name": "Masterwork Pike",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/pike.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 1,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 18,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 320.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-pike",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 2; two hands; AP 1 when set before masterwork adjustment.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pike",
+        "form": "Weapon",
+        "normalPriceGp": 20.0,
+        "priceGp": 320.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0022",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/pike.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "748c6093606f5060",
+    "name": "Masterwork Rapier",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/rapier.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 1,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 320.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-rapier",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/rapier",
+        "form": "Weapon",
+        "normalPriceGp": 20.0,
+        "priceGp": 320.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0023",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/rapier.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "607dd94c9dd8d72f",
+    "name": "Masterwork Ranseur",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/ranseur.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 2,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 12,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 310.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-ranseur",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/ranseur",
+        "form": "Weapon",
+        "normalPriceGp": 10.0,
+        "priceGp": 310.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0024",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/ranseur.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d4abfc52361e037d",
+    "name": "Masterwork Sap",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/billy_club_baton_sap.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 1,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 302.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-sap",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Nonlethal damage.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/sap",
+        "form": "Weapon",
+        "normalPriceGp": 2.0,
+        "priceGp": 302.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0025",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/billy_club_baton_sap.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "638dc38e85322bb6",
+    "name": "Masterwork Scimitar",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/scimitar.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 4,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 315.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-scimitar",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/scimitar",
+        "form": "Weapon",
+        "normalPriceGp": 15.0,
+        "priceGp": 315.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0026",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/scimitar.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "46f27eb7f531682a",
+    "name": "Masterwork Scythe",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/scythe.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 10,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 318.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-scythe",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/scythe",
+        "form": "Weapon",
+        "normalPriceGp": 18.0,
+        "priceGp": 318.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0027",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/scythe.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "55cd3a773d5c8c50",
+    "name": "Masterwork Sickle",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sickle.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 303.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-sickle",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/sickle",
+        "form": "Weapon",
+        "normalPriceGp": 3.0,
+        "priceGp": 303.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0028",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sickle.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e2262277619adefa",
+    "name": "Masterwork Short Spear/Javelin",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/short_spear_javelin.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "4/8/16",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 301.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-short-spear-javelin",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>One-handed melee use or thrown.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/short-spear-javelin",
+        "form": "Weapon",
+        "normalPriceGp": 1.0,
+        "priceGp": 301.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90015",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/short_spear_javelin.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c28b2901a51140d7",
+    "name": "Masterwork Spear",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/spear.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 1,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "Oua8l2HaKkFjZdF6": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Fighting",
+            "override": "Fighting",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 6,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 302.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-spear",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1; +1 Parry when used with both hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/spear",
+        "form": "Weapon",
+        "normalPriceGp": 2.0,
+        "priceGp": 302.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90018",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/spear.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "2081f2d988faf004",
+    "name": "Masterwork Spiked Chain",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/spiked_chain.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 2,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 6,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 308.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-spiked-chain",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Two hands; ignores shield Parry bonus.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/spiked-chain",
+        "form": "Weapon",
+        "normalPriceGp": 8.0,
+        "priceGp": 308.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0031",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/spiked_chain.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "bf8a243df5e1cff0",
+    "name": "Masterwork Spiked Gauntlet",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/spiked_gauntlet.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 1,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 305.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-spiked-gauntlet",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>+1 Strength roll against disarm.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/spiked-gauntlet",
+        "form": "Weapon",
+        "normalPriceGp": 5.0,
+        "priceGp": 305.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0032",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/spiked_gauntlet.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7f29e10b02acd107",
+    "name": "Masterwork Quarterstaff",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/staff_quarterstaff.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 1,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 4,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 300.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-quarterstaff",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1; requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/quarterstaff",
+        "form": "Weapon",
+        "normalPriceGp": 0.0,
+        "priceGp": 300.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0033",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/staff_quarterstaff.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "1bd75a4ad2b6b285",
+    "name": "Masterwork Bastard Sword",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sword_bastard.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 2,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 6,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 335.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-bastard-sword",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>When wielded with two hands, damage increases by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bastard-sword",
+        "form": "Weapon",
+        "normalPriceGp": 35.0,
+        "priceGp": 335.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0034",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sword_bastard.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7b393afb1580b4c8",
+    "name": "Masterwork Great Sword",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sword_great.png",
+    "system": {
+      "damage": "@str+d10",
+      "ap": 3,
+      "minStr": "d10",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 8,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 350.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-great-sword",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/great-sword",
+        "form": "Weapon",
+        "normalPriceGp": 50.0,
+        "priceGp": 350.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0035",
+        "originalAP": 2,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sword_great.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b3b4c1955ae44c09",
+    "name": "Masterwork Hook Sword",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sword_hook.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 320.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-hook-sword",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>+1 to disarm.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/hook-sword",
+        "form": "Weapon",
+        "normalPriceGp": 20.0,
+        "priceGp": 320.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0036",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sword_hook.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "dcadddbad7f64056",
+    "name": "Masterwork Long Sword",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sword_long.png",
+    "system": {
+      "damage": "@str+d8",
+      "ap": 1,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 4,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 315.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-long-sword",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/long-sword",
+        "form": "Weapon",
+        "normalPriceGp": 15.0,
+        "priceGp": 315.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0037",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sword_long.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "dd45e5df9ae7cd18",
+    "name": "Masterwork Short Sword",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sword_short.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 310.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-short-sword",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/short-sword",
+        "form": "Weapon",
+        "normalPriceGp": 10.0,
+        "priceGp": 310.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0038",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sword_short.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f7f6243f60604a7a",
+    "name": "Masterwork Trident",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/trident.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "Oua8l2HaKkFjZd0U": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Fighting",
+            "override": "Fighting",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 4,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 315.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-trident",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/trident",
+        "form": "Weapon",
+        "normalPriceGp": 15.0,
+        "priceGp": 315.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90019",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/trident.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c69111c205572646",
+    "name": "Masterwork Warhammer",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/warhammer.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 2,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 5,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 312.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-warhammer",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/warhammer",
+        "form": "Weapon",
+        "normalPriceGp": 12.0,
+        "priceGp": 312.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0040",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/warhammer.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "1f05727f0b61b137",
+    "name": "Masterwork Whip",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/whip.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": -1,
+      "range": "",
+      "rangeType": 0,
+      "rof": 1,
+      "shots": null,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [
+        "frenzy",
+        "improved-frenzy",
+        "wild-attack"
+      ],
+      "actions": {
+        "additional": {
+          "uzpkmDl780zz0000": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Frenzy",
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Fighting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 2,
+      "equippable": true,
+      "price": 305.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-whip",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 2; Parry \u22121; on a raise may entangle instead of adding bonus damage.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/whip",
+        "form": "Weapon",
+        "normalPriceGp": 5.0,
+        "priceGp": 305.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0041",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/whip.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "4bc9cb2255223f18",
+    "name": "Masterwork Bolas",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/bolas.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 305.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-bolas",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bolas",
+        "form": "Weapon",
+        "normalPriceGp": 5.0,
+        "priceGp": 305.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90001",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/bolas.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "eeff03a47c00994c",
+    "name": "Masterwork Blowgun",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/blowgun.png",
+    "system": {
+      "damage": "d4-2",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 1,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 302.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-blowgun",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/blowgun",
+        "form": "Weapon",
+        "normalPriceGp": 2.0,
+        "priceGp": 302.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90002",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/blowgun.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "18b3c2733749d216",
+    "name": "Masterwork Short Bow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/bow.png",
+    "system": {
+      "damage": "2d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "12/24/48",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "Arrows",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 330.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-short-bow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/short-bow",
+        "form": "Weapon",
+        "normalPriceGp": 30.0,
+        "priceGp": 330.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90003",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/bow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f266b08885c04d96",
+    "name": "Masterwork Long Bow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/bow.png",
+    "system": {
+      "damage": "2d6",
+      "ap": 2,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "15/30/60",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "Arrows",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 375.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-long-bow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/long-bow",
+        "form": "Weapon",
+        "normalPriceGp": 75.0,
+        "priceGp": 375.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90004",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/bow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "01aa223d2d074ce6",
+    "name": "Masterwork Composite Bow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/bow.png",
+    "system": {
+      "damage": "@str+d6",
+      "ap": 2,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "12/24/48",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "Arrows",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 400.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-composite-bow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/composite-bow",
+        "form": "Weapon",
+        "normalPriceGp": 100.0,
+        "priceGp": 400.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90005",
+        "originalAP": 1,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/bow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5c476b8ebdcdb015",
+    "name": "Masterwork Hand Crossbow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/crossbow.png",
+    "system": {
+      "damage": "2d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "5/10/20",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 1,
+      "currentShots": 1,
+      "ammo": "Bolts",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 2,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 320.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-hand-crossbow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/hand-crossbow",
+        "form": "Weapon",
+        "normalPriceGp": 20.0,
+        "priceGp": 320.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90007",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "acf60e137df16d02",
+    "name": "Masterwork Repeating Hand Crossbow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/crossbow.png",
+    "system": {
+      "damage": "2d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "5/10/20",
+      "rangeType": 1,
+      "rof": 2,
+      "shots": 5,
+      "currentShots": 5,
+      "ammo": "Bolts",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "Oua8g6HaKkFjZdBr": {
+            "dice": 2,
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "modifier": "-2",
+            "name": "Rate of Fire 2",
+            "resourcesUsed": 2,
+            "type": "trait",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 460.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-repeating-hand-crossbow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/repeating-hand-crossbow",
+        "form": "Weapon",
+        "normalPriceGp": 160.0,
+        "priceGp": 460.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90008",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a9d4eac1079140de",
+    "name": "Masterwork Light Crossbow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/crossbow.png",
+    "system": {
+      "damage": "2d6",
+      "ap": 3,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "10/20/40",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 1,
+      "currentShots": 1,
+      "ammo": "Bolts",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 5,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 335.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-light-crossbow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/light-crossbow",
+        "form": "Weapon",
+        "normalPriceGp": 35.0,
+        "priceGp": 335.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90009",
+        "originalAP": 2,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cec8cdaf96bc8118",
+    "name": "Masterwork Repeating Light Crossbow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/crossbow.png",
+    "system": {
+      "damage": "2d6",
+      "ap": 3,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "10/20/40",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 5,
+      "currentShots": 5,
+      "ammo": "Bolts",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 8,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 550.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-repeating-light-crossbow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/repeating-light-crossbow",
+        "form": "Weapon",
+        "normalPriceGp": 250.0,
+        "priceGp": 550.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90010",
+        "originalAP": 2,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f9f34fda83632ea7",
+    "name": "Masterwork Heavy Crossbow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/crossbow.png",
+    "system": {
+      "damage": "2d8",
+      "ap": 3,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "15/30/60",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 1,
+      "currentShots": 1,
+      "ammo": "Bolts",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 8,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 350.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-heavy-crossbow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heavy-crossbow",
+        "form": "Weapon",
+        "normalPriceGp": 50.0,
+        "priceGp": 350.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90011",
+        "originalAP": 2,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b70189ae6347cf73",
+    "name": "Masterwork Repeating Heavy Crossbow",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/crossbow.png",
+    "system": {
+      "damage": "2d8",
+      "ap": 3,
+      "minStr": "d8",
+      "parry": 0,
+      "range": "15/30/60",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 5,
+      "currentShots": 5,
+      "ammo": "Bolts",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 12,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 700.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-repeating-heavy-crossbow",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/repeating-heavy-crossbow",
+        "form": "Weapon",
+        "normalPriceGp": 400.0,
+        "priceGp": 700.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90012",
+        "originalAP": 2,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "23183612a597e5e9",
+    "name": "Masterwork Weighted Net",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/net_weighted.png",
+    "system": {
+      "damage": "",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 8,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 320.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-weighted-net",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/weighted-net",
+        "form": "Weapon",
+        "normalPriceGp": 20.0,
+        "priceGp": 320.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90014",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/net_weighted.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c250d0a31783da6f",
+    "name": "Masterwork Shuriken",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/shuriken.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "3/6/12",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 0,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 301.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-shuriken",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/shuriken",
+        "form": "Weapon",
+        "normalPriceGp": 1.0,
+        "priceGp": 301.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90016",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/shuriken.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d2896c385cf6c1eb",
+    "name": "Masterwork Sling",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sling.png",
+    "system": {
+      "damage": "@str+d4",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "4/8/16",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "none",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Athletics",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 1,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 300.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-sling",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/sling",
+        "form": "Weapon",
+        "normalPriceGp": 0.0,
+        "priceGp": 300.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90017",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sling.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "eba893553394b0c1",
+    "name": "Masterwork Blunderbuss",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/blunderbuss.png",
+    "system": {
+      "damage": "3d6",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "10/20/40",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 0,
+      "currentShots": 0,
+      "ammo": "",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {
+          "wdxCsLeonFjU0000": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Long Range",
+            "override": "1d6",
+            "type": "damage",
+            "uuid": null
+          },
+          "wdxCsLeonFjU0001": {
+            "isHeavyWeapon": false,
+            "macroActor": "default",
+            "name": "Medium Range",
+            "override": "2d6",
+            "type": "damage",
+            "uuid": null
+          }
+        },
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 12,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 600.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-blunderbuss",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/blunderbuss",
+        "form": "Weapon",
+        "normalPriceGp": 300.0,
+        "priceGp": 600.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.wdxCsLeonFjU0000",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/blunderbuss.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5131a3e8e8b5d8f6",
+    "name": "Masterwork Flintlock Pistol",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/flintlock_pistol.png",
+    "system": {
+      "damage": "2d6+1",
+      "ap": 1,
+      "minStr": "d4",
+      "parry": 0,
+      "range": "5/10/20",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 1,
+      "currentShots": 1,
+      "ammo": "Shot (w/powder)",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 3,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 450.0,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-flintlock-pistol",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/flintlock-pistol",
+        "form": "Weapon",
+        "normalPriceGp": 150.0,
+        "priceGp": 450.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.wdxCsLeonFjU0001",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/flintlock_pistol.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b888089180d0b402",
+    "name": "Masterwork Musket",
+    "type": "weapon",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/musket.png",
+    "system": {
+      "damage": "2d8",
+      "ap": 1,
+      "minStr": "d6",
+      "parry": 0,
+      "range": "10/20/40",
+      "rangeType": 1,
+      "rof": 1,
+      "shots": 1,
+      "currentShots": 1,
+      "ammo": "Shot (w/powder)",
+      "reloadType": "full",
+      "isHeavyWeapon": false,
+      "bonusDamageDice": 1,
+      "bonusDamageDie": 6,
+      "activities": [],
+      "actions": {
+        "additional": {},
+        "dmgMod": "",
+        "trait": "Shooting",
+        "traitMod": ""
+      },
+      "templates": {
+        "cone": false,
+        "large": false,
+        "medium": false,
+        "scone": false,
+        "small": false,
+        "stream": false
+      },
+      "weight": 15,
+      "ppReloadCost": 0,
+      "equippable": true,
+      "price": 600,
+      "quantity": 1,
+      "category": "Masterwork Weapon",
+      "swid": "masterwork-musket",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/musket",
+        "form": "Weapon",
+        "normalPriceGp": 300,
+        "priceGp": 600,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.wdxCsLeonFjU0002",
+        "originalAP": 0,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/musket.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b4647794e0d2880f",
+    "name": "Masterwork Arrow",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/arrow.png",
+    "system": {
+      "weight": 0.15,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 6.05,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-arrow",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/arrow",
+        "form": "Weapon",
+        "normalPriceGp": 0.05,
+        "priceGp": 6.05,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0000",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/arrow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "57ed3f6e6320d265",
+    "name": "Masterwork Bolt",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/bolt.png",
+    "system": {
+      "weight": 0.1,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 6.1,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-bolt",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bolt",
+        "form": "Weapon",
+        "normalPriceGp": 0.1,
+        "priceGp": 6.1,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0001",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/bolt.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "908dc951ed3cf150",
+    "name": "Masterwork Dart",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/dart.png",
+    "system": {
+      "weight": 0,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 6.05,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-dart",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/dart",
+        "form": "Weapon",
+        "normalPriceGp": 0.05,
+        "priceGp": 6.05,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0002",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/dart.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d88b12cba55e62bb",
+    "name": "Masterwork Flammable Arrow",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/flammable_arrow.png",
+    "system": {
+      "weight": 0.15,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 7,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-flammable-arrow",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p><p>Half normal range; +1d6 damage; can ignite flammable objects.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/flammable-arrow",
+        "form": "Weapon",
+        "normalPriceGp": 1,
+        "priceGp": 7,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0003",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "ammunitionVariant": "Flammable Arrow",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/flammable_arrow.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e470ab4a0f07e690",
+    "name": "Masterwork Flammable Bolt",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/flammable_bolt.png",
+    "system": {
+      "weight": 0.15,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 7,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-flammable-bolt",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p><p>Half normal range; +1d6 damage; can ignite flammable objects.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/flammable-bolt",
+        "form": "Weapon",
+        "normalPriceGp": 1,
+        "priceGp": 7,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0003",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "ammunitionVariant": "Flammable Bolt",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/flammable_bolt.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e058bbdb1ef82be5",
+    "name": "Masterwork Black Powder Shot",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/black_powder_shot.png",
+    "system": {
+      "weight": 0.05,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 6.1,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-black-powder-shot",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/black-powder-shot",
+        "form": "Weapon",
+        "normalPriceGp": 0.1,
+        "priceGp": 6.1,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0004",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/black_powder_shot.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f9f5e98797c70130",
+    "name": "Masterwork Sling Stone",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-weapons/sling_stone.png",
+    "system": {
+      "weight": 0.05,
+      "isAmmo": true,
+      "equippable": false,
+      "price": 6.02,
+      "quantity": 1,
+      "category": "Masterwork Ammunition",
+      "swid": "masterwork-sling-stone",
+      "description": "<p>Reduce the Long or Extreme Range penalty by 1; the masterwork benefit is expended when fired, even if the missile is recovered.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/sling-stone",
+        "form": "Weapon",
+        "normalPriceGp": 0.02,
+        "priceGp": 6.02,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0005",
+        "masterworkAmmo": true,
+        "rangePenaltyReduction": 1,
+        "rangeBands": "long,extreme",
+        "bonusLostAfterUse": true,
+        "craftingBatch": 12,
+        "weightReferenceConflict": "Export gives 0.05 lb; printed source also specifies 1 lb per 20 stones.",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-weapons/sling_stone.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  }
+]

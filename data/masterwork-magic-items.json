@@ -1,0 +1,3896 @@
+[
+  {
+    "_id": "ac0e945761102906",
+    "name": "Masterwork Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/ring",
+        "form": "Jewelry",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "56a90d4adf221fc6",
+    "name": "Masterwork Diamond Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/diamond_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 375.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-diamond-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/diamond-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 250.0,
+        "priceGp": 375.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/diamond_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "95533630923da8da",
+    "name": "Masterwork Big Diamond Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/big_diamond_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 750.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-big-diamond-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/big-diamond-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 500.0,
+        "priceGp": 750.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/big_diamond_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "1fa8980f7d18353e",
+    "name": "Masterwork Engagement Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/engagement_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-engagement-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/engagement-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/engagement_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "223db64dcbbc01ae",
+    "name": "Masterwork Globe Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/globe_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-globe-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/globe-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/globe_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e88619cf226186df",
+    "name": "Masterwork Skull Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/skull_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-skull-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/skull-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/skull_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e6ae8dcecfedcc6a",
+    "name": "Masterwork Skull Signet",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/skull_signet.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 112.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-skull-signet",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/skull-signet",
+        "form": "Jewelry",
+        "normalPriceGp": 75.0,
+        "priceGp": 112.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/skull_signet.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "6bdd79c2058317be",
+    "name": "Masterwork Cloud Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/cloud_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-cloud-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cloud-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/cloud_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5c271b1546d6cc5f",
+    "name": "Masterwork Fire Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/fire_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 112.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-fire-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/fire-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 75.0,
+        "priceGp": 112.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/fire_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "22612e0a2721c0cd",
+    "name": "Masterwork Frozen Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/frozen_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 112.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-frozen-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/frozen-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 75.0,
+        "priceGp": 112.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/frozen_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "867454612b6fd354",
+    "name": "Masterwork Swirl Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/swirl_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-swirl-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/swirl-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/swirl_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "412ace2b862e1769",
+    "name": "Masterwork Power Ring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/power_ring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-power-ring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/power-ring",
+        "form": "Jewelry",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/power_ring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "05b8ab312dc4679f",
+    "name": "Masterwork Linked Rings",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/linked_rings.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-linked-rings",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/linked-rings",
+        "form": "Jewelry",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/linked_rings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "307936046f00ec35",
+    "name": "Masterwork Transportation Rings",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/transportation_rings.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 225.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-transportation-rings",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/transportation-rings",
+        "form": "Jewelry",
+        "normalPriceGp": 150.0,
+        "priceGp": 225.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/transportation_rings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7aeb5cbc8de5409d",
+    "name": "Masterwork Heart Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/heart_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-heart-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heart-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/heart_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9427cf0bb635692c",
+    "name": "Masterwork Pearl Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/pearl_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-pearl-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pearl-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/pearl_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "928b4c85d8471e6c",
+    "name": "Masterwork Emerald Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/emerald_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 300.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-emerald-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/emerald-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 200.0,
+        "priceGp": 300.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/emerald_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "bd4c97c27eeec1f3",
+    "name": "Masterwork Gem Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/gem_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-gem-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/gem-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/gem_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "274d7bac0d23ce3a",
+    "name": "Masterwork Double Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/double_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 187.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-double-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/double-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 125.0,
+        "priceGp": 187.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/double_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "552c92d253f509a0",
+    "name": "Masterwork Intricate Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/intricate_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 225.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-intricate-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/intricate-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 150.0,
+        "priceGp": 225.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/intricate_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cf85e88221556607",
+    "name": "Masterwork Feather Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/feather_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-feather-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/feather-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/feather_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a0d63527c727dc45",
+    "name": "Masterwork Primitive Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/primitive_necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-primitive-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/primitive-necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/primitive_necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5a36026916143093",
+    "name": "Masterwork Necklace",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/necklace.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-necklace",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/necklace",
+        "form": "Jewelry",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/necklace.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "ed3653ebd46ad07d",
+    "name": "Masterwork Gem Chain",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/gem_chain.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 112.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-gem-chain",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/gem-chain",
+        "form": "Jewelry",
+        "normalPriceGp": 75.0,
+        "priceGp": 112.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/gem_chain.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "99fd6ed23f26e305",
+    "name": "Masterwork Gem Pendant",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/gem_pendant.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 112.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-gem-pendant",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/gem-pendant",
+        "form": "Jewelry",
+        "normalPriceGp": 75.0,
+        "priceGp": 112.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/gem_pendant.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "85a75d2bfc0c21a3",
+    "name": "Masterwork Tribal Pendant",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/tribal_pendant.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-tribal-pendant",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/tribal-pendant",
+        "form": "Jewelry",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/tribal_pendant.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5c591054db0d84ad",
+    "name": "Masterwork Pendant Key",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/pendant_key.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-pendant-key",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pendant-key",
+        "form": "Jewelry",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/pendant_key.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9677becc08320b21",
+    "name": "Masterwork Earrings",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/earrings.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-earrings",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/earrings",
+        "form": "Jewelry",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/earrings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "adfa6af1318414a8",
+    "name": "Masterwork Crystal Earrings",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_earrings.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-crystal-earrings",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-earrings",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_earrings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "0f7132cf05aad714",
+    "name": "Masterwork Heart Earrings",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/heart_earrings.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-heart-earrings",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heart-earrings",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/heart_earrings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9acfc398d2ce04d4",
+    "name": "Masterwork Drop Earrings",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/drop_earrings.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-drop-earrings",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/drop-earrings",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/drop_earrings.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "03bfe8ffb33afc7a",
+    "name": "Masterwork Pearl Earring",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/pearl_earring.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-pearl-earring",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pearl-earring",
+        "form": "Jewelry",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/pearl_earring.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d7786c9b378c8650",
+    "name": "Masterwork Jewel Crown",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/jewel_crown.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 750.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-jewel-crown",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/jewel-crown",
+        "form": "Jewelry",
+        "normalPriceGp": 500.0,
+        "priceGp": 750.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/jewel_crown.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f4b03cec6b8992f6",
+    "name": "Masterwork Tiara",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/tiara.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 300.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-tiara",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/tiara",
+        "form": "Jewelry",
+        "normalPriceGp": 200.0,
+        "priceGp": 300.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/tiara.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "92ab40552c0cda94",
+    "name": "Masterwork Robe",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/robe.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 30.0,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-robe",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/robe",
+        "form": "Clothing",
+        "normalPriceGp": 20.0,
+        "priceGp": 30.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/robe.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cd1d4b6a6e387843",
+    "name": "Masterwork Cloak",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/cloak.png",
+    "system": {
+      "weight": 3,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-cloak",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cloak",
+        "form": "Clothing",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.QCSNkV3COehK0001",
+        "weightProxy": "Cloak, light (w/hood)",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/cloak.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a92fd531ffda8828",
+    "name": "Masterwork Wing Cloak",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/wing_cloak.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 60.0,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-wing-cloak",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/wing-cloak",
+        "form": "Clothing",
+        "normalPriceGp": 40.0,
+        "priceGp": 60.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/wing_cloak.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c1073fc266023cc9",
+    "name": "Masterwork Magic Hat",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/magic_hat.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 22.5,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-magic-hat",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/magic-hat",
+        "form": "Clothing",
+        "normalPriceGp": 15.0,
+        "priceGp": 22.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/magic_hat.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "81bb62a16874686d",
+    "name": "Masterwork Pointy Hat",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/pointy_hat.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-pointy-hat",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pointy-hat",
+        "form": "Clothing",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/pointy_hat.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "996b702875d299f8",
+    "name": "Masterwork Warlock Hood",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/warlock_hood.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-warlock-hood",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/warlock-hood",
+        "form": "Clothing",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/warlock_hood.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "759598ccdd2c735b",
+    "name": "Masterwork Boots",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/boots.png",
+    "system": {
+      "weight": 4,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 3.0,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-boots",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/boots",
+        "form": "Clothing",
+        "normalPriceGp": 2.0,
+        "priceGp": 3.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.QCSNkV3COehK0000",
+        "weightProxy": "Boots, heavy",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/boots.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "ed8e314590146928",
+    "name": "Masterwork Gloves",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/gloves.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-gloves",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/gloves",
+        "form": "Clothing",
+        "normalPriceGp": 5.0,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/gloves.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e28e9139372331ec",
+    "name": "Masterwork Crystal Wand",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_wand.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-crystal-wand",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-wand",
+        "form": "Focus",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_wand.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9d336df710dbf883",
+    "name": "Masterwork Lunar Wand",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/lunar_wand.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-lunar-wand",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/lunar-wand",
+        "form": "Focus",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/lunar_wand.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5ef2b37134b37bc0",
+    "name": "Masterwork Orb Wand",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/orb_wand.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-orb-wand",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/orb-wand",
+        "form": "Focus",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/orb_wand.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d1a6baae3dab3817",
+    "name": "Masterwork Fairy Wand",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/fairy_wand.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-fairy-wand",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/fairy-wand",
+        "form": "Focus",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/fairy_wand.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e2ab57d94065f46b",
+    "name": "Masterwork Wizard Staff",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/wizard_staff.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-wizard-staff",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/wizard-staff",
+        "form": "Focus",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/wizard_staff.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c19b04d3adccab65",
+    "name": "Masterwork Crescent Staff",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crescent_staff.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 60.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-crescent-staff",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crescent-staff",
+        "form": "Focus",
+        "normalPriceGp": 40.0,
+        "priceGp": 60.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crescent_staff.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b30afce7fb1b06fd",
+    "name": "Masterwork Skull Staff",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/skull_staff.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 60.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-skull-staff",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/skull-staff",
+        "form": "Focus",
+        "normalPriceGp": 40.0,
+        "priceGp": 60.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/skull_staff.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "2c1b4884c9763b08",
+    "name": "Masterwork Winged Scepter",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/winged_scepter.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-winged-scepter",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/winged-scepter",
+        "form": "Focus",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/winged_scepter.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c16538bd5b8ea55a",
+    "name": "Masterwork Concentration Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/concentration_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-concentration-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/concentration-orb",
+        "form": "Focus",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/concentration_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "0e78ab9c8a2a70b0",
+    "name": "Masterwork Dragon Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/dragon_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-dragon-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/dragon-orb",
+        "form": "Focus",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/dragon_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "26cc1d23bfe78e5a",
+    "name": "Masterwork Frozen Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/frozen_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-frozen-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/frozen-orb",
+        "form": "Focus",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/frozen_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "983761bf7635f1ca",
+    "name": "Masterwork Orb Direction",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/orb_direction.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-orb-direction",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/orb-direction",
+        "form": "Focus",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/orb_direction.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "4ee2b0745ae608f1",
+    "name": "Masterwork Triorb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/triorb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-triorb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/triorb",
+        "form": "Focus",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/triorb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b8014ffe2e6980e7",
+    "name": "Masterwork Double Ringed Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/double_ringed_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-double-ringed-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/double-ringed-orb",
+        "form": "Focus",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/double_ringed_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "42bea69f8038a54d",
+    "name": "Masterwork Extraction Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/extraction_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-extraction-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/extraction-orb",
+        "form": "Focus",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/extraction_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "8fba0c2b60d32dd6",
+    "name": "Masterwork Unstable Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/unstable_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-unstable-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/unstable-orb",
+        "form": "Focus",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/unstable_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c80d4f17d1a910fb",
+    "name": "Masterwork Smoking Orb",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/smoking_orb.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-smoking-orb",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/smoking-orb",
+        "form": "Focus",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/smoking_orb.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "ea0d2a2e4a4c23f2",
+    "name": "Masterwork Crystal Ball",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_ball.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-crystal-ball",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-ball",
+        "form": "Wondrous",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_ball.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e99d82000ac85f99",
+    "name": "Masterwork Crystal Eye",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_eye.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-crystal-eye",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-eye",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_eye.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "ac33164e9c0dcdea",
+    "name": "Masterwork Crystal Cluster",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_cluster.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-crystal-cluster",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-cluster",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_cluster.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "69e81b1177913356",
+    "name": "Masterwork Crystal Growth",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_growth.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-crystal-growth",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-growth",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_growth.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7ea17fc80ac46547",
+    "name": "Masterwork Crystal Bars",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_bars.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-crystal-bars",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-bars",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_bars.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "61392019f04797c0",
+    "name": "Masterwork Crystal Shine",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/crystal_shine.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-crystal-shine",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/crystal-shine",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/crystal_shine.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "153cbddb22860e57",
+    "name": "Masterwork Floating Crystal",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/floating_crystal.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-floating-crystal",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/floating-crystal",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/floating_crystal.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "43c06bc77410713c",
+    "name": "Masterwork Fire Gem",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/fire_gem.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 112.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-fire-gem",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/fire-gem",
+        "form": "Wondrous",
+        "normalPriceGp": 75.0,
+        "priceGp": 112.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/fire_gem.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "bfb5c4473a07fe84",
+    "name": "Masterwork Gems",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/gems.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-gems",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/gems",
+        "form": "Wondrous",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/gems.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "5f2231143bb685be",
+    "name": "Masterwork Glowing Artifact",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/glowing_artifact.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-glowing-artifact",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/glowing-artifact",
+        "form": "Wondrous",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/glowing_artifact.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7400aef32c2310fc",
+    "name": "Masterwork Mirror Mirror",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/mirror_mirror.png",
+    "system": {
+      "weight": 0.5,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-mirror-mirror",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/mirror-mirror",
+        "form": "Wondrous",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0038",
+        "weightProxy": "Mirror, small steel",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/mirror_mirror.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e124c1792db94620",
+    "name": "Masterwork Shinto Shrine Mirror",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/shinto_shrine_mirror.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-shinto-shrine-mirror",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/shinto-shrine-mirror",
+        "form": "Wondrous",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/shinto_shrine_mirror.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "36f4894e70670bb4",
+    "name": "Masterwork Compass",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/compass.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-compass",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/compass",
+        "form": "Wondrous",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/compass.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "af3a71ccdaadf262",
+    "name": "Masterwork Astrolabe",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/astrolabe.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-astrolabe",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/astrolabe",
+        "form": "Wondrous",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/astrolabe.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "d3695ffbcf39bd89",
+    "name": "Masterwork Magic Broom",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/magic_broom.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-magic-broom",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/magic-broom",
+        "form": "Wondrous",
+        "normalPriceGp": 5.0,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/magic_broom.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "463ae0c75e65faad",
+    "name": "Masterwork Magic Lamp",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/magic_lamp.png",
+    "system": {
+      "weight": 3,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 18.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-magic-lamp",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/magic-lamp",
+        "form": "Wondrous",
+        "normalPriceGp": 12.0,
+        "priceGp": 18.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0034",
+        "weightProxy": "Lantern",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/magic_lamp.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b312a4e69e82ba58",
+    "name": "Masterwork Magic Satchel Holding",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/magic_satchel_holding.png",
+    "system": {
+      "weight": 0.5,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-magic-satchel-holding",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/magic-satchel-holding",
+        "form": "Wondrous",
+        "normalPriceGp": 5.0,
+        "priceGp": 7.5,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0008",
+        "weightProxy": "Belt Pouch",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/magic_satchel_holding.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e3d8b172a4a12a44",
+    "name": "Masterwork Voodoo Doll",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/voodoo_doll.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-voodoo-doll",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/voodoo-doll",
+        "form": "Wondrous",
+        "normalPriceGp": 5.0,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/voodoo_doll.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f0b6f7635b0c1768",
+    "name": "Masterwork Holy Symbol",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/holy_symbol.png",
+    "system": {
+      "weight": 1,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-holy-symbol",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/holy-symbol",
+        "form": "Wondrous",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0029",
+        "weightProxy": "Holy Symbol, silver",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/holy_symbol.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "1275fc67e8998b5d",
+    "name": "Masterwork Holy Grail",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/holy_grail.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 150.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-holy-grail",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/holy-grail",
+        "form": "Wondrous",
+        "normalPriceGp": 100.0,
+        "priceGp": 150.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/holy_grail.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "20ba08fc65904f74",
+    "name": "Masterwork Jeweled Chalice",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/jeweled_chalice.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 225.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-jeweled-chalice",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/jeweled-chalice",
+        "form": "Wondrous",
+        "normalPriceGp": 150.0,
+        "priceGp": 225.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/jeweled_chalice.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "3ba13167b70a0c34",
+    "name": "Masterwork Pentacle",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/pentacle.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-pentacle",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pentacle",
+        "form": "Wondrous",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/pentacle.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "fc7731ff58c258b4",
+    "name": "Masterwork Pentagram Rose",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/pentagram_rose.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-pentagram-rose",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/pentagram-rose",
+        "form": "Wondrous",
+        "normalPriceGp": 25.0,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/pentagram_rose.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "25c35c0e56a76e88",
+    "name": "Masterwork Moon Orbit",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/moon_orbit.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-moon-orbit",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/moon-orbit",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/moon_orbit.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "c0aeae4cc058647c",
+    "name": "Masterwork Rune Stone",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/rune_stone.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-rune-stone",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/rune-stone",
+        "form": "Wondrous",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/rune_stone.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "a250e882c94243e6",
+    "name": "Masterwork Heart Key",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/heart_key.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-heart-key",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/heart-key",
+        "form": "Wondrous",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/heart_key.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7f9b8aee360e87eb",
+    "name": "Masterwork Skull in Jar",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/skull_in_jar.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-skull-in-jar",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/skull-in-jar",
+        "form": "Wondrous",
+        "normalPriceGp": 10.0,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/skull_in_jar.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "8e123085133b37d9",
+    "name": "Masterwork Cauldron",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/cauldron.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-cauldron",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/cauldron",
+        "form": "Wondrous",
+        "normalPriceGp": 5.0,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/cauldron.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "72db6068e001d0d9",
+    "name": "Masterwork Black Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/black_book.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-black-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/black-book",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/black_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f14d12b1261ff065",
+    "name": "Masterwork White Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/white_book.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-white-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/white-book",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/white_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "69ddcdb5ef055351",
+    "name": "Masterwork Secret Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/secret_book.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-secret-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/secret-book",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/secret_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "8f181f37f2162a0f",
+    "name": "Masterwork Evil Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/evil_book.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-evil-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/evil-book",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/evil_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f8141fc296acb232",
+    "name": "Masterwork Open Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/open_book.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-open-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/open-book",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/open_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "e53adcee8af51db7",
+    "name": "Masterwork Book Aura",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/book_aura.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-book-aura",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/book-aura",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/book_aura.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "030d263e52a35760",
+    "name": "Masterwork Book Storm",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/book_storm.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-book-storm",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/book-storm",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/book_storm.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "0779c3af8d030e6e",
+    "name": "Masterwork Burning Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/burning_book.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-burning-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/burning-book",
+        "form": "Wondrous",
+        "normalPriceGp": 50.0,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/burning_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "1a5124fe5e78b8c0",
+    "name": "Masterwork Book Cover",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/book_cover.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 22.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-book-cover",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/book-cover",
+        "form": "Wondrous",
+        "normalPriceGp": 15.0,
+        "priceGp": 22.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/book_cover.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "8209defb214edaf6",
+    "name": "Masterwork Spell Book",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/spell_book.png",
+    "system": {
+      "weight": 3,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 22.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-spell-book",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/spell-book",
+        "form": "Wondrous",
+        "normalPriceGp": 15.0,
+        "priceGp": 22.5,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0055",
+        "weightProxy": "Spellbook (blank)",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/spell_book.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "7b538b322b40d701",
+    "name": "Masterwork Ring Box",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/ring_box.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-ring-box",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/ring-box",
+        "form": "Wondrous",
+        "normalPriceGp": 5.0,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/ring_box.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "b6c070ecd93b4777",
+    "name": "Masterwork Bracers",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/bracers.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 15.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-bracers",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/bracers",
+        "form": "Jewelry",
+        "normalPriceGp": 10,
+        "priceGp": 15.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/bracers.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "23cc8eabeae7b3c1",
+    "name": "Masterwork Torc",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/torc.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 75.0,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-torc",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/torc",
+        "form": "Jewelry",
+        "normalPriceGp": 50,
+        "priceGp": 75.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/torc.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "244600603de1b29b",
+    "name": "Masterwork Goggles",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/goggles.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 37.5,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-goggles",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/goggles",
+        "form": "Clothing",
+        "normalPriceGp": 25,
+        "priceGp": 37.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/goggles.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "f969c0f8df9f19fd",
+    "name": "Masterwork Badge",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/badge.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Jewelry",
+      "swid": "masterwork-badge",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/badge",
+        "form": "Jewelry",
+        "normalPriceGp": 5,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/badge.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "14ab43c48a6b04ee",
+    "name": "Masterwork Belt",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/belt.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Clothing",
+      "swid": "masterwork-belt",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/belt",
+        "form": "Clothing",
+        "normalPriceGp": 5,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/belt.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "9c4c47dea8f58e47",
+    "name": "Masterwork Carpet",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/carpet.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 60.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-carpet",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/carpet",
+        "form": "Wondrous",
+        "normalPriceGp": 40,
+        "priceGp": 60.0,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/carpet.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "ba771270743df36d",
+    "name": "Masterwork Musical Instrument",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/musical_instrument.png",
+    "system": {
+      "weight": 3,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-musical-instrument",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/musical-instrument",
+        "form": "Wondrous",
+        "normalPriceGp": 5,
+        "priceGp": 7.5,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0037",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/musical_instrument.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "397016a588dcb479",
+    "name": "Masterwork Rod",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/rod.png",
+    "system": {
+      "weight": 0,
+      "equippable": true,
+      "isAmmo": false,
+      "price": 7.5,
+      "quantity": 1,
+      "category": "Masterwork Focus",
+      "swid": "masterwork-rod",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/rod",
+        "form": "Focus",
+        "normalPriceGp": 5,
+        "priceGp": 7.5,
+        "sourceReference": "approved catalog",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/rod.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "cf514347e494dc66",
+    "name": "Masterwork Lantern",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/lantern.png",
+    "system": {
+      "weight": 3,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 18.0,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-lantern",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/lantern",
+        "form": "Wondrous",
+        "normalPriceGp": 12,
+        "priceGp": 18.0,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0034",
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/lantern.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  },
+  {
+    "_id": "92de401e05864226",
+    "name": "Masterwork Dice Bag",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/masterwork-magic-items/dice_bag.png",
+    "system": {
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "price": 1.5,
+      "quantity": 1,
+      "category": "Masterwork Wondrous",
+      "swid": "masterwork-dice-bag",
+      "description": "<p>Exceptional-quality mundane base for enchantment. It has no inherent magical benefits.</p>",
+      "isArcaneDevice": false,
+      "grants": [],
+      "powerPoints": {}
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "masterwork",
+        "key": "base/dice-bag",
+        "form": "Wondrous",
+        "normalPriceGp": 1,
+        "priceGp": 1.5,
+        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0048",
+        "weightProxy": "Sack, small",
+        "weightProvisional": true,
+        "artworkPending": false,
+        "plannedIcon": "assets/icons/masterwork-magic-items/dice_bag.png",
+        "provisionalArtwork": true,
+        "artworkSource": "generated-draft"
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "masterwork-weapons",
+    "count": 66,
+    "source": "data/masterwork-weapons.json"
+  },
+  {
+    "name": "masterwork-armor-shields",
+    "count": 31,
+    "source": "data/masterwork-armor-shields.json"
+  },
+  {
+    "name": "masterwork-magic-items",
+    "count": 108,
+    "source": "data/masterwork-magic-items.json"
+  }
+]
