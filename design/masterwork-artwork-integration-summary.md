@@ -1,12 +1,15 @@
 # Masterwork artwork integration summary
 
-- Generated documents updated: 205
-- Unique bundled masterwork icons: 184
-- Masterwork Weapons icons: 56
-- Masterwork Armor & Shields icons: 20
-- Masterwork Magic Items icons: 108
+- Masterwork documents: 205
+- Unique bundled masterwork icon paths: 184
+- Curated Drive source files integrated by exact filename: 167 (used by 188 documents)
+- Provisional generated paths retained: 17
+- Curated masterwork weapon icons: 49 of 56 paths
+- Curated masterwork armor & shield icons: 20 of 20 paths
+- Curated magic item base icons: 98 of 108 paths
+- Source file IDs and SHA-256 values: `data/masterwork-asset-map.json` and `data/masterwork-asset-sha256.json`
 
-## Missing catalog icon mappings resolved
+## Catalog icon paths
 
 - `base/arrow` → `assets/icons/masterwork-weapons/arrow.png`
 - `base/bolt` → `assets/icons/masterwork-weapons/bolt.png`
@@ -25,3 +28,5 @@
 - `base/rod` → `assets/icons/masterwork-magic-items/rod.png`
 - `base/lantern` → `assets/icons/masterwork-magic-items/lantern.png`
 - `base/dice-bag` → `assets/icons/masterwork-magic-items/dice_bag.png`
+
+The 17 source filenames that had no exact curated match are retained as provisional placeholders. See the `provisional` entries in the asset map; they are not considered final artwork.

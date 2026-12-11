@@ -46,7 +46,7 @@
       "weight": 3,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 306.0,
+      "price": 306,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-hand-axe",
@@ -62,14 +62,15 @@
         "kind": "masterwork",
         "key": "base/hand-axe",
         "form": "Weapon",
-        "normalPriceGp": 6.0,
-        "priceGp": 306.0,
+        "normalPriceGp": 6,
+        "priceGp": 306,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90000",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/axe_hand.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -124,7 +125,7 @@
       "weight": 6,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 310.0,
+      "price": 310,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-battle-axe",
@@ -140,14 +141,15 @@
         "kind": "masterwork",
         "key": "base/battle-axe",
         "form": "Weapon",
-        "normalPriceGp": 10.0,
-        "priceGp": 310.0,
+        "normalPriceGp": 10,
+        "priceGp": 310,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0001",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/axe_battle.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -202,11 +204,11 @@
       "weight": 12,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 320.0,
+      "price": 320,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-great-axe",
-      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands; Parry \u22121.</p>",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Requires two hands; Parry −1.</p>",
       "isArcaneDevice": false,
       "grants": [],
       "powerPoints": {}
@@ -218,14 +220,15 @@
         "kind": "masterwork",
         "key": "base/great-axe",
         "form": "Weapon",
-        "normalPriceGp": 20.0,
-        "priceGp": 320.0,
+        "normalPriceGp": 20,
+        "priceGp": 320,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0002",
+        "weightProvisional": false,
         "originalAP": 3,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/axe_great.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -276,7 +279,7 @@
       "weight": 1,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 301.0,
+      "price": 301,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-chakram",
@@ -292,14 +295,15 @@
         "kind": "masterwork",
         "key": "base/chakram",
         "form": "Weapon",
-        "normalPriceGp": 1.0,
-        "priceGp": 301.0,
+        "normalPriceGp": 1,
+        "priceGp": 301,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90006",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/chakram.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -354,7 +358,7 @@
       "weight": 2,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 301.0,
+      "price": 301,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-light-club",
@@ -370,14 +374,15 @@
         "kind": "masterwork",
         "key": "base/light-club",
         "form": "Weapon",
-        "normalPriceGp": 1.0,
-        "priceGp": 301.0,
+        "normalPriceGp": 1,
+        "priceGp": 301,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0004",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/club.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -432,7 +437,7 @@
       "weight": 5,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 302.0,
+      "price": 302,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-heavy-club",
@@ -448,14 +453,15 @@
         "kind": "masterwork",
         "key": "base/heavy-club",
         "form": "Weapon",
-        "normalPriceGp": 2.0,
-        "priceGp": 302.0,
+        "normalPriceGp": 2,
+        "priceGp": 302,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0005",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/club.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -510,7 +516,7 @@
       "weight": 4,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 315.0,
+      "price": 315,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-cutlass",
@@ -526,14 +532,15 @@
         "kind": "masterwork",
         "key": "base/cutlass",
         "form": "Weapon",
-        "normalPriceGp": 15.0,
-        "priceGp": 315.0,
+        "normalPriceGp": 15,
+        "priceGp": 315,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0006",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/cutlass.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -584,7 +591,7 @@
       "weight": 1,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 302.0,
+      "price": 302,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-dagger-knife",
@@ -600,14 +607,15 @@
         "kind": "masterwork",
         "key": "base/dagger-knife",
         "form": "Weapon",
-        "normalPriceGp": 2.0,
-        "priceGp": 302.0,
+        "normalPriceGp": 2,
+        "priceGp": 302,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90013",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/dagger_knife.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -662,7 +670,7 @@
       "weight": 5,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 308.0,
+      "price": 308,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-flail",
@@ -678,14 +686,15 @@
         "kind": "masterwork",
         "key": "base/flail",
         "form": "Weapon",
-        "normalPriceGp": 8.0,
-        "priceGp": 308.0,
+        "normalPriceGp": 8,
+        "priceGp": 308,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0008",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/flail.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -740,7 +749,7 @@
       "weight": 10,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 315.0,
+      "price": 315,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-heavy-flail",
@@ -756,14 +765,15 @@
         "kind": "masterwork",
         "key": "base/heavy-flail",
         "form": "Weapon",
-        "normalPriceGp": 15.0,
-        "priceGp": 315.0,
+        "normalPriceGp": 15,
+        "priceGp": 315,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0009",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/flail.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -818,7 +828,7 @@
       "weight": 8,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 375.0,
+      "price": 375,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-falchion",
@@ -834,14 +844,15 @@
         "kind": "masterwork",
         "key": "base/falchion",
         "form": "Weapon",
-        "normalPriceGp": 75.0,
-        "priceGp": 375.0,
+        "normalPriceGp": 75,
+        "priceGp": 375,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0010",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/falchion.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -896,7 +907,7 @@
       "weight": 10,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 308.0,
+      "price": 308,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-glaive",
@@ -912,14 +923,15 @@
         "kind": "masterwork",
         "key": "base/glaive",
         "form": "Weapon",
-        "normalPriceGp": 8.0,
-        "priceGp": 308.0,
+        "normalPriceGp": 8,
+        "priceGp": 308,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0011",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/glaive.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -974,7 +986,7 @@
       "weight": 12,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 309.0,
+      "price": 309,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-guisarme",
@@ -990,14 +1002,15 @@
         "kind": "masterwork",
         "key": "base/guisarme",
         "form": "Weapon",
-        "normalPriceGp": 9.0,
-        "priceGp": 309.0,
+        "normalPriceGp": 9,
+        "priceGp": 309,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0012",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/guisarme.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1052,7 +1065,7 @@
       "weight": 12,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 310.0,
+      "price": 310,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-halberd",
@@ -1068,14 +1081,15 @@
         "kind": "masterwork",
         "key": "base/halberd",
         "form": "Weapon",
-        "normalPriceGp": 10.0,
-        "priceGp": 310.0,
+        "normalPriceGp": 10,
+        "priceGp": 310,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0013",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/halberd.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1130,7 +1144,7 @@
       "weight": 3,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 350.0,
+      "price": 350,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-katana",
@@ -1146,14 +1160,15 @@
         "kind": "masterwork",
         "key": "base/katana",
         "form": "Weapon",
-        "normalPriceGp": 50.0,
-        "priceGp": 350.0,
+        "normalPriceGp": 50,
+        "priceGp": 350,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0014",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/katana.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1208,7 +1223,7 @@
       "weight": 10,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 310.0,
+      "price": 310,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-lance",
@@ -1224,14 +1239,15 @@
         "kind": "masterwork",
         "key": "base/lance",
         "form": "Weapon",
-        "normalPriceGp": 10.0,
-        "priceGp": 310.0,
+        "normalPriceGp": 10,
+        "priceGp": 310,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0015",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/lance.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1286,7 +1302,7 @@
       "weight": 4,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 305.0,
+      "price": 305,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-light-mace",
@@ -1302,14 +1318,15 @@
         "kind": "masterwork",
         "key": "base/light-mace",
         "form": "Weapon",
-        "normalPriceGp": 5.0,
-        "priceGp": 305.0,
+        "normalPriceGp": 5,
+        "priceGp": 305,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0016",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/mace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1364,7 +1381,7 @@
       "weight": 8,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 312.0,
+      "price": 312,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-heavy-mace",
@@ -1380,14 +1397,15 @@
         "kind": "masterwork",
         "key": "base/heavy-mace",
         "form": "Weapon",
-        "normalPriceGp": 12.0,
-        "priceGp": 312.0,
+        "normalPriceGp": 12,
+        "priceGp": 312,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0017",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/mace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1442,7 +1460,7 @@
       "weight": 10,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 315.0,
+      "price": 315,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-mancatcher",
@@ -1458,14 +1476,15 @@
         "kind": "masterwork",
         "key": "base/mancatcher",
         "form": "Weapon",
-        "normalPriceGp": 15.0,
-        "priceGp": 315.0,
+        "normalPriceGp": 15,
+        "priceGp": 315,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0018",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/mancatcher.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1520,7 +1539,7 @@
       "weight": 5,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 312.0,
+      "price": 312,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-meteor-hammer",
@@ -1536,14 +1555,15 @@
         "kind": "masterwork",
         "key": "base/meteor-hammer",
         "form": "Weapon",
-        "normalPriceGp": 12.0,
-        "priceGp": 312.0,
+        "normalPriceGp": 12,
+        "priceGp": 312,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0019",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/meteor_hammer.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1598,7 +1618,7 @@
       "weight": 6,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 308.0,
+      "price": 308,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-morningstar",
@@ -1614,14 +1634,15 @@
         "kind": "masterwork",
         "key": "base/morningstar",
         "form": "Weapon",
-        "normalPriceGp": 8.0,
-        "priceGp": 308.0,
+        "normalPriceGp": 8,
+        "priceGp": 308,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0020",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/morningstar.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1676,7 +1697,7 @@
       "weight": 10,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 312.0,
+      "price": 312,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-maul",
@@ -1692,14 +1713,15 @@
         "kind": "masterwork",
         "key": "base/maul",
         "form": "Weapon",
-        "normalPriceGp": 12.0,
-        "priceGp": 312.0,
+        "normalPriceGp": 12,
+        "priceGp": 312,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0021",
+        "weightProvisional": false,
         "originalAP": 2,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/maul.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1754,7 +1776,7 @@
       "weight": 18,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 320.0,
+      "price": 320,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-pike",
@@ -1770,14 +1792,15 @@
         "kind": "masterwork",
         "key": "base/pike",
         "form": "Weapon",
-        "normalPriceGp": 20.0,
-        "priceGp": 320.0,
+        "normalPriceGp": 20,
+        "priceGp": 320,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0022",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/pike.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1832,7 +1855,7 @@
       "weight": 2,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 320.0,
+      "price": 320,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-rapier",
@@ -1848,14 +1871,15 @@
         "kind": "masterwork",
         "key": "base/rapier",
         "form": "Weapon",
-        "normalPriceGp": 20.0,
-        "priceGp": 320.0,
+        "normalPriceGp": 20,
+        "priceGp": 320,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0023",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/rapier.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1910,7 +1934,7 @@
       "weight": 12,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 310.0,
+      "price": 310,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-ranseur",
@@ -1926,14 +1950,15 @@
         "kind": "masterwork",
         "key": "base/ranseur",
         "form": "Weapon",
-        "normalPriceGp": 10.0,
-        "priceGp": 310.0,
+        "normalPriceGp": 10,
+        "priceGp": 310,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0024",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/ranseur.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1988,7 +2013,7 @@
       "weight": 1,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 302.0,
+      "price": 302,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-sap",
@@ -2004,14 +2029,15 @@
         "kind": "masterwork",
         "key": "base/sap",
         "form": "Weapon",
-        "normalPriceGp": 2.0,
-        "priceGp": 302.0,
+        "normalPriceGp": 2,
+        "priceGp": 302,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0025",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/billy_club_baton_sap.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2066,7 +2092,7 @@
       "weight": 4,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 315.0,
+      "price": 315,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-scimitar",
@@ -2082,14 +2108,15 @@
         "kind": "masterwork",
         "key": "base/scimitar",
         "form": "Weapon",
-        "normalPriceGp": 15.0,
-        "priceGp": 315.0,
+        "normalPriceGp": 15,
+        "priceGp": 315,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0026",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/scimitar.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2144,7 +2171,7 @@
       "weight": 10,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 318.0,
+      "price": 318,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-scythe",
@@ -2160,14 +2187,15 @@
         "kind": "masterwork",
         "key": "base/scythe",
         "form": "Weapon",
-        "normalPriceGp": 18.0,
-        "priceGp": 318.0,
+        "normalPriceGp": 18,
+        "priceGp": 318,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0027",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/scythe.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2222,7 +2250,7 @@
       "weight": 2,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 303.0,
+      "price": 303,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-sickle",
@@ -2238,14 +2266,15 @@
         "kind": "masterwork",
         "key": "base/sickle",
         "form": "Weapon",
-        "normalPriceGp": 3.0,
-        "priceGp": 303.0,
+        "normalPriceGp": 3,
+        "priceGp": 303,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0028",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sickle.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2287,7 +2316,7 @@
       "weight": 3,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 301.0,
+      "price": 301,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-short-spear-javelin",
@@ -2303,14 +2332,15 @@
         "kind": "masterwork",
         "key": "base/short-spear-javelin",
         "form": "Weapon",
-        "normalPriceGp": 1.0,
-        "priceGp": 301.0,
+        "normalPriceGp": 1,
+        "priceGp": 301,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90015",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/short_spear_javelin.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2361,7 +2391,7 @@
       "weight": 6,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 302.0,
+      "price": 302,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-spear",
@@ -2377,14 +2407,15 @@
         "kind": "masterwork",
         "key": "base/spear",
         "form": "Weapon",
-        "normalPriceGp": 2.0,
-        "priceGp": 302.0,
+        "normalPriceGp": 2,
+        "priceGp": 302,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90018",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/spear.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2439,7 +2470,7 @@
       "weight": 6,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 308.0,
+      "price": 308,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-spiked-chain",
@@ -2455,14 +2486,15 @@
         "kind": "masterwork",
         "key": "base/spiked-chain",
         "form": "Weapon",
-        "normalPriceGp": 8.0,
-        "priceGp": 308.0,
+        "normalPriceGp": 8,
+        "priceGp": 308,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0031",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/spiked_chain.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2517,7 +2549,7 @@
       "weight": 1,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 305.0,
+      "price": 305,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-spiked-gauntlet",
@@ -2533,14 +2565,15 @@
         "kind": "masterwork",
         "key": "base/spiked-gauntlet",
         "form": "Weapon",
-        "normalPriceGp": 5.0,
-        "priceGp": 305.0,
+        "normalPriceGp": 5,
+        "priceGp": 305,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0032",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/spiked_gauntlet.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2595,7 +2628,7 @@
       "weight": 4,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 300.0,
+      "price": 300,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-quarterstaff",
@@ -2611,14 +2644,15 @@
         "kind": "masterwork",
         "key": "base/quarterstaff",
         "form": "Weapon",
-        "normalPriceGp": 0.0,
-        "priceGp": 300.0,
+        "normalPriceGp": 0,
+        "priceGp": 300,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0033",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/staff_quarterstaff.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2673,7 +2707,7 @@
       "weight": 6,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 335.0,
+      "price": 335,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-bastard-sword",
@@ -2689,14 +2723,15 @@
         "kind": "masterwork",
         "key": "base/bastard-sword",
         "form": "Weapon",
-        "normalPriceGp": 35.0,
-        "priceGp": 335.0,
+        "normalPriceGp": 35,
+        "priceGp": 335,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0034",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sword_bastard.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2751,7 +2786,7 @@
       "weight": 8,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 350.0,
+      "price": 350,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-great-sword",
@@ -2767,14 +2802,15 @@
         "kind": "masterwork",
         "key": "base/great-sword",
         "form": "Weapon",
-        "normalPriceGp": 50.0,
-        "priceGp": 350.0,
+        "normalPriceGp": 50,
+        "priceGp": 350,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0035",
+        "weightProvisional": false,
         "originalAP": 2,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sword_great.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2829,7 +2865,7 @@
       "weight": 3,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 320.0,
+      "price": 320,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-hook-sword",
@@ -2845,14 +2881,15 @@
         "kind": "masterwork",
         "key": "base/hook-sword",
         "form": "Weapon",
-        "normalPriceGp": 20.0,
-        "priceGp": 320.0,
+        "normalPriceGp": 20,
+        "priceGp": 320,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0036",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sword_hook.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2907,7 +2944,7 @@
       "weight": 4,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 315.0,
+      "price": 315,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-long-sword",
@@ -2923,14 +2960,15 @@
         "kind": "masterwork",
         "key": "base/long-sword",
         "form": "Weapon",
-        "normalPriceGp": 15.0,
-        "priceGp": 315.0,
+        "normalPriceGp": 15,
+        "priceGp": 315,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0037",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sword_long.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2985,7 +3023,7 @@
       "weight": 2,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 310.0,
+      "price": 310,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-short-sword",
@@ -3001,14 +3039,15 @@
         "kind": "masterwork",
         "key": "base/short-sword",
         "form": "Weapon",
-        "normalPriceGp": 10.0,
-        "priceGp": 310.0,
+        "normalPriceGp": 10,
+        "priceGp": 310,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0038",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sword_short.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3059,7 +3098,7 @@
       "weight": 4,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 315.0,
+      "price": 315,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-trident",
@@ -3075,14 +3114,15 @@
         "kind": "masterwork",
         "key": "base/trident",
         "form": "Weapon",
-        "normalPriceGp": 15.0,
-        "priceGp": 315.0,
+        "normalPriceGp": 15,
+        "priceGp": 315,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90019",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/trident.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3137,7 +3177,7 @@
       "weight": 5,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 312.0,
+      "price": 312,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-warhammer",
@@ -3153,14 +3193,15 @@
         "kind": "masterwork",
         "key": "base/warhammer",
         "form": "Weapon",
-        "normalPriceGp": 12.0,
-        "priceGp": 312.0,
+        "normalPriceGp": 12,
+        "priceGp": 312,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0040",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/warhammer.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3215,11 +3256,11 @@
       "weight": 2,
       "ppReloadCost": 2,
       "equippable": true,
-      "price": 305.0,
+      "price": 305,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-whip",
-      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 2; Parry \u22121; on a raise may entangle instead of adding bonus damage.</p>",
+      "description": "<p>Masterwork craftsmanship increases armor penetration by 1.</p><p>Reach 2; Parry −1; on a raise may entangle instead of adding bonus damage.</p>",
       "isArcaneDevice": false,
       "grants": [],
       "powerPoints": {}
@@ -3231,14 +3272,15 @@
         "kind": "masterwork",
         "key": "base/whip",
         "form": "Weapon",
-        "normalPriceGp": 5.0,
-        "priceGp": 305.0,
+        "normalPriceGp": 5,
+        "priceGp": 305,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.uzpkmDl780zz0041",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/whip.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3280,7 +3322,7 @@
       "weight": 2,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 305.0,
+      "price": 305,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-bolas",
@@ -3296,14 +3338,15 @@
         "kind": "masterwork",
         "key": "base/bolas",
         "form": "Weapon",
-        "normalPriceGp": 5.0,
-        "priceGp": 305.0,
+        "normalPriceGp": 5,
+        "priceGp": 305,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90001",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/bolas.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3345,7 +3388,7 @@
       "weight": 1,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 302.0,
+      "price": 302,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-blowgun",
@@ -3361,14 +3404,15 @@
         "kind": "masterwork",
         "key": "base/blowgun",
         "form": "Weapon",
-        "normalPriceGp": 2.0,
-        "priceGp": 302.0,
+        "normalPriceGp": 2,
+        "priceGp": 302,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90002",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/blowgun.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3410,7 +3454,7 @@
       "weight": 2,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 330.0,
+      "price": 330,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-short-bow",
@@ -3426,14 +3470,15 @@
         "kind": "masterwork",
         "key": "base/short-bow",
         "form": "Weapon",
-        "normalPriceGp": 30.0,
-        "priceGp": 330.0,
+        "normalPriceGp": 30,
+        "priceGp": 330,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90003",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/bow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3475,7 +3520,7 @@
       "weight": 3,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 375.0,
+      "price": 375,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-long-bow",
@@ -3491,14 +3536,15 @@
         "kind": "masterwork",
         "key": "base/long-bow",
         "form": "Weapon",
-        "normalPriceGp": 75.0,
-        "priceGp": 375.0,
+        "normalPriceGp": 75,
+        "priceGp": 375,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90004",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/bow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3540,7 +3586,7 @@
       "weight": 3,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 400.0,
+      "price": 400,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-composite-bow",
@@ -3556,14 +3602,15 @@
         "kind": "masterwork",
         "key": "base/composite-bow",
         "form": "Weapon",
-        "normalPriceGp": 100.0,
-        "priceGp": 400.0,
+        "normalPriceGp": 100,
+        "priceGp": 400,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90005",
+        "weightProvisional": false,
         "originalAP": 1,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/bow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3605,7 +3652,7 @@
       "weight": 2,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 320.0,
+      "price": 320,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-hand-crossbow",
@@ -3621,14 +3668,15 @@
         "kind": "masterwork",
         "key": "base/hand-crossbow",
         "form": "Weapon",
-        "normalPriceGp": 20.0,
-        "priceGp": 320.0,
+        "normalPriceGp": 20,
+        "priceGp": 320,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90007",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3681,7 +3729,7 @@
       "weight": 3,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 460.0,
+      "price": 460,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-repeating-hand-crossbow",
@@ -3697,14 +3745,15 @@
         "kind": "masterwork",
         "key": "base/repeating-hand-crossbow",
         "form": "Weapon",
-        "normalPriceGp": 160.0,
-        "priceGp": 460.0,
+        "normalPriceGp": 160,
+        "priceGp": 460,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90008",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3746,7 +3795,7 @@
       "weight": 5,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 335.0,
+      "price": 335,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-light-crossbow",
@@ -3762,14 +3811,15 @@
         "kind": "masterwork",
         "key": "base/light-crossbow",
         "form": "Weapon",
-        "normalPriceGp": 35.0,
-        "priceGp": 335.0,
+        "normalPriceGp": 35,
+        "priceGp": 335,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90009",
+        "weightProvisional": false,
         "originalAP": 2,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3811,7 +3861,7 @@
       "weight": 8,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 550.0,
+      "price": 550,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-repeating-light-crossbow",
@@ -3827,14 +3877,15 @@
         "kind": "masterwork",
         "key": "base/repeating-light-crossbow",
         "form": "Weapon",
-        "normalPriceGp": 250.0,
-        "priceGp": 550.0,
+        "normalPriceGp": 250,
+        "priceGp": 550,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90010",
+        "weightProvisional": false,
         "originalAP": 2,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3876,7 +3927,7 @@
       "weight": 8,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 350.0,
+      "price": 350,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-heavy-crossbow",
@@ -3892,14 +3943,15 @@
         "kind": "masterwork",
         "key": "base/heavy-crossbow",
         "form": "Weapon",
-        "normalPriceGp": 50.0,
-        "priceGp": 350.0,
+        "normalPriceGp": 50,
+        "priceGp": 350,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90011",
+        "weightProvisional": false,
         "originalAP": 2,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3941,7 +3993,7 @@
       "weight": 12,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 700.0,
+      "price": 700,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-repeating-heavy-crossbow",
@@ -3957,14 +4009,15 @@
         "kind": "masterwork",
         "key": "base/repeating-heavy-crossbow",
         "form": "Weapon",
-        "normalPriceGp": 400.0,
-        "priceGp": 700.0,
+        "normalPriceGp": 400,
+        "priceGp": 700,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90012",
+        "weightProvisional": false,
         "originalAP": 2,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/crossbow.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4006,7 +4059,7 @@
       "weight": 8,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 320.0,
+      "price": 320,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-weighted-net",
@@ -4022,14 +4075,15 @@
         "kind": "masterwork",
         "key": "base/weighted-net",
         "form": "Weapon",
-        "normalPriceGp": 20.0,
-        "priceGp": 320.0,
+        "normalPriceGp": 20,
+        "priceGp": 320,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90014",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/net_weighted.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4071,7 +4125,7 @@
       "weight": 0,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 301.0,
+      "price": 301,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-shuriken",
@@ -4087,14 +4141,15 @@
         "kind": "masterwork",
         "key": "base/shuriken",
         "form": "Weapon",
-        "normalPriceGp": 1.0,
-        "priceGp": 301.0,
+        "normalPriceGp": 1,
+        "priceGp": 301,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90016",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/shuriken.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4136,7 +4191,7 @@
       "weight": 1,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 300.0,
+      "price": 300,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-sling",
@@ -4152,14 +4207,15 @@
         "kind": "masterwork",
         "key": "base/sling",
         "form": "Weapon",
-        "normalPriceGp": 0.0,
-        "priceGp": 300.0,
+        "normalPriceGp": 0,
+        "priceGp": 300,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.gwkrWnCEl0V90017",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/sling.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4218,7 +4274,7 @@
       "weight": 12,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 600.0,
+      "price": 600,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-blunderbuss",
@@ -4234,14 +4290,15 @@
         "kind": "masterwork",
         "key": "base/blunderbuss",
         "form": "Weapon",
-        "normalPriceGp": 300.0,
-        "priceGp": 600.0,
+        "normalPriceGp": 300,
+        "priceGp": 600,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.wdxCsLeonFjU0000",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/blunderbuss.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4283,7 +4340,7 @@
       "weight": 3,
       "ppReloadCost": 0,
       "equippable": true,
-      "price": 450.0,
+      "price": 450,
       "quantity": 1,
       "category": "Masterwork Weapon",
       "swid": "masterwork-flintlock-pistol",
@@ -4299,14 +4356,15 @@
         "kind": "masterwork",
         "key": "base/flintlock-pistol",
         "form": "Weapon",
-        "normalPriceGp": 150.0,
-        "priceGp": 450.0,
+        "normalPriceGp": 150,
+        "priceGp": 450,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.wdxCsLeonFjU0001",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/flintlock_pistol.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4367,11 +4425,12 @@
         "normalPriceGp": 300,
         "priceGp": 600,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-weapons.Item.wdxCsLeonFjU0002",
+        "weightProvisional": false,
         "originalAP": 0,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-weapons/musket.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -4403,6 +4462,7 @@
         "normalPriceGp": 0.05,
         "priceGp": 6.05,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0000",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",
@@ -4443,6 +4503,7 @@
         "normalPriceGp": 0.1,
         "priceGp": 6.1,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0001",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",
@@ -4483,6 +4544,7 @@
         "normalPriceGp": 0.05,
         "priceGp": 6.05,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0002",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",
@@ -4523,6 +4585,7 @@
         "normalPriceGp": 1,
         "priceGp": 7,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0003",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",
@@ -4564,6 +4627,7 @@
         "normalPriceGp": 1,
         "priceGp": 7,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0003",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",
@@ -4605,6 +4669,7 @@
         "normalPriceGp": 0.1,
         "priceGp": 6.1,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0004",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",
@@ -4645,6 +4710,7 @@
         "normalPriceGp": 0.02,
         "priceGp": 6.02,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.wYPPOcfBbmHR0005",
+        "weightProvisional": false,
         "masterworkAmmo": true,
         "rangePenaltyReduction": 1,
         "rangeBands": "long,extreme",

@@ -9,7 +9,7 @@ const docs=packIndex.flatMap(p=>read(p.source)); const byKey=new Map(docs.map(d=
 const expected={ 'components-catalysts':90,'components-reagents':5,'components-binders':30,'components-amplifiers':5,'components-matrices':5,'components-catalyst-doses':90,'components-reagent-dust':5,'components-amplifier-essences':5,'components-vessels':20,'components-relics':13 };
 const prices={ 'components-catalysts':[500,1000,2000,4000,8000],'components-reagents':[300,600,1200,2400,4800],'components-binders':[200,400,800,1600,3200],'components-amplifiers':[500,1000,2000,4000,8000],'components-matrices':[150,400,700,900,1000],'components-catalyst-doses':[15,30,45,60,75],'components-reagent-dust':[10,20,30,40,50],'components-amplifier-essences':[20,40,100,200,400],'components-vessels':[5,10,25,50,100]};
 test('manifest, all 268 IDs, SWIDs, tier prices, and flags',()=>{
-  assert.equal(manifest.id,ID);assert.equal(manifest.compatibility.minimum,'14');assert.equal(manifest.packs.length,10);assert.equal(docs.length,268);
+  assert.equal(manifest.id,ID);assert.equal(manifest.compatibility.minimum,'14');assert.equal(manifest.packs.length,13);assert.equal(docs.length,268);
   assert.equal(new Set(docs.map(d=>d._id)).size,268); assert.equal(new Set(docs.map(d=>d.system.swid)).size,268);
   assert.equal(Object.keys(refs).length,268);
   for(const p of packIndex){const items=read(p.source);assert.equal(items.length,expected[p.name]);assert.equal(p.count,items.length);assert.ok(manifest.packs.some(m=>m.name===p.name&&m.type==='Item'&&m.system==='swade'));

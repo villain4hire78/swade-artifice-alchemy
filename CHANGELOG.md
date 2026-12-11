@@ -1,11 +1,20 @@
 # Changelog
 
+## 0.2.0 — DEV masterwork library
+- Registered three masterwork Item compendiums under the `Masterwork Items` folder.
+- Added strict GM-only masterwork initialization, validation, and stable UUID lookup APIs; added combined library initialization and validation.
+- Preserved all 205 masterwork Item IDs; verified all 280 masterwork base references and quantity-adjusted prices within the 348 approved recipe designs.
+- Added automated regression coverage and SHA-256 verification for the provisional masterwork artwork.
+- Updated DEV prerelease packaging and blocked stable packaging until masterwork artwork is no longer marked provisional.
+- Integrated 167 exact-match curated masterwork assets (188 documents); 17 unmatched paths remain provisional and block stable publication.
+- Recorded Fantasy Companion sources for the 97 mundane masterwork equipment weights; explicitly marked all 108 magic-item base weights provisional until sourced.
+
 ## 0.1.0 — DEV foundation
 - Added 10 SWADE Gear compendium definitions and 268 canonical component documents.
 - Preserved component keys and IDs used by the approved 348-recipe catalog.
 - Added per-pack icon mapping, strict local staging utility, and explicit GM initialization/validation.
 - Added schema, price, reference, and initializer mock tests.
-- Pending: native LevelDB initialization and live DEV validation, masterwork and finished items, recipes and automation.
+- Pending: native LevelDB initialization and live DEV validation, finished items, recipes and automation.
 
 ### Repository preparation
 - Adopted the MIT license.

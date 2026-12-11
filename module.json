@@ -2,7 +2,7 @@
   "id": "swade-artifice-alchemy",
   "title": "SWADE – Artifice & Alchemy",
   "description": "Ranked crafting components and integration foundation for the Artifice & Alchemy crafting system.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "Jeremy Colantonio"
@@ -132,6 +132,27 @@
       "path": "packs/components-relics",
       "type": "Item",
       "system": "swade"
+    },
+    {
+      "name": "masterwork-weapons",
+      "label": "A&A – Masterwork Weapons & Ammunition",
+      "path": "packs/masterwork-weapons",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "masterwork-armor-shields",
+      "label": "A&A – Masterwork Armor, Barding & Shields",
+      "path": "packs/masterwork-armor-shields",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "masterwork-magic-items",
+      "label": "A&A – Masterwork Magic Item Bases",
+      "path": "packs/masterwork-magic-items",
+      "type": "Item",
+      "system": "swade"
     }
   ],
   "packFolders": [
@@ -156,6 +177,17 @@
             "components-amplifier-essences",
             "components-vessels",
             "components-relics"
+          ],
+          "folders": []
+        },
+        {
+          "name": "Masterwork Items",
+          "color": "#564870",
+          "sorting": "a",
+          "packs": [
+            "masterwork-weapons",
+            "masterwork-armor-shields",
+            "masterwork-magic-items"
           ],
           "folders": []
         }

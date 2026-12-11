@@ -15,6 +15,7 @@ jobs:
           node-version: '22'
       - run: npm test
       - run: node tools/verify-assets.mjs
+      - run: node tools/verify-masterwork-assets.mjs
       - name: Validate release prerequisites and set manifest version
         env:
           TAG: ${{ github.event.release.tag_name }}
@@ -29,6 +30,11 @@ jobs:
               folder=pathlib.Path(pack['path']); assert (folder/'CURRENT').is_file() and list(folder.glob('MANIFEST-*')), f'Initialize native LevelDB first: {folder}'
           for a in json.loads(pathlib.Path('data/asset-map.json').read_text()):
               f=pathlib.Path(a['destination']); assert f.is_file() and f.open('rb').read(8)==b'\x89PNG\r\n\x1a\n', f'Missing/invalid icon: {f}'
+          for pack in json.loads(pathlib.Path('data/masterwork-pack-index.json').read_text()):
+              for item in json.loads(pathlib.Path(pack['source']).read_text()):
+                  flags=item['flags']['swade-artifice-alchemy']
+                  assert not flags.get('provisionalArtwork', False), f"Replace provisional artwork before stable release: {item['name']}"
+                  assert not flags.get('weightProvisional', False), f"Verify provisional equipment weight before stable release: {item['name']}"
           m['version']=tag[1:]; m['url']=f'https://github.com/{repo}'; m['manifest']=m['url']+'/releases/latest/download/module.json'; m['download']=m['url']+f'/releases/download/{tag}/module.zip'
           p.write_text(json.dumps(m,indent=2)+'\n')
           PY

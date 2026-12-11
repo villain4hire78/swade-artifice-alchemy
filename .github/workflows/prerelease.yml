@@ -15,6 +15,7 @@ jobs:
           node-version: '22'
       - run: npm test
       - run: node tools/verify-assets.mjs
+      - run: node tools/verify-masterwork-assets.mjs
       - name: Build bootstrap package
         env:
           TAG: ${{ github.event.release.tag_name }}

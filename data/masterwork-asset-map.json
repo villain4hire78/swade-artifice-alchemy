@@ -1,738 +1,1307 @@
 [
   {
     "destination": "assets/icons/masterwork-armor-shields/barding_cloth.png",
-    "source": "generated/masterwork/barding_cloth.png"
+    "source": "Google Drive item_icons/armor_shields/barding_cloth.png",
+    "sourceDriveFileId": "1gnnJd7Djnm_OhRqLD623R38iAysa623-",
+    "sourceUrl": "https://drive.google.com/file/d/1gnnJd7Djnm_OhRqLD623R38iAysa623-/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/barding_leather.png",
-    "source": "generated/masterwork/barding_leather.png"
+    "source": "Google Drive item_icons/armor_shields/barding_leather.png",
+    "sourceDriveFileId": "11Hh7ryXOpbvmxxz0_DjsttjkyCGfT0T7",
+    "sourceUrl": "https://drive.google.com/file/d/11Hh7ryXOpbvmxxz0_DjsttjkyCGfT0T7/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/breastplate.png",
-    "source": "generated/masterwork/breastplate.png"
+    "source": "Google Drive item_icons/armor_shields/breastplate.png",
+    "sourceDriveFileId": "1pXOqlGGeLNVUJz-8vo_HNFQ0zg3InSw3",
+    "sourceUrl": "https://drive.google.com/file/d/1pXOqlGGeLNVUJz-8vo_HNFQ0zg3InSw3/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/cap_helmet.png",
-    "source": "generated/masterwork/cap_helmet.png"
+    "source": "Google Drive item_icons/armor_shields/cap_helmet.png",
+    "sourceDriveFileId": "1REbKaSQ_1eYtLqRlX6zgE0BFAJB9osFD",
+    "sourceUrl": "https://drive.google.com/file/d/1REbKaSQ_1eYtLqRlX6zgE0BFAJB9osFD/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/chain_hood_pot_helm.png",
-    "source": "generated/masterwork/chain_hood_pot_helm.png"
+    "source": "Google Drive item_icons/armor_shields/chain_hood_pot_helm.png",
+    "sourceDriveFileId": "1I1IPerXHFhcVFJZLaL5ZWTCIoBDSwnGL",
+    "sourceUrl": "https://drive.google.com/file/d/1I1IPerXHFhcVFJZLaL5ZWTCIoBDSwnGL/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/chain_shirt.png",
-    "source": "generated/masterwork/chain_shirt.png"
+    "source": "Google Drive item_icons/armor_shields/chain_shirt.png",
+    "sourceDriveFileId": "1yw0rDZDLRNVuefX2A-yj8C4TEdoyYZUb",
+    "sourceUrl": "https://drive.google.com/file/d/1yw0rDZDLRNVuefX2A-yj8C4TEdoyYZUb/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/cloak_hood_armor.png",
-    "source": "generated/masterwork/cloak_hood_armor.png"
+    "source": "Google Drive item_icons/armor_shields/cloak_hood_armor.png",
+    "sourceDriveFileId": "1Q85KvfTcKDR0aOQ1s5Yvfcu6bQu28hWN",
+    "sourceUrl": "https://drive.google.com/file/d/1Q85KvfTcKDR0aOQ1s5Yvfcu6bQu28hWN/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/greaves.png",
-    "source": "generated/masterwork/greaves.png"
+    "source": "Google Drive item_icons/armor_shields/greaves.png",
+    "sourceDriveFileId": "1gz8_VLT7FpyJaNSc31yUFQMrGhGxaE8k",
+    "sourceUrl": "https://drive.google.com/file/d/1gz8_VLT7FpyJaNSc31yUFQMrGhGxaE8k/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/heavy_helm.png",
-    "source": "generated/masterwork/heavy_helm.png"
+    "source": "Google Drive item_icons/armor_shields/heavy_helm.png",
+    "sourceDriveFileId": "13BU75GjfoAObuE3GYzBataWCphBNX-k5",
+    "sourceUrl": "https://drive.google.com/file/d/13BU75GjfoAObuE3GYzBataWCphBNX-k5/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/heavy_helm_enclosed.png",
-    "source": "generated/masterwork/heavy_helm_enclosed.png"
+    "source": "Google Drive item_icons/armor_shields/heavy_helm_enclosed.png",
+    "sourceDriveFileId": "1OHYmF-WtHWPlRX48jBxHDe9icVUvCV95",
+    "sourceUrl": "https://drive.google.com/file/d/1OHYmF-WtHWPlRX48jBxHDe9icVUvCV95/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/leather_tunic_jacket.png",
-    "source": "generated/masterwork/leather_tunic_jacket.png"
+    "source": "Google Drive item_icons/armor_shields/leather_tunic_jacket.png",
+    "sourceDriveFileId": "1UmiucauFv0wTEQ4dZ1pfJk2hXfdbV6T-",
+    "sourceUrl": "https://drive.google.com/file/d/1UmiucauFv0wTEQ4dZ1pfJk2hXfdbV6T-/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/leggings.png",
-    "source": "generated/masterwork/leggings.png"
+    "source": "Google Drive item_icons/armor_shields/leggings.png",
+    "sourceDriveFileId": "1wcDA85rXgpQ4HUbCL7ZefXvapwPCIgJo",
+    "sourceUrl": "https://drive.google.com/file/d/1wcDA85rXgpQ4HUbCL7ZefXvapwPCIgJo/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/natural_shirt.png",
-    "source": "generated/masterwork/natural_shirt.png"
+    "source": "Google Drive item_icons/armor_shields/natural_shirt.png",
+    "sourceDriveFileId": "1eptwByg6cJCiDv-4W4XuPLLsGSEAD6sz",
+    "sourceUrl": "https://drive.google.com/file/d/1eptwByg6cJCiDv-4W4XuPLLsGSEAD6sz/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/shield_buckler_targ.png",
-    "source": "generated/masterwork/shield_buckler_targ.png"
+    "source": "Google Drive item_icons/armor_shields/shield_buckler_targ.png",
+    "sourceDriveFileId": "1ezhoI8L4MHKA3aEYqpt9kgVaGn_5Ypgb",
+    "sourceUrl": "https://drive.google.com/file/d/1ezhoI8L4MHKA3aEYqpt9kgVaGn_5Ypgb/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/shield_kite.png",
-    "source": "generated/masterwork/shield_kite.png"
+    "source": "Google Drive item_icons/armor_shields/shield_kite.png",
+    "sourceDriveFileId": "1goF6YwuUS3XPlJfcwacVK8Pr1L2O94p4",
+    "sourceUrl": "https://drive.google.com/file/d/1goF6YwuUS3XPlJfcwacVK8Pr1L2O94p4/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/shield_large_tower.png",
-    "source": "generated/masterwork/shield_large_tower.png"
+    "source": "Google Drive item_icons/armor_shields/shield_large_tower.png",
+    "sourceDriveFileId": "1BMZacfXKTt6rMvb1TNifoHZM0ZmIAh5r",
+    "sourceUrl": "https://drive.google.com/file/d/1BMZacfXKTt6rMvb1TNifoHZM0ZmIAh5r/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/shield_medium_round.png",
-    "source": "generated/masterwork/shield_medium_round.png"
+    "source": "Google Drive item_icons/armor_shields/shield_medium_round.png",
+    "sourceDriveFileId": "1KS_JejuiOjzaPZvIVdqMdMfG_pD3OUw-",
+    "sourceUrl": "https://drive.google.com/file/d/1KS_JejuiOjzaPZvIVdqMdMfG_pD3OUw-/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/shield_pavise.png",
-    "source": "generated/masterwork/shield_pavise.png"
+    "source": "Google Drive item_icons/armor_shields/shield_pavise.png",
+    "sourceDriveFileId": "1EW0tf5wsZ5y1FKvoj0Is6ANkT8nAs5Ky",
+    "sourceUrl": "https://drive.google.com/file/d/1EW0tf5wsZ5y1FKvoj0Is6ANkT8nAs5Ky/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/tunic_cloth_armor.png",
-    "source": "generated/masterwork/tunic_cloth_armor.png"
+    "source": "Google Drive item_icons/armor_shields/tunic_cloth_armor.png",
+    "sourceDriveFileId": "1DV8OPeQ6SQeZjbCEuG2yqKIpxMWnhd_9",
+    "sourceUrl": "https://drive.google.com/file/d/1DV8OPeQ6SQeZjbCEuG2yqKIpxMWnhd_9/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-armor-shields/vambraces.png",
-    "source": "generated/masterwork/vambraces.png"
+    "source": "Google Drive item_icons/armor_shields/vambraces.png",
+    "sourceDriveFileId": "1xg_ag3RwnKiTAw_t0yPOePzP2k-NiVk7",
+    "sourceUrl": "https://drive.google.com/file/d/1xg_ag3RwnKiTAw_t0yPOePzP2k-NiVk7/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/astrolabe.png",
-    "source": "generated/masterwork/astrolabe.png"
+    "source": "Google Drive item_icons/magic_items/astrolabe.png",
+    "sourceDriveFileId": "1dJkvchNItxHuL1EiFOkTB8XucYb5ffCH",
+    "sourceUrl": "https://drive.google.com/file/d/1dJkvchNItxHuL1EiFOkTB8XucYb5ffCH/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/badge.png",
-    "source": "generated/masterwork/badge.png"
+    "source": "generated/masterwork/badge.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/belt.png",
-    "source": "generated/masterwork/belt.png"
+    "source": "generated/masterwork/belt.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/big_diamond_ring.png",
-    "source": "generated/masterwork/big_diamond_ring.png"
+    "source": "Google Drive item_icons/magic_items/big_diamond_ring.png",
+    "sourceDriveFileId": "12Up2WRuVLxCNvtlZSKah2Os-V4FHMYu1",
+    "sourceUrl": "https://drive.google.com/file/d/12Up2WRuVLxCNvtlZSKah2Os-V4FHMYu1/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/black_book.png",
-    "source": "generated/masterwork/black_book.png"
+    "source": "Google Drive item_icons/magic_items/black_book.png",
+    "sourceDriveFileId": "1C5rHeYaUkvV4XwdExj0yI_Hqu4SGudtq",
+    "sourceUrl": "https://drive.google.com/file/d/1C5rHeYaUkvV4XwdExj0yI_Hqu4SGudtq/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/book_aura.png",
-    "source": "generated/masterwork/book_aura.png"
+    "source": "Google Drive item_icons/magic_items/book_aura.png",
+    "sourceDriveFileId": "1wKBFgmhcSVHGSICozTAfyov97RUfkzFK",
+    "sourceUrl": "https://drive.google.com/file/d/1wKBFgmhcSVHGSICozTAfyov97RUfkzFK/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/book_cover.png",
-    "source": "generated/masterwork/book_cover.png"
+    "source": "Google Drive item_icons/magic_items/book_cover.png",
+    "sourceDriveFileId": "1yNXNQvCrbocDSJXBzIlR_XSsAmml5bAr",
+    "sourceUrl": "https://drive.google.com/file/d/1yNXNQvCrbocDSJXBzIlR_XSsAmml5bAr/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/book_storm.png",
-    "source": "generated/masterwork/book_storm.png"
+    "source": "Google Drive item_icons/magic_items/book_storm.png",
+    "sourceDriveFileId": "1I6IazUSdwl5pmkCm8gp-5v4HhPbRpUnK",
+    "sourceUrl": "https://drive.google.com/file/d/1I6IazUSdwl5pmkCm8gp-5v4HhPbRpUnK/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/boots.png",
-    "source": "generated/masterwork/boots.png"
+    "source": "Google Drive item_icons/magic_items/boots.png",
+    "sourceDriveFileId": "1twPoCxxvRIjt7PTGAVeSTyv8RPv9Zjn3",
+    "sourceUrl": "https://drive.google.com/file/d/1twPoCxxvRIjt7PTGAVeSTyv8RPv9Zjn3/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/bracers.png",
-    "source": "generated/masterwork/bracers.png"
+    "source": "generated/masterwork/bracers.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/burning_book.png",
-    "source": "generated/masterwork/burning_book.png"
+    "source": "Google Drive item_icons/magic_items/burning_book.png",
+    "sourceDriveFileId": "1OA-zGyFtd3a5p2G2jpll74CP1a6P-6mb",
+    "sourceUrl": "https://drive.google.com/file/d/1OA-zGyFtd3a5p2G2jpll74CP1a6P-6mb/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/carpet.png",
-    "source": "generated/masterwork/carpet.png"
+    "source": "generated/masterwork/carpet.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/cauldron.png",
-    "source": "generated/masterwork/cauldron.png"
+    "source": "Google Drive item_icons/magic_items/cauldron.png",
+    "sourceDriveFileId": "1t07U6wupjEezpVD3zp0YmphScf4RawEa",
+    "sourceUrl": "https://drive.google.com/file/d/1t07U6wupjEezpVD3zp0YmphScf4RawEa/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/cloak.png",
-    "source": "generated/masterwork/cloak.png"
+    "source": "Google Drive item_icons/magic_items/cloak.png",
+    "sourceDriveFileId": "1C8tuT9CBG5z7yR7H-b8kyM-VypVTPbHk",
+    "sourceUrl": "https://drive.google.com/file/d/1C8tuT9CBG5z7yR7H-b8kyM-VypVTPbHk/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/cloud_ring.png",
-    "source": "generated/masterwork/cloud_ring.png"
+    "source": "Google Drive item_icons/magic_items/cloud_ring.png",
+    "sourceDriveFileId": "1DyNGqeMBLCAraP1LtGYDwcrvevnnOrYL",
+    "sourceUrl": "https://drive.google.com/file/d/1DyNGqeMBLCAraP1LtGYDwcrvevnnOrYL/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/compass.png",
-    "source": "generated/masterwork/compass.png"
+    "source": "Google Drive item_icons/magic_items/compass.png",
+    "sourceDriveFileId": "1f-TfslOc_EFdBPYZFqqZo92XOGkgP6Zr",
+    "sourceUrl": "https://drive.google.com/file/d/1f-TfslOc_EFdBPYZFqqZo92XOGkgP6Zr/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/concentration_orb.png",
-    "source": "generated/masterwork/concentration_orb.png"
+    "source": "Google Drive item_icons/magic_items/concentration_orb.png",
+    "sourceDriveFileId": "1pIhehmz-hF7_G5RCglJr6J9kNNSM93ty",
+    "sourceUrl": "https://drive.google.com/file/d/1pIhehmz-hF7_G5RCglJr6J9kNNSM93ty/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crescent_staff.png",
-    "source": "generated/masterwork/crescent_staff.png"
+    "source": "Google Drive item_icons/magic_items/crescent_staff.png",
+    "sourceDriveFileId": "1bAq1gc34H0PY401g89bQtXQm8btJ8W-d",
+    "sourceUrl": "https://drive.google.com/file/d/1bAq1gc34H0PY401g89bQtXQm8btJ8W-d/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_ball.png",
-    "source": "generated/masterwork/crystal_ball.png"
+    "source": "Google Drive item_icons/magic_items/crystal_ball.png",
+    "sourceDriveFileId": "1wFIFH-YAV7nU6gbL4hRvGOT6F7jFoIG6",
+    "sourceUrl": "https://drive.google.com/file/d/1wFIFH-YAV7nU6gbL4hRvGOT6F7jFoIG6/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_bars.png",
-    "source": "generated/masterwork/crystal_bars.png"
+    "source": "Google Drive item_icons/magic_items/crystal_bars.png",
+    "sourceDriveFileId": "17-7MvUKTehKPVKGa9ueQ8Gh6zdXzfJfO",
+    "sourceUrl": "https://drive.google.com/file/d/17-7MvUKTehKPVKGa9ueQ8Gh6zdXzfJfO/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_cluster.png",
-    "source": "generated/masterwork/crystal_cluster.png"
+    "source": "Google Drive item_icons/magic_items/crystal_cluster.png",
+    "sourceDriveFileId": "1pppJwhYh45fxE_FBr_gJaYMYcjhAAmBI",
+    "sourceUrl": "https://drive.google.com/file/d/1pppJwhYh45fxE_FBr_gJaYMYcjhAAmBI/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_earrings.png",
-    "source": "generated/masterwork/crystal_earrings.png"
+    "source": "Google Drive item_icons/magic_items/crystal_earrings.png",
+    "sourceDriveFileId": "18PDzdK18Kad-JEfhYOxlfgMZgoiB-cTg",
+    "sourceUrl": "https://drive.google.com/file/d/18PDzdK18Kad-JEfhYOxlfgMZgoiB-cTg/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_eye.png",
-    "source": "generated/masterwork/crystal_eye.png"
+    "source": "Google Drive item_icons/magic_items/crystal_eye.png",
+    "sourceDriveFileId": "112URpWxIAt2GARunnKuNyN0Kt5a3LGdk",
+    "sourceUrl": "https://drive.google.com/file/d/112URpWxIAt2GARunnKuNyN0Kt5a3LGdk/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_growth.png",
-    "source": "generated/masterwork/crystal_growth.png"
+    "source": "Google Drive item_icons/magic_items/crystal_growth.png",
+    "sourceDriveFileId": "17fyrECCrmoWzjo2l57cDWkEfzaOkNZGk",
+    "sourceUrl": "https://drive.google.com/file/d/17fyrECCrmoWzjo2l57cDWkEfzaOkNZGk/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_shine.png",
-    "source": "generated/masterwork/crystal_shine.png"
+    "source": "Google Drive item_icons/magic_items/crystal_shine.png",
+    "sourceDriveFileId": "19wP2LAzrX6klqTRsUtDtHgO5PbtGW1FZ",
+    "sourceUrl": "https://drive.google.com/file/d/19wP2LAzrX6klqTRsUtDtHgO5PbtGW1FZ/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/crystal_wand.png",
-    "source": "generated/masterwork/crystal_wand.png"
+    "source": "Google Drive item_icons/magic_items/crystal_wand.png",
+    "sourceDriveFileId": "1MKEKIHy2y_YBv054dD6fP0b1apicJ9m1",
+    "sourceUrl": "https://drive.google.com/file/d/1MKEKIHy2y_YBv054dD6fP0b1apicJ9m1/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/diamond_ring.png",
-    "source": "generated/masterwork/diamond_ring.png"
+    "source": "Google Drive item_icons/magic_items/diamond_ring.png",
+    "sourceDriveFileId": "1VWqZkfafpDDSaWbicjvc1PHi0MizI51o",
+    "sourceUrl": "https://drive.google.com/file/d/1VWqZkfafpDDSaWbicjvc1PHi0MizI51o/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/dice_bag.png",
-    "source": "generated/masterwork/dice_bag.png"
+    "source": "generated/masterwork/dice_bag.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/double_necklace.png",
-    "source": "generated/masterwork/double_necklace.png"
+    "source": "Google Drive item_icons/magic_items/double_necklace.png",
+    "sourceDriveFileId": "1v16tuX3-EkUQjsCg25GXdOJektp3nvJM",
+    "sourceUrl": "https://drive.google.com/file/d/1v16tuX3-EkUQjsCg25GXdOJektp3nvJM/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/double_ringed_orb.png",
-    "source": "generated/masterwork/double_ringed_orb.png"
+    "source": "Google Drive item_icons/magic_items/double_ringed_orb.png",
+    "sourceDriveFileId": "19bdEVI8eUStx_2ALeV51v6-PBuXSGZEw",
+    "sourceUrl": "https://drive.google.com/file/d/19bdEVI8eUStx_2ALeV51v6-PBuXSGZEw/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/dragon_orb.png",
-    "source": "generated/masterwork/dragon_orb.png"
+    "source": "Google Drive item_icons/magic_items/dragon_orb.png",
+    "sourceDriveFileId": "1LyYkal5RwtyKg1AaTr8ISEp2WpxgTCbl",
+    "sourceUrl": "https://drive.google.com/file/d/1LyYkal5RwtyKg1AaTr8ISEp2WpxgTCbl/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/drop_earrings.png",
-    "source": "generated/masterwork/drop_earrings.png"
+    "source": "Google Drive item_icons/magic_items/drop_earrings.png",
+    "sourceDriveFileId": "1GoXqBOPQJ9Z5oncvSamqEUc4NtXjFZc_",
+    "sourceUrl": "https://drive.google.com/file/d/1GoXqBOPQJ9Z5oncvSamqEUc4NtXjFZc_/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/earrings.png",
-    "source": "generated/masterwork/earrings.png"
+    "source": "Google Drive item_icons/magic_items/earrings.png",
+    "sourceDriveFileId": "19zTG3ZmFmYjDHH6xFEml4Mhry_NrEZ2h",
+    "sourceUrl": "https://drive.google.com/file/d/19zTG3ZmFmYjDHH6xFEml4Mhry_NrEZ2h/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/emerald_necklace.png",
-    "source": "generated/masterwork/emerald_necklace.png"
+    "source": "Google Drive item_icons/magic_items/emerald_necklace.png",
+    "sourceDriveFileId": "1_XjmX5AZ2fySMdAzUvJyGIXItUuJwNk1",
+    "sourceUrl": "https://drive.google.com/file/d/1_XjmX5AZ2fySMdAzUvJyGIXItUuJwNk1/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/engagement_ring.png",
-    "source": "generated/masterwork/engagement_ring.png"
+    "source": "Google Drive item_icons/magic_items/engagement_ring.png",
+    "sourceDriveFileId": "16bui0SSHMSOS2RBz3SaLya-w3EpCpSni",
+    "sourceUrl": "https://drive.google.com/file/d/16bui0SSHMSOS2RBz3SaLya-w3EpCpSni/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/evil_book.png",
-    "source": "generated/masterwork/evil_book.png"
+    "source": "Google Drive item_icons/magic_items/evil_book.png",
+    "sourceDriveFileId": "1JCKsg5BiR-Mm-ev-XfM_26KYCGfrTSHz",
+    "sourceUrl": "https://drive.google.com/file/d/1JCKsg5BiR-Mm-ev-XfM_26KYCGfrTSHz/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/extraction_orb.png",
-    "source": "generated/masterwork/extraction_orb.png"
+    "source": "Google Drive item_icons/magic_items/extraction_orb.png",
+    "sourceDriveFileId": "1pbn0ZF00a0dZMKsAXkDVLOjkLJfK6_m9",
+    "sourceUrl": "https://drive.google.com/file/d/1pbn0ZF00a0dZMKsAXkDVLOjkLJfK6_m9/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/fairy_wand.png",
-    "source": "generated/masterwork/fairy_wand.png"
+    "source": "Google Drive item_icons/magic_items/fairy_wand.png",
+    "sourceDriveFileId": "1oT59b3g8ekT007SpLkxY5xuA7V5mEEGr",
+    "sourceUrl": "https://drive.google.com/file/d/1oT59b3g8ekT007SpLkxY5xuA7V5mEEGr/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/feather_necklace.png",
-    "source": "generated/masterwork/feather_necklace.png"
+    "source": "Google Drive item_icons/magic_items/feather_necklace.png",
+    "sourceDriveFileId": "1gLyQ-q4WbWCvuPZtXOAC3nE-X8fVoVYW",
+    "sourceUrl": "https://drive.google.com/file/d/1gLyQ-q4WbWCvuPZtXOAC3nE-X8fVoVYW/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/fire_gem.png",
-    "source": "generated/masterwork/fire_gem.png"
+    "source": "Google Drive item_icons/magic_items/fire_gem.png",
+    "sourceDriveFileId": "10PIpbfmPL_3Q3N6O_S0hPI_if4v6tSoG",
+    "sourceUrl": "https://drive.google.com/file/d/10PIpbfmPL_3Q3N6O_S0hPI_if4v6tSoG/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/fire_ring.png",
-    "source": "generated/masterwork/fire_ring.png"
+    "source": "Google Drive item_icons/magic_items/fire_ring.png",
+    "sourceDriveFileId": "1JuA8ijBEqxKtuKZxtbEW4RY3IpZi4o9F",
+    "sourceUrl": "https://drive.google.com/file/d/1JuA8ijBEqxKtuKZxtbEW4RY3IpZi4o9F/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/floating_crystal.png",
-    "source": "generated/masterwork/floating_crystal.png"
+    "source": "Google Drive item_icons/magic_items/floating_crystal.png",
+    "sourceDriveFileId": "1FH9Deepks0QnEVkk8MELTIk-LWWrLxvb",
+    "sourceUrl": "https://drive.google.com/file/d/1FH9Deepks0QnEVkk8MELTIk-LWWrLxvb/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/frozen_orb.png",
-    "source": "generated/masterwork/frozen_orb.png"
+    "source": "Google Drive item_icons/magic_items/frozen_orb.png",
+    "sourceDriveFileId": "1WvxcwYoUNU4jyRMdBSW1erU9S6tkMtlJ",
+    "sourceUrl": "https://drive.google.com/file/d/1WvxcwYoUNU4jyRMdBSW1erU9S6tkMtlJ/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/frozen_ring.png",
-    "source": "generated/masterwork/frozen_ring.png"
+    "source": "Google Drive item_icons/magic_items/frozen_ring.png",
+    "sourceDriveFileId": "15o-mvtiw-CxwhTzq6YzKApRIXL4qcwKi",
+    "sourceUrl": "https://drive.google.com/file/d/15o-mvtiw-CxwhTzq6YzKApRIXL4qcwKi/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/gem_chain.png",
-    "source": "generated/masterwork/gem_chain.png"
+    "source": "Google Drive item_icons/magic_items/gem_chain.png",
+    "sourceDriveFileId": "1Gl5YZVJd_bO5MXWk4AwKDWCBNwI4gb_i",
+    "sourceUrl": "https://drive.google.com/file/d/1Gl5YZVJd_bO5MXWk4AwKDWCBNwI4gb_i/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/gem_necklace.png",
-    "source": "generated/masterwork/gem_necklace.png"
+    "source": "Google Drive item_icons/magic_items/gem_necklace.png",
+    "sourceDriveFileId": "1304bhBaHs1KtK9XxrtfMKoo8hYnotUKo",
+    "sourceUrl": "https://drive.google.com/file/d/1304bhBaHs1KtK9XxrtfMKoo8hYnotUKo/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/gem_pendant.png",
-    "source": "generated/masterwork/gem_pendant.png"
+    "source": "Google Drive item_icons/magic_items/gem_pendant.png",
+    "sourceDriveFileId": "1E94VUDgB4UubeRZix16J6ZIP8uskmf8P",
+    "sourceUrl": "https://drive.google.com/file/d/1E94VUDgB4UubeRZix16J6ZIP8uskmf8P/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/gems.png",
-    "source": "generated/masterwork/gems.png"
+    "source": "Google Drive item_icons/magic_items/gems.png",
+    "sourceDriveFileId": "1F0QodJXAIMkammo43INv6-uN4d7-ksnc",
+    "sourceUrl": "https://drive.google.com/file/d/1F0QodJXAIMkammo43INv6-uN4d7-ksnc/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/globe_ring.png",
-    "source": "generated/masterwork/globe_ring.png"
+    "source": "Google Drive item_icons/magic_items/globe_ring.png",
+    "sourceDriveFileId": "1bEBJRrGgfWPmjChDXOxmOxKmplSnSxsO",
+    "sourceUrl": "https://drive.google.com/file/d/1bEBJRrGgfWPmjChDXOxmOxKmplSnSxsO/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/gloves.png",
-    "source": "generated/masterwork/gloves.png"
+    "source": "Google Drive item_icons/magic_items/gloves.png",
+    "sourceDriveFileId": "1rvCaMEW_YORvADVfFFiBj97or5s_x9ZT",
+    "sourceUrl": "https://drive.google.com/file/d/1rvCaMEW_YORvADVfFFiBj97or5s_x9ZT/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/glowing_artifact.png",
-    "source": "generated/masterwork/glowing_artifact.png"
+    "source": "Google Drive item_icons/magic_items/glowing_artifact.png",
+    "sourceDriveFileId": "1PSAZSfpIvFY-N7l04g6GiPFmTqdkDTwz",
+    "sourceUrl": "https://drive.google.com/file/d/1PSAZSfpIvFY-N7l04g6GiPFmTqdkDTwz/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/goggles.png",
-    "source": "generated/masterwork/goggles.png"
+    "source": "generated/masterwork/goggles.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/heart_earrings.png",
-    "source": "generated/masterwork/heart_earrings.png"
+    "source": "Google Drive item_icons/magic_items/heart_earrings.png",
+    "sourceDriveFileId": "1-pLMisLJl_nA34gKmReNrfCWeF__sZz2",
+    "sourceUrl": "https://drive.google.com/file/d/1-pLMisLJl_nA34gKmReNrfCWeF__sZz2/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/heart_key.png",
-    "source": "generated/masterwork/heart_key.png"
+    "source": "Google Drive item_icons/magic_items/heart_key.png",
+    "sourceDriveFileId": "17sJDDKaLLelBsxR2wKUBksr4xigLtGPv",
+    "sourceUrl": "https://drive.google.com/file/d/17sJDDKaLLelBsxR2wKUBksr4xigLtGPv/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/heart_necklace.png",
-    "source": "generated/masterwork/heart_necklace.png"
+    "source": "Google Drive item_icons/magic_items/heart_necklace.png",
+    "sourceDriveFileId": "1Z5nbyY4nc5WQA5rshDHrdsPwp_SMwks5",
+    "sourceUrl": "https://drive.google.com/file/d/1Z5nbyY4nc5WQA5rshDHrdsPwp_SMwks5/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/holy_grail.png",
-    "source": "generated/masterwork/holy_grail.png"
+    "source": "Google Drive item_icons/magic_items/holy_grail.png",
+    "sourceDriveFileId": "1rXIIvFqFvY661Yn_2Bv0LxsdIrRK8Whi",
+    "sourceUrl": "https://drive.google.com/file/d/1rXIIvFqFvY661Yn_2Bv0LxsdIrRK8Whi/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/holy_symbol.png",
-    "source": "generated/masterwork/holy_symbol.png"
+    "source": "Google Drive item_icons/magic_items/holy_symbol.png",
+    "sourceDriveFileId": "1n-SInp7aB-fYqqbVcvI9DYStwdtEBMi_",
+    "sourceUrl": "https://drive.google.com/file/d/1n-SInp7aB-fYqqbVcvI9DYStwdtEBMi_/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/intricate_necklace.png",
-    "source": "generated/masterwork/intricate_necklace.png"
+    "source": "Google Drive item_icons/magic_items/intricate_necklace.png",
+    "sourceDriveFileId": "15b2kZ0v2LAdxXc6roQEiC579uD6O-AYx",
+    "sourceUrl": "https://drive.google.com/file/d/15b2kZ0v2LAdxXc6roQEiC579uD6O-AYx/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/jewel_crown.png",
-    "source": "generated/masterwork/jewel_crown.png"
+    "source": "Google Drive item_icons/magic_items/jewel_crown.png",
+    "sourceDriveFileId": "1nQzI1Sk_jDPchfx_3IXmWsNH1aauV8ZV",
+    "sourceUrl": "https://drive.google.com/file/d/1nQzI1Sk_jDPchfx_3IXmWsNH1aauV8ZV/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/jeweled_chalice.png",
-    "source": "generated/masterwork/jeweled_chalice.png"
+    "source": "Google Drive item_icons/magic_items/jeweled_chalice.png",
+    "sourceDriveFileId": "1622I64BK4iyxKkNCJbEe62MLMoLW4kj3",
+    "sourceUrl": "https://drive.google.com/file/d/1622I64BK4iyxKkNCJbEe62MLMoLW4kj3/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/lantern.png",
-    "source": "generated/masterwork/lantern.png"
+    "source": "generated/masterwork/lantern.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/linked_rings.png",
-    "source": "generated/masterwork/linked_rings.png"
+    "source": "Google Drive item_icons/magic_items/linked_rings.png",
+    "sourceDriveFileId": "1XKbBwjLCgNmS-mGcnxkNWxcYhBdB1BeV",
+    "sourceUrl": "https://drive.google.com/file/d/1XKbBwjLCgNmS-mGcnxkNWxcYhBdB1BeV/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/lunar_wand.png",
-    "source": "generated/masterwork/lunar_wand.png"
+    "source": "Google Drive item_icons/magic_items/lunar_wand.png",
+    "sourceDriveFileId": "1ciFEWf6OblcyvE1a0n9aTl-MNLx5-yio",
+    "sourceUrl": "https://drive.google.com/file/d/1ciFEWf6OblcyvE1a0n9aTl-MNLx5-yio/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/magic_broom.png",
-    "source": "generated/masterwork/magic_broom.png"
+    "source": "Google Drive item_icons/magic_items/magic_broom.png",
+    "sourceDriveFileId": "1jk-cPLy_qZjCBq8IbyQOY8joP7K3XlEX",
+    "sourceUrl": "https://drive.google.com/file/d/1jk-cPLy_qZjCBq8IbyQOY8joP7K3XlEX/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/magic_hat.png",
-    "source": "generated/masterwork/magic_hat.png"
+    "source": "Google Drive item_icons/magic_items/magic_hat.png",
+    "sourceDriveFileId": "1kFUDHJAhnpyB7mWUz7dwoRsNm5xnl7fz",
+    "sourceUrl": "https://drive.google.com/file/d/1kFUDHJAhnpyB7mWUz7dwoRsNm5xnl7fz/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/magic_lamp.png",
-    "source": "generated/masterwork/magic_lamp.png"
+    "source": "Google Drive item_icons/magic_items/magic_lamp.png",
+    "sourceDriveFileId": "1THRnO3ze2RcQUxytJ-VJ3O-W2Y-CsSIp",
+    "sourceUrl": "https://drive.google.com/file/d/1THRnO3ze2RcQUxytJ-VJ3O-W2Y-CsSIp/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/magic_satchel_holding.png",
-    "source": "generated/masterwork/magic_satchel_holding.png"
+    "source": "Google Drive item_icons/magic_items/magic_satchel_holding.png",
+    "sourceDriveFileId": "1WS8F_o1pB-c7eYhIvhw4NB1KACYCOV3K",
+    "sourceUrl": "https://drive.google.com/file/d/1WS8F_o1pB-c7eYhIvhw4NB1KACYCOV3K/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/mirror_mirror.png",
-    "source": "generated/masterwork/mirror_mirror.png"
+    "source": "Google Drive item_icons/magic_items/mirror_mirror.png",
+    "sourceDriveFileId": "1Z2AqzzucVjn5j-tE6z1zsURcgg69DSwN",
+    "sourceUrl": "https://drive.google.com/file/d/1Z2AqzzucVjn5j-tE6z1zsURcgg69DSwN/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/moon_orbit.png",
-    "source": "generated/masterwork/moon_orbit.png"
+    "source": "Google Drive item_icons/magic_items/moon_orbit.png",
+    "sourceDriveFileId": "12Z9ync1LiGKPXkY25ewMZLTUwxHxRtnn",
+    "sourceUrl": "https://drive.google.com/file/d/12Z9ync1LiGKPXkY25ewMZLTUwxHxRtnn/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/musical_instrument.png",
-    "source": "generated/masterwork/musical_instrument.png"
+    "source": "generated/masterwork/musical_instrument.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/necklace.png",
-    "source": "generated/masterwork/necklace.png"
+    "source": "Google Drive item_icons/magic_items/necklace.png",
+    "sourceDriveFileId": "1E2oE8jFgJ1zafvdosfNm08-L-lTBMQ_8",
+    "sourceUrl": "https://drive.google.com/file/d/1E2oE8jFgJ1zafvdosfNm08-L-lTBMQ_8/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/open_book.png",
-    "source": "generated/masterwork/open_book.png"
+    "source": "Google Drive item_icons/magic_items/open_book.png",
+    "sourceDriveFileId": "1TYZ45BpKn1Tb0A05eVq1mDS1BRRQbUfF",
+    "sourceUrl": "https://drive.google.com/file/d/1TYZ45BpKn1Tb0A05eVq1mDS1BRRQbUfF/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/orb_direction.png",
-    "source": "generated/masterwork/orb_direction.png"
+    "source": "Google Drive item_icons/magic_items/orb_direction.png",
+    "sourceDriveFileId": "17nWVVvRPZR1Bp8XnF994btr5JyHq9PUm",
+    "sourceUrl": "https://drive.google.com/file/d/17nWVVvRPZR1Bp8XnF994btr5JyHq9PUm/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/orb_wand.png",
-    "source": "generated/masterwork/orb_wand.png"
+    "source": "Google Drive item_icons/magic_items/orb_wand.png",
+    "sourceDriveFileId": "1us4NV4VycOzQz8diHApNb_XKxZ_UTLML",
+    "sourceUrl": "https://drive.google.com/file/d/1us4NV4VycOzQz8diHApNb_XKxZ_UTLML/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/pearl_earring.png",
-    "source": "generated/masterwork/pearl_earring.png"
+    "source": "Google Drive item_icons/magic_items/pearl_earring.png",
+    "sourceDriveFileId": "1GbUjbwIxE4KM-7AHymbwR9de1RlgbsEq",
+    "sourceUrl": "https://drive.google.com/file/d/1GbUjbwIxE4KM-7AHymbwR9de1RlgbsEq/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/pearl_necklace.png",
-    "source": "generated/masterwork/pearl_necklace.png"
+    "source": "Google Drive item_icons/magic_items/pearl_necklace.png",
+    "sourceDriveFileId": "1ui_7fbycJf21Y-t3hyt28M0h9gQtSVRh",
+    "sourceUrl": "https://drive.google.com/file/d/1ui_7fbycJf21Y-t3hyt28M0h9gQtSVRh/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/pendant_key.png",
-    "source": "generated/masterwork/pendant_key.png"
+    "source": "Google Drive item_icons/magic_items/pendant_key.png",
+    "sourceDriveFileId": "1U39Dixg8e6N0DZBDj7fyPzNb8b1XpGSh",
+    "sourceUrl": "https://drive.google.com/file/d/1U39Dixg8e6N0DZBDj7fyPzNb8b1XpGSh/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/pentacle.png",
-    "source": "generated/masterwork/pentacle.png"
+    "source": "Google Drive item_icons/magic_items/pentacle.png",
+    "sourceDriveFileId": "1mibd7Hr9zg78q_VMvREJ0UxI90Ce3BGJ",
+    "sourceUrl": "https://drive.google.com/file/d/1mibd7Hr9zg78q_VMvREJ0UxI90Ce3BGJ/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/pentagram_rose.png",
-    "source": "generated/masterwork/pentagram_rose.png"
+    "source": "Google Drive item_icons/magic_items/pentagram_rose.png",
+    "sourceDriveFileId": "11M0q7VjswBynR671wltIfOAywCXFipG5",
+    "sourceUrl": "https://drive.google.com/file/d/11M0q7VjswBynR671wltIfOAywCXFipG5/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/pointy_hat.png",
-    "source": "generated/masterwork/pointy_hat.png"
+    "source": "Google Drive item_icons/magic_items/pointy_hat.png",
+    "sourceDriveFileId": "1rFWgHv008M7S8ZF9eqzwmRLzw1VySKan",
+    "sourceUrl": "https://drive.google.com/file/d/1rFWgHv008M7S8ZF9eqzwmRLzw1VySKan/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/power_ring.png",
-    "source": "generated/masterwork/power_ring.png"
+    "source": "Google Drive item_icons/magic_items/power_ring.png",
+    "sourceDriveFileId": "1DyreYaPz-6npsK3Qq7ewUV9sK7TZKqzb",
+    "sourceUrl": "https://drive.google.com/file/d/1DyreYaPz-6npsK3Qq7ewUV9sK7TZKqzb/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/primitive_necklace.png",
-    "source": "generated/masterwork/primitive_necklace.png"
+    "source": "Google Drive item_icons/magic_items/primitive_necklace.png",
+    "sourceDriveFileId": "1mit_W6pHKDK8QyapN8d5TE_QNvyKuHp3",
+    "sourceUrl": "https://drive.google.com/file/d/1mit_W6pHKDK8QyapN8d5TE_QNvyKuHp3/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/ring.png",
-    "source": "generated/masterwork/ring.png"
+    "source": "Google Drive item_icons/magic_items/ring.png",
+    "sourceDriveFileId": "1rYNhnLMd-HY18gU4IXRBhANwzjqXAWzY",
+    "sourceUrl": "https://drive.google.com/file/d/1rYNhnLMd-HY18gU4IXRBhANwzjqXAWzY/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/ring_box.png",
-    "source": "generated/masterwork/ring_box.png"
+    "source": "Google Drive item_icons/magic_items/ring_box.png",
+    "sourceDriveFileId": "1GFYJoujAbnA-NbRWnkDmEUmAFuw_1P3a",
+    "sourceUrl": "https://drive.google.com/file/d/1GFYJoujAbnA-NbRWnkDmEUmAFuw_1P3a/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/robe.png",
-    "source": "generated/masterwork/robe.png"
+    "source": "Google Drive item_icons/magic_items/robe.png",
+    "sourceDriveFileId": "1IVhTbrS2caM7sN1ntE-1B42sPNobCZVR",
+    "sourceUrl": "https://drive.google.com/file/d/1IVhTbrS2caM7sN1ntE-1B42sPNobCZVR/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/rod.png",
-    "source": "generated/masterwork/rod.png"
+    "source": "generated/masterwork/rod.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/rune_stone.png",
-    "source": "generated/masterwork/rune_stone.png"
+    "source": "Google Drive item_icons/magic_items/rune_stone.png",
+    "sourceDriveFileId": "1a16pHXlRsOPm-vxfN1nAJZiTSpJ4nCAj",
+    "sourceUrl": "https://drive.google.com/file/d/1a16pHXlRsOPm-vxfN1nAJZiTSpJ4nCAj/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/secret_book.png",
-    "source": "generated/masterwork/secret_book.png"
+    "source": "Google Drive item_icons/magic_items/secret_book.png",
+    "sourceDriveFileId": "1WpLVzbP4xkevmzrkXRHr3dpKihnYxJZt",
+    "sourceUrl": "https://drive.google.com/file/d/1WpLVzbP4xkevmzrkXRHr3dpKihnYxJZt/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/shinto_shrine_mirror.png",
-    "source": "generated/masterwork/shinto_shrine_mirror.png"
+    "source": "Google Drive item_icons/magic_items/shinto_shrine_mirror.png",
+    "sourceDriveFileId": "13Z5V1DAGSywN9JFzhXB0FnRwIMpk-UP6",
+    "sourceUrl": "https://drive.google.com/file/d/13Z5V1DAGSywN9JFzhXB0FnRwIMpk-UP6/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/skull_in_jar.png",
-    "source": "generated/masterwork/skull_in_jar.png"
+    "source": "Google Drive item_icons/magic_items/skull_in_jar.png",
+    "sourceDriveFileId": "1e1M-fGt1H-cA3EH1rX3UKK6sryBjvUs0",
+    "sourceUrl": "https://drive.google.com/file/d/1e1M-fGt1H-cA3EH1rX3UKK6sryBjvUs0/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/skull_ring.png",
-    "source": "generated/masterwork/skull_ring.png"
+    "source": "Google Drive item_icons/magic_items/skull_ring.png",
+    "sourceDriveFileId": "1qkeWTGRNJ9-y-fqHltYxYICoTr1hMK9X",
+    "sourceUrl": "https://drive.google.com/file/d/1qkeWTGRNJ9-y-fqHltYxYICoTr1hMK9X/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/skull_signet.png",
-    "source": "generated/masterwork/skull_signet.png"
+    "source": "Google Drive item_icons/magic_items/skull_signet.png",
+    "sourceDriveFileId": "1rBHmz-hn_lDd4AJyKEkrjCUfPnnRzcpV",
+    "sourceUrl": "https://drive.google.com/file/d/1rBHmz-hn_lDd4AJyKEkrjCUfPnnRzcpV/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/skull_staff.png",
-    "source": "generated/masterwork/skull_staff.png"
+    "source": "Google Drive item_icons/magic_items/skull_staff.png",
+    "sourceDriveFileId": "1GbEW5dFplIYDTXijcA8Sk39S8p6gx_ds",
+    "sourceUrl": "https://drive.google.com/file/d/1GbEW5dFplIYDTXijcA8Sk39S8p6gx_ds/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/smoking_orb.png",
-    "source": "generated/masterwork/smoking_orb.png"
+    "source": "Google Drive item_icons/magic_items/smoking_orb.png",
+    "sourceDriveFileId": "1xOJkoPOY5wMnDHKbccOYFCGR5QV4s68k",
+    "sourceUrl": "https://drive.google.com/file/d/1xOJkoPOY5wMnDHKbccOYFCGR5QV4s68k/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/spell_book.png",
-    "source": "generated/masterwork/spell_book.png"
+    "source": "Google Drive item_icons/magic_items/spell_book.png",
+    "sourceDriveFileId": "1LujP41hrUdiQAY7a8zQumMDn-jxFAmNO",
+    "sourceUrl": "https://drive.google.com/file/d/1LujP41hrUdiQAY7a8zQumMDn-jxFAmNO/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/swirl_ring.png",
-    "source": "generated/masterwork/swirl_ring.png"
+    "source": "Google Drive item_icons/magic_items/swirl_ring.png",
+    "sourceDriveFileId": "1byXuuIPHMtEBeyf6glNERJRKX-U3otLx",
+    "sourceUrl": "https://drive.google.com/file/d/1byXuuIPHMtEBeyf6glNERJRKX-U3otLx/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/tiara.png",
-    "source": "generated/masterwork/tiara.png"
+    "source": "Google Drive item_icons/magic_items/tiara.png",
+    "sourceDriveFileId": "12yW6Htry9fetZtVvL3afGB-Ri7Jd1PPg",
+    "sourceUrl": "https://drive.google.com/file/d/12yW6Htry9fetZtVvL3afGB-Ri7Jd1PPg/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/torc.png",
-    "source": "generated/masterwork/torc.png"
+    "source": "generated/masterwork/torc.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-magic-items/transportation_rings.png",
-    "source": "generated/masterwork/transportation_rings.png"
+    "source": "Google Drive item_icons/magic_items/transportation_rings.png",
+    "sourceDriveFileId": "1lewVG2JVVPurUyWYkvHtidQMSUwc76DA",
+    "sourceUrl": "https://drive.google.com/file/d/1lewVG2JVVPurUyWYkvHtidQMSUwc76DA/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/tribal_pendant.png",
-    "source": "generated/masterwork/tribal_pendant.png"
+    "source": "Google Drive item_icons/magic_items/tribal_pendant.png",
+    "sourceDriveFileId": "1nlSJlEVd8yGtR7yyR-q4-x5tbQl4meQh",
+    "sourceUrl": "https://drive.google.com/file/d/1nlSJlEVd8yGtR7yyR-q4-x5tbQl4meQh/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/triorb.png",
-    "source": "generated/masterwork/triorb.png"
+    "source": "Google Drive item_icons/magic_items/triorb.png",
+    "sourceDriveFileId": "1AorWRZlaauueJyLk-eFwxbq0qM26oXLX",
+    "sourceUrl": "https://drive.google.com/file/d/1AorWRZlaauueJyLk-eFwxbq0qM26oXLX/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/unstable_orb.png",
-    "source": "generated/masterwork/unstable_orb.png"
+    "source": "Google Drive item_icons/magic_items/unstable_orb.png",
+    "sourceDriveFileId": "1Z0TXkMPhTD7s6zZrjNXjYYDWVZ0g73YH",
+    "sourceUrl": "https://drive.google.com/file/d/1Z0TXkMPhTD7s6zZrjNXjYYDWVZ0g73YH/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/voodoo_doll.png",
-    "source": "generated/masterwork/voodoo_doll.png"
+    "source": "Google Drive item_icons/magic_items/voodoo_doll.png",
+    "sourceDriveFileId": "1iJPcftJHn86pdZiW5G6kPQau8TNSL061",
+    "sourceUrl": "https://drive.google.com/file/d/1iJPcftJHn86pdZiW5G6kPQau8TNSL061/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/warlock_hood.png",
-    "source": "generated/masterwork/warlock_hood.png"
+    "source": "Google Drive item_icons/magic_items/warlock_hood.png",
+    "sourceDriveFileId": "1pAABsG6FmDgyQwc7YbyOvGGv1qX9FuRY",
+    "sourceUrl": "https://drive.google.com/file/d/1pAABsG6FmDgyQwc7YbyOvGGv1qX9FuRY/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/white_book.png",
-    "source": "generated/masterwork/white_book.png"
+    "source": "Google Drive item_icons/magic_items/white_book.png",
+    "sourceDriveFileId": "1qgFCRdtWr2UnmbhuUvKPJyRE7CBAMTTO",
+    "sourceUrl": "https://drive.google.com/file/d/1qgFCRdtWr2UnmbhuUvKPJyRE7CBAMTTO/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/wing_cloak.png",
-    "source": "generated/masterwork/wing_cloak.png"
+    "source": "Google Drive item_icons/magic_items/wing_cloak.png",
+    "sourceDriveFileId": "1dn5cu6i4hfx_1bMkNDQ5C8CmI3jXOMB6",
+    "sourceUrl": "https://drive.google.com/file/d/1dn5cu6i4hfx_1bMkNDQ5C8CmI3jXOMB6/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/winged_scepter.png",
-    "source": "generated/masterwork/winged_scepter.png"
+    "source": "Google Drive item_icons/magic_items/winged_scepter.png",
+    "sourceDriveFileId": "1IbQtD2NYDBjLIxgZiHiS3Q0MwpzhE2JP",
+    "sourceUrl": "https://drive.google.com/file/d/1IbQtD2NYDBjLIxgZiHiS3Q0MwpzhE2JP/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-magic-items/wizard_staff.png",
-    "source": "generated/masterwork/wizard_staff.png"
+    "source": "Google Drive item_icons/magic_items/wizard_staff.png",
+    "sourceDriveFileId": "1b1Qr4n8FGue47y4xPHUsCay2ykjDFbMk",
+    "sourceUrl": "https://drive.google.com/file/d/1b1Qr4n8FGue47y4xPHUsCay2ykjDFbMk/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/arrow.png",
-    "source": "generated/masterwork/arrow.png"
+    "source": "generated/masterwork/arrow.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/axe_battle.png",
-    "source": "generated/masterwork/axe_battle.png"
+    "source": "Google Drive item_icons/weapons/axe_battle.png",
+    "sourceDriveFileId": "1jQEvcve6Tl33W0-7446mg9LWeZoeQbam",
+    "sourceUrl": "https://drive.google.com/file/d/1jQEvcve6Tl33W0-7446mg9LWeZoeQbam/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/axe_great.png",
-    "source": "generated/masterwork/axe_great.png"
+    "source": "Google Drive item_icons/weapons/axe_great.png",
+    "sourceDriveFileId": "13XRzTlRM2YDFVOCZV0CiMs7t9ifc4zCd",
+    "sourceUrl": "https://drive.google.com/file/d/13XRzTlRM2YDFVOCZV0CiMs7t9ifc4zCd/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/axe_hand.png",
-    "source": "generated/masterwork/axe_hand.png"
+    "source": "Google Drive item_icons/weapons/axe_hand.png",
+    "sourceDriveFileId": "14kwxiPiVl6-UnxQCkPQzjH6IdnhShxLR",
+    "sourceUrl": "https://drive.google.com/file/d/14kwxiPiVl6-UnxQCkPQzjH6IdnhShxLR/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/billy_club_baton_sap.png",
-    "source": "generated/masterwork/billy_club_baton_sap.png"
+    "source": "Google Drive item_icons/weapons/billy_club_baton_sap.png",
+    "sourceDriveFileId": "1YcQe93FuuMEz09woJACJSee8vwpAkE8C",
+    "sourceUrl": "https://drive.google.com/file/d/1YcQe93FuuMEz09woJACJSee8vwpAkE8C/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/black_powder_shot.png",
-    "source": "generated/masterwork/black_powder_shot.png"
+    "source": "generated/masterwork/black_powder_shot.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/blowgun.png",
-    "source": "generated/masterwork/blowgun.png"
+    "source": "Google Drive item_icons/weapons/blowgun.png",
+    "sourceDriveFileId": "1LH-bTu4gvKCS7O6EueD1vKRWdZ_ZuiFX",
+    "sourceUrl": "https://drive.google.com/file/d/1LH-bTu4gvKCS7O6EueD1vKRWdZ_ZuiFX/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/blunderbuss.png",
-    "source": "generated/masterwork/blunderbuss.png"
+    "source": "Google Drive item_icons/weapons/blunderbuss.png",
+    "sourceDriveFileId": "17sf-MnVkeJ4YpZH9DqqzwJtgnYBDQ-_c",
+    "sourceUrl": "https://drive.google.com/file/d/17sf-MnVkeJ4YpZH9DqqzwJtgnYBDQ-_c/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/bolas.png",
-    "source": "generated/masterwork/bolas.png"
+    "source": "Google Drive item_icons/weapons/bolas.png",
+    "sourceDriveFileId": "1JwrorWMSbu_aOdN3yyyERc8k_0KaZ-9f",
+    "sourceUrl": "https://drive.google.com/file/d/1JwrorWMSbu_aOdN3yyyERc8k_0KaZ-9f/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/bolt.png",
-    "source": "generated/masterwork/bolt.png"
+    "source": "generated/masterwork/bolt.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/bow.png",
-    "source": "generated/masterwork/bow.png"
+    "source": "Google Drive item_icons/weapons/bow.png",
+    "sourceDriveFileId": "1u5y2qyCbhoHKt3_OkwhTBzZDvjI_sOUZ",
+    "sourceUrl": "https://drive.google.com/file/d/1u5y2qyCbhoHKt3_OkwhTBzZDvjI_sOUZ/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/chakram.png",
-    "source": "generated/masterwork/chakram.png"
+    "source": "Google Drive item_icons/weapons/chakram.png",
+    "sourceDriveFileId": "1AbkVIqWuLwySdaxD63k7raJSMWTqhKqz",
+    "sourceUrl": "https://drive.google.com/file/d/1AbkVIqWuLwySdaxD63k7raJSMWTqhKqz/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/club.png",
-    "source": "generated/masterwork/club.png"
+    "source": "Google Drive item_icons/weapons/club.png",
+    "sourceDriveFileId": "106e0Hmtb-YOywBsEmQjtihbs2MjgOLZX",
+    "sourceUrl": "https://drive.google.com/file/d/106e0Hmtb-YOywBsEmQjtihbs2MjgOLZX/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/crossbow.png",
-    "source": "generated/masterwork/crossbow.png"
+    "source": "Google Drive item_icons/weapons/crossbow.png",
+    "sourceDriveFileId": "1mAdgzykWk5aseRWOGi5Sax4Bf_8snw3D",
+    "sourceUrl": "https://drive.google.com/file/d/1mAdgzykWk5aseRWOGi5Sax4Bf_8snw3D/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/cutlass.png",
-    "source": "generated/masterwork/cutlass.png"
+    "source": "Google Drive item_icons/weapons/cutlass.png",
+    "sourceDriveFileId": "1qJbnbOLMmemjyElOZqbQ2c1oZs5OvXnb",
+    "sourceUrl": "https://drive.google.com/file/d/1qJbnbOLMmemjyElOZqbQ2c1oZs5OvXnb/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/dagger_knife.png",
-    "source": "generated/masterwork/dagger_knife.png"
+    "source": "Google Drive item_icons/weapons/dagger_knife.png",
+    "sourceDriveFileId": "198HHR5MxFVCpviHKSHjHVYMoTSvYQlar",
+    "sourceUrl": "https://drive.google.com/file/d/198HHR5MxFVCpviHKSHjHVYMoTSvYQlar/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/dart.png",
-    "source": "generated/masterwork/dart.png"
+    "source": "generated/masterwork/dart.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/falchion.png",
-    "source": "generated/masterwork/falchion.png"
+    "source": "Google Drive item_icons/weapons/falchion.png",
+    "sourceDriveFileId": "1_7VK_XOmERzBOBgmgPIrepkDWraf-OFj",
+    "sourceUrl": "https://drive.google.com/file/d/1_7VK_XOmERzBOBgmgPIrepkDWraf-OFj/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/flail.png",
-    "source": "generated/masterwork/flail.png"
+    "source": "Google Drive item_icons/weapons/flail.png",
+    "sourceDriveFileId": "1FsVZ0oT3OgFhxq0LMArOx2LSvR09IU6S",
+    "sourceUrl": "https://drive.google.com/file/d/1FsVZ0oT3OgFhxq0LMArOx2LSvR09IU6S/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/flammable_arrow.png",
-    "source": "generated/masterwork/flammable_arrow.png"
+    "source": "generated/masterwork/flammable_arrow.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/flammable_bolt.png",
-    "source": "generated/masterwork/flammable_bolt.png"
+    "source": "generated/masterwork/flammable_bolt.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/flintlock_pistol.png",
-    "source": "generated/masterwork/flintlock_pistol.png"
+    "source": "Google Drive item_icons/weapons/flintlock_pistol.png",
+    "sourceDriveFileId": "1PxqNVj0zaPnNFikIJIIt4cop_cO89BCm",
+    "sourceUrl": "https://drive.google.com/file/d/1PxqNVj0zaPnNFikIJIIt4cop_cO89BCm/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/glaive.png",
-    "source": "generated/masterwork/glaive.png"
+    "source": "Google Drive item_icons/weapons/glaive.png",
+    "sourceDriveFileId": "1wTMMbVrfk1OJdoFUOB65Uqym_xobs7xu",
+    "sourceUrl": "https://drive.google.com/file/d/1wTMMbVrfk1OJdoFUOB65Uqym_xobs7xu/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/guisarme.png",
-    "source": "generated/masterwork/guisarme.png"
+    "source": "Google Drive item_icons/weapons/guisarme.png",
+    "sourceDriveFileId": "1Pw7XDAmimlBwfv9GGkHnXiGcYWemwuPv",
+    "sourceUrl": "https://drive.google.com/file/d/1Pw7XDAmimlBwfv9GGkHnXiGcYWemwuPv/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/halberd.png",
-    "source": "generated/masterwork/halberd.png"
+    "source": "Google Drive item_icons/weapons/halberd.png",
+    "sourceDriveFileId": "12tGPgafHL_GUxSreHK48_g_d6Tc1o2UK",
+    "sourceUrl": "https://drive.google.com/file/d/12tGPgafHL_GUxSreHK48_g_d6Tc1o2UK/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/katana.png",
-    "source": "generated/masterwork/katana.png"
+    "source": "Google Drive item_icons/weapons/katana.png",
+    "sourceDriveFileId": "1_ubUL6H3fW9TfTK3Oa7ATt36_VjGWSY5",
+    "sourceUrl": "https://drive.google.com/file/d/1_ubUL6H3fW9TfTK3Oa7ATt36_VjGWSY5/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/lance.png",
-    "source": "generated/masterwork/lance.png"
+    "source": "Google Drive item_icons/weapons/lance.png",
+    "sourceDriveFileId": "1nmaOWSnodrHg_mVd1SZES5d9XgeSOxzp",
+    "sourceUrl": "https://drive.google.com/file/d/1nmaOWSnodrHg_mVd1SZES5d9XgeSOxzp/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/mace.png",
-    "source": "generated/masterwork/mace.png"
+    "source": "Google Drive item_icons/weapons/mace.png",
+    "sourceDriveFileId": "15kE5bT9XUHoIoc02xKBrVC0lrwXYyQDK",
+    "sourceUrl": "https://drive.google.com/file/d/15kE5bT9XUHoIoc02xKBrVC0lrwXYyQDK/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/mancatcher.png",
-    "source": "generated/masterwork/mancatcher.png"
+    "source": "Google Drive item_icons/weapons/mancatcher.png",
+    "sourceDriveFileId": "1Sv0IcfdBIwan-Ol7JjIzxPXqwGc1Axdp",
+    "sourceUrl": "https://drive.google.com/file/d/1Sv0IcfdBIwan-Ol7JjIzxPXqwGc1Axdp/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/maul.png",
-    "source": "generated/masterwork/maul.png"
+    "source": "Google Drive item_icons/weapons/maul.png",
+    "sourceDriveFileId": "1PvL19Xhnd8VoLS7eFt9-qa9xiEmmAQQ9",
+    "sourceUrl": "https://drive.google.com/file/d/1PvL19Xhnd8VoLS7eFt9-qa9xiEmmAQQ9/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/meteor_hammer.png",
-    "source": "generated/masterwork/meteor_hammer.png"
+    "source": "Google Drive item_icons/weapons/meteor_hammer.png",
+    "sourceDriveFileId": "1hQLs62bi7nJ_lX1gXmPO86xj8-sVeQLy",
+    "sourceUrl": "https://drive.google.com/file/d/1hQLs62bi7nJ_lX1gXmPO86xj8-sVeQLy/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/morningstar.png",
-    "source": "generated/masterwork/morningstar.png"
+    "source": "Google Drive item_icons/weapons/morningstar.png",
+    "sourceDriveFileId": "1Uy842oVSuff9eRpF1F__E4dJ71NA_txx",
+    "sourceUrl": "https://drive.google.com/file/d/1Uy842oVSuff9eRpF1F__E4dJ71NA_txx/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/musket.png",
-    "source": "generated/masterwork/musket.png"
+    "source": "Google Drive item_icons/weapons/musket.png",
+    "sourceDriveFileId": "1UnGIht4SHmTEbIwxoOmhSQ83sUT8Y8u_",
+    "sourceUrl": "https://drive.google.com/file/d/1UnGIht4SHmTEbIwxoOmhSQ83sUT8Y8u_/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/net_weighted.png",
-    "source": "generated/masterwork/net_weighted.png"
+    "source": "Google Drive item_icons/weapons/net_weighted.png",
+    "sourceDriveFileId": "1kYpaMPRlIW06VgI-g8RYNg8M_1bIHUvD",
+    "sourceUrl": "https://drive.google.com/file/d/1kYpaMPRlIW06VgI-g8RYNg8M_1bIHUvD/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/pike.png",
-    "source": "generated/masterwork/pike.png"
+    "source": "Google Drive item_icons/weapons/pike.png",
+    "sourceDriveFileId": "1_U4p0SvKFrwXRMxKSqyr42GMlkpgSO0d",
+    "sourceUrl": "https://drive.google.com/file/d/1_U4p0SvKFrwXRMxKSqyr42GMlkpgSO0d/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/ranseur.png",
-    "source": "generated/masterwork/ranseur.png"
+    "source": "Google Drive item_icons/weapons/ranseur.png",
+    "sourceDriveFileId": "17OArPpU5qssQZizHykv_0r_EpLMsx1pF",
+    "sourceUrl": "https://drive.google.com/file/d/17OArPpU5qssQZizHykv_0r_EpLMsx1pF/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/rapier.png",
-    "source": "generated/masterwork/rapier.png"
+    "source": "Google Drive item_icons/weapons/rapier.png",
+    "sourceDriveFileId": "1uH3F9tLxIBEbVnT8w34o5UCpbe3cK7eK",
+    "sourceUrl": "https://drive.google.com/file/d/1uH3F9tLxIBEbVnT8w34o5UCpbe3cK7eK/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/scimitar.png",
-    "source": "generated/masterwork/scimitar.png"
+    "source": "Google Drive item_icons/weapons/scimitar.png",
+    "sourceDriveFileId": "1Z16rR_mj-a3DhMfZ4gpnNvG7PBjPyxX7",
+    "sourceUrl": "https://drive.google.com/file/d/1Z16rR_mj-a3DhMfZ4gpnNvG7PBjPyxX7/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/scythe.png",
-    "source": "generated/masterwork/scythe.png"
+    "source": "Google Drive item_icons/weapons/scythe.png",
+    "sourceDriveFileId": "1awLlRT5hlYj7q9-lnZKVVdkil-YMLFPK",
+    "sourceUrl": "https://drive.google.com/file/d/1awLlRT5hlYj7q9-lnZKVVdkil-YMLFPK/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/short_spear_javelin.png",
-    "source": "generated/masterwork/short_spear_javelin.png"
+    "source": "Google Drive item_icons/weapons/short_spear_javelin.png",
+    "sourceDriveFileId": "1xnrkI5JHd4p6yRvR5Pld3szSKLK1jiBT",
+    "sourceUrl": "https://drive.google.com/file/d/1xnrkI5JHd4p6yRvR5Pld3szSKLK1jiBT/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/shuriken.png",
-    "source": "generated/masterwork/shuriken.png"
+    "source": "Google Drive item_icons/weapons/shuriken.png",
+    "sourceDriveFileId": "13z54Qu0J8J4BmYE9x6UUD0tiR71Azq9o",
+    "sourceUrl": "https://drive.google.com/file/d/13z54Qu0J8J4BmYE9x6UUD0tiR71Azq9o/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sickle.png",
-    "source": "generated/masterwork/sickle.png"
+    "source": "Google Drive item_icons/weapons/sickle.png",
+    "sourceDriveFileId": "1w0zufgMkuw6lQOBnW3ez-NpSlfZGiXO9",
+    "sourceUrl": "https://drive.google.com/file/d/1w0zufgMkuw6lQOBnW3ez-NpSlfZGiXO9/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sling.png",
-    "source": "generated/masterwork/sling.png"
+    "source": "Google Drive item_icons/weapons/sling.png",
+    "sourceDriveFileId": "11sD_lbX6IizGJ92sena7p3WUy7BNt2vg",
+    "sourceUrl": "https://drive.google.com/file/d/11sD_lbX6IizGJ92sena7p3WUy7BNt2vg/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sling_stone.png",
-    "source": "generated/masterwork/sling_stone.png"
+    "source": "generated/masterwork/sling_stone.png",
+    "sourceDriveFileId": null,
+    "sourceUrl": null,
+    "provisional": true,
+    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
   },
   {
     "destination": "assets/icons/masterwork-weapons/spear.png",
-    "source": "generated/masterwork/spear.png"
+    "source": "Google Drive item_icons/weapons/spear.png",
+    "sourceDriveFileId": "1-GmGW6G52dNT3GopCmU6nQaqrIDdRiIE",
+    "sourceUrl": "https://drive.google.com/file/d/1-GmGW6G52dNT3GopCmU6nQaqrIDdRiIE/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/spiked_chain.png",
-    "source": "generated/masterwork/spiked_chain.png"
+    "source": "Google Drive item_icons/weapons/spiked_chain.png",
+    "sourceDriveFileId": "13iWVWQg0tJrfvwN4_Xv2d4kd3sTsfjKM",
+    "sourceUrl": "https://drive.google.com/file/d/13iWVWQg0tJrfvwN4_Xv2d4kd3sTsfjKM/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/spiked_gauntlet.png",
-    "source": "generated/masterwork/spiked_gauntlet.png"
+    "source": "Google Drive item_icons/weapons/spiked_gauntlet.png",
+    "sourceDriveFileId": "1McNecVLSubdGoeZum48kHgk-LCqRLegN",
+    "sourceUrl": "https://drive.google.com/file/d/1McNecVLSubdGoeZum48kHgk-LCqRLegN/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/staff_quarterstaff.png",
-    "source": "generated/masterwork/staff_quarterstaff.png"
+    "source": "Google Drive item_icons/weapons/staff_quarterstaff.png",
+    "sourceDriveFileId": "1bUIxPb4uQyKg8UxQliEDGP9PGqmKlKoY",
+    "sourceUrl": "https://drive.google.com/file/d/1bUIxPb4uQyKg8UxQliEDGP9PGqmKlKoY/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sword_bastard.png",
-    "source": "generated/masterwork/sword_bastard.png"
+    "source": "Google Drive item_icons/weapons/sword_bastard.png",
+    "sourceDriveFileId": "1uFYdweYZdinbz94zvsqw-HmvLq5HnVR6",
+    "sourceUrl": "https://drive.google.com/file/d/1uFYdweYZdinbz94zvsqw-HmvLq5HnVR6/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sword_great.png",
-    "source": "generated/masterwork/sword_great.png"
+    "source": "Google Drive item_icons/weapons/sword_great.png",
+    "sourceDriveFileId": "1PqHgrgYY046LYN9R3z1XvoCz_WmPlhtc",
+    "sourceUrl": "https://drive.google.com/file/d/1PqHgrgYY046LYN9R3z1XvoCz_WmPlhtc/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sword_hook.png",
-    "source": "generated/masterwork/sword_hook.png"
+    "source": "Google Drive item_icons/weapons/sword_hook.png",
+    "sourceDriveFileId": "1Gp0CPzr-ETT1ynBb2lC5Wybtn4Vggmn4",
+    "sourceUrl": "https://drive.google.com/file/d/1Gp0CPzr-ETT1ynBb2lC5Wybtn4Vggmn4/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sword_long.png",
-    "source": "generated/masterwork/sword_long.png"
+    "source": "Google Drive item_icons/weapons/sword_long.png",
+    "sourceDriveFileId": "12e64NMhBoP4gX0nFms-UrPRuLQE5Qkyr",
+    "sourceUrl": "https://drive.google.com/file/d/12e64NMhBoP4gX0nFms-UrPRuLQE5Qkyr/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/sword_short.png",
-    "source": "generated/masterwork/sword_short.png"
+    "source": "Google Drive item_icons/weapons/sword_short.png",
+    "sourceDriveFileId": "1_LfHkBrYKs-Vs_JgSuvD_hYEM5Uq__eq",
+    "sourceUrl": "https://drive.google.com/file/d/1_LfHkBrYKs-Vs_JgSuvD_hYEM5Uq__eq/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/trident.png",
-    "source": "generated/masterwork/trident.png"
+    "source": "Google Drive item_icons/weapons/trident.png",
+    "sourceDriveFileId": "1Gz1Gv9E1ycxDnlrr6v30CceWlkAgmAbA",
+    "sourceUrl": "https://drive.google.com/file/d/1Gz1Gv9E1ycxDnlrr6v30CceWlkAgmAbA/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/warhammer.png",
-    "source": "generated/masterwork/warhammer.png"
+    "source": "Google Drive item_icons/weapons/warhammer.png",
+    "sourceDriveFileId": "1m2NQgMx43PDA5WZJBr2PH69K9QpvFyk5",
+    "sourceUrl": "https://drive.google.com/file/d/1m2NQgMx43PDA5WZJBr2PH69K9QpvFyk5/view?usp=drivesdk",
+    "provisional": false
   },
   {
     "destination": "assets/icons/masterwork-weapons/whip.png",
-    "source": "generated/masterwork/whip.png"
+    "source": "Google Drive item_icons/weapons/whip.png",
+    "sourceDriveFileId": "1dnWVSbEMDHOizCzsZOB3ToQWQMK1ixf1",
+    "sourceUrl": "https://drive.google.com/file/d/1dnWVSbEMDHOizCzsZOB3ToQWQMK1ixf1/view?usp=drivesdk",
+    "provisional": false
   }
 ]

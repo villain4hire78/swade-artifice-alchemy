@@ -24,14 +24,14 @@
         "kind": "masterwork",
         "key": "base/ring",
         "form": "Jewelry",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -44,7 +44,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 375.0,
+      "price": 375,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-diamond-ring",
@@ -60,14 +60,14 @@
         "kind": "masterwork",
         "key": "base/diamond-ring",
         "form": "Jewelry",
-        "normalPriceGp": 250.0,
-        "priceGp": 375.0,
+        "normalPriceGp": 250,
+        "priceGp": 375,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/diamond_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -80,7 +80,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 750.0,
+      "price": 750,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-big-diamond-ring",
@@ -96,14 +96,14 @@
         "kind": "masterwork",
         "key": "base/big-diamond-ring",
         "form": "Jewelry",
-        "normalPriceGp": 500.0,
-        "priceGp": 750.0,
+        "normalPriceGp": 500,
+        "priceGp": 750,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/big_diamond_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -116,7 +116,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-engagement-ring",
@@ -132,14 +132,14 @@
         "kind": "masterwork",
         "key": "base/engagement-ring",
         "form": "Jewelry",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/engagement_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -152,7 +152,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-globe-ring",
@@ -168,14 +168,14 @@
         "kind": "masterwork",
         "key": "base/globe-ring",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/globe_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -188,7 +188,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-skull-ring",
@@ -204,14 +204,14 @@
         "kind": "masterwork",
         "key": "base/skull-ring",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/skull_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -240,14 +240,14 @@
         "kind": "masterwork",
         "key": "base/skull-signet",
         "form": "Jewelry",
-        "normalPriceGp": 75.0,
+        "normalPriceGp": 75,
         "priceGp": 112.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/skull_signet.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -260,7 +260,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-cloud-ring",
@@ -276,14 +276,14 @@
         "kind": "masterwork",
         "key": "base/cloud-ring",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/cloud_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -312,14 +312,14 @@
         "kind": "masterwork",
         "key": "base/fire-ring",
         "form": "Jewelry",
-        "normalPriceGp": 75.0,
+        "normalPriceGp": 75,
         "priceGp": 112.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/fire_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -348,14 +348,14 @@
         "kind": "masterwork",
         "key": "base/frozen-ring",
         "form": "Jewelry",
-        "normalPriceGp": 75.0,
+        "normalPriceGp": 75,
         "priceGp": 112.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/frozen_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -368,7 +368,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-swirl-ring",
@@ -384,14 +384,14 @@
         "kind": "masterwork",
         "key": "base/swirl-ring",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/swirl_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -404,7 +404,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-power-ring",
@@ -420,14 +420,14 @@
         "kind": "masterwork",
         "key": "base/power-ring",
         "form": "Jewelry",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/power_ring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -440,7 +440,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-linked-rings",
@@ -456,14 +456,14 @@
         "kind": "masterwork",
         "key": "base/linked-rings",
         "form": "Jewelry",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/linked_rings.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -476,7 +476,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 225.0,
+      "price": 225,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-transportation-rings",
@@ -492,14 +492,14 @@
         "kind": "masterwork",
         "key": "base/transportation-rings",
         "form": "Jewelry",
-        "normalPriceGp": 150.0,
-        "priceGp": 225.0,
+        "normalPriceGp": 150,
+        "priceGp": 225,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/transportation_rings.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -512,7 +512,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-heart-necklace",
@@ -528,14 +528,14 @@
         "kind": "masterwork",
         "key": "base/heart-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/heart_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -548,7 +548,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-pearl-necklace",
@@ -564,14 +564,14 @@
         "kind": "masterwork",
         "key": "base/pearl-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/pearl_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -584,7 +584,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 300.0,
+      "price": 300,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-emerald-necklace",
@@ -600,14 +600,14 @@
         "kind": "masterwork",
         "key": "base/emerald-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 200.0,
-        "priceGp": 300.0,
+        "normalPriceGp": 200,
+        "priceGp": 300,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/emerald_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -620,7 +620,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-gem-necklace",
@@ -636,14 +636,14 @@
         "kind": "masterwork",
         "key": "base/gem-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/gem_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -672,14 +672,14 @@
         "kind": "masterwork",
         "key": "base/double-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 125.0,
+        "normalPriceGp": 125,
         "priceGp": 187.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/double_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -692,7 +692,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 225.0,
+      "price": 225,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-intricate-necklace",
@@ -708,14 +708,14 @@
         "kind": "masterwork",
         "key": "base/intricate-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 150.0,
-        "priceGp": 225.0,
+        "normalPriceGp": 150,
+        "priceGp": 225,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/intricate_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -744,14 +744,14 @@
         "kind": "masterwork",
         "key": "base/feather-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/feather_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -764,7 +764,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-primitive-necklace",
@@ -780,14 +780,14 @@
         "kind": "masterwork",
         "key": "base/primitive-necklace",
         "form": "Jewelry",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/primitive_necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -816,14 +816,14 @@
         "kind": "masterwork",
         "key": "base/necklace",
         "form": "Jewelry",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/necklace.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -852,14 +852,14 @@
         "kind": "masterwork",
         "key": "base/gem-chain",
         "form": "Jewelry",
-        "normalPriceGp": 75.0,
+        "normalPriceGp": 75,
         "priceGp": 112.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/gem_chain.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -888,14 +888,14 @@
         "kind": "masterwork",
         "key": "base/gem-pendant",
         "form": "Jewelry",
-        "normalPriceGp": 75.0,
+        "normalPriceGp": 75,
         "priceGp": 112.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/gem_pendant.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -924,14 +924,14 @@
         "kind": "masterwork",
         "key": "base/tribal-pendant",
         "form": "Jewelry",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/tribal_pendant.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -960,14 +960,14 @@
         "kind": "masterwork",
         "key": "base/pendant-key",
         "form": "Jewelry",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/pendant_key.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -996,14 +996,14 @@
         "kind": "masterwork",
         "key": "base/earrings",
         "form": "Jewelry",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/earrings.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1016,7 +1016,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-crystal-earrings",
@@ -1032,14 +1032,14 @@
         "kind": "masterwork",
         "key": "base/crystal-earrings",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_earrings.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1052,7 +1052,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-heart-earrings",
@@ -1068,14 +1068,14 @@
         "kind": "masterwork",
         "key": "base/heart-earrings",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/heart_earrings.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1088,7 +1088,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-drop-earrings",
@@ -1104,14 +1104,14 @@
         "kind": "masterwork",
         "key": "base/drop-earrings",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/drop_earrings.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1124,7 +1124,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-pearl-earring",
@@ -1140,14 +1140,14 @@
         "kind": "masterwork",
         "key": "base/pearl-earring",
         "form": "Jewelry",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/pearl_earring.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1160,7 +1160,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 750.0,
+      "price": 750,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-jewel-crown",
@@ -1176,14 +1176,14 @@
         "kind": "masterwork",
         "key": "base/jewel-crown",
         "form": "Jewelry",
-        "normalPriceGp": 500.0,
-        "priceGp": 750.0,
+        "normalPriceGp": 500,
+        "priceGp": 750,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/jewel_crown.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1196,7 +1196,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 300.0,
+      "price": 300,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-tiara",
@@ -1212,14 +1212,14 @@
         "kind": "masterwork",
         "key": "base/tiara",
         "form": "Jewelry",
-        "normalPriceGp": 200.0,
-        "priceGp": 300.0,
+        "normalPriceGp": 200,
+        "priceGp": 300,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/tiara.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1232,7 +1232,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 30.0,
+      "price": 30,
       "quantity": 1,
       "category": "Masterwork Clothing",
       "swid": "masterwork-robe",
@@ -1248,14 +1248,14 @@
         "kind": "masterwork",
         "key": "base/robe",
         "form": "Clothing",
-        "normalPriceGp": 20.0,
-        "priceGp": 30.0,
+        "normalPriceGp": 20,
+        "priceGp": 30,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/robe.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1268,7 +1268,7 @@
       "weight": 3,
       "equippable": true,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Clothing",
       "swid": "masterwork-cloak",
@@ -1284,15 +1284,15 @@
         "kind": "masterwork",
         "key": "base/cloak",
         "form": "Clothing",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.QCSNkV3COehK0001",
         "weightProxy": "Cloak, light (w/hood)",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/cloak.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1305,7 +1305,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 60.0,
+      "price": 60,
       "quantity": 1,
       "category": "Masterwork Clothing",
       "swid": "masterwork-wing-cloak",
@@ -1321,14 +1321,14 @@
         "kind": "masterwork",
         "key": "base/wing-cloak",
         "form": "Clothing",
-        "normalPriceGp": 40.0,
-        "priceGp": 60.0,
+        "normalPriceGp": 40,
+        "priceGp": 60,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/wing_cloak.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1357,14 +1357,14 @@
         "kind": "masterwork",
         "key": "base/magic-hat",
         "form": "Clothing",
-        "normalPriceGp": 15.0,
+        "normalPriceGp": 15,
         "priceGp": 22.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/magic_hat.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1377,7 +1377,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Clothing",
       "swid": "masterwork-pointy-hat",
@@ -1393,14 +1393,14 @@
         "kind": "masterwork",
         "key": "base/pointy-hat",
         "form": "Clothing",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/pointy_hat.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1413,7 +1413,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Clothing",
       "swid": "masterwork-warlock-hood",
@@ -1429,14 +1429,14 @@
         "kind": "masterwork",
         "key": "base/warlock-hood",
         "form": "Clothing",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/warlock_hood.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1449,7 +1449,7 @@
       "weight": 4,
       "equippable": true,
       "isAmmo": false,
-      "price": 3.0,
+      "price": 3,
       "quantity": 1,
       "category": "Masterwork Clothing",
       "swid": "masterwork-boots",
@@ -1465,15 +1465,15 @@
         "kind": "masterwork",
         "key": "base/boots",
         "form": "Clothing",
-        "normalPriceGp": 2.0,
-        "priceGp": 3.0,
+        "normalPriceGp": 2,
+        "priceGp": 3,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.QCSNkV3COehK0000",
         "weightProxy": "Boots, heavy",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/boots.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1502,14 +1502,14 @@
         "kind": "masterwork",
         "key": "base/gloves",
         "form": "Clothing",
-        "normalPriceGp": 5.0,
+        "normalPriceGp": 5,
         "priceGp": 7.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/gloves.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1538,14 +1538,14 @@
         "kind": "masterwork",
         "key": "base/crystal-wand",
         "form": "Focus",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_wand.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1574,14 +1574,14 @@
         "kind": "masterwork",
         "key": "base/lunar-wand",
         "form": "Focus",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/lunar_wand.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1610,14 +1610,14 @@
         "kind": "masterwork",
         "key": "base/orb-wand",
         "form": "Focus",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/orb_wand.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1646,14 +1646,14 @@
         "kind": "masterwork",
         "key": "base/fairy-wand",
         "form": "Focus",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/fairy_wand.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1682,14 +1682,14 @@
         "kind": "masterwork",
         "key": "base/wizard-staff",
         "form": "Focus",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/wizard_staff.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1702,7 +1702,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 60.0,
+      "price": 60,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-crescent-staff",
@@ -1718,14 +1718,14 @@
         "kind": "masterwork",
         "key": "base/crescent-staff",
         "form": "Focus",
-        "normalPriceGp": 40.0,
-        "priceGp": 60.0,
+        "normalPriceGp": 40,
+        "priceGp": 60,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crescent_staff.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1738,7 +1738,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 60.0,
+      "price": 60,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-skull-staff",
@@ -1754,14 +1754,14 @@
         "kind": "masterwork",
         "key": "base/skull-staff",
         "form": "Focus",
-        "normalPriceGp": 40.0,
-        "priceGp": 60.0,
+        "normalPriceGp": 40,
+        "priceGp": 60,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/skull_staff.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1774,7 +1774,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-winged-scepter",
@@ -1790,14 +1790,14 @@
         "kind": "masterwork",
         "key": "base/winged-scepter",
         "form": "Focus",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/winged_scepter.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1810,7 +1810,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-concentration-orb",
@@ -1826,14 +1826,14 @@
         "kind": "masterwork",
         "key": "base/concentration-orb",
         "form": "Focus",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/concentration_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1846,7 +1846,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-dragon-orb",
@@ -1862,14 +1862,14 @@
         "kind": "masterwork",
         "key": "base/dragon-orb",
         "form": "Focus",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/dragon_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1882,7 +1882,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-frozen-orb",
@@ -1898,14 +1898,14 @@
         "kind": "masterwork",
         "key": "base/frozen-orb",
         "form": "Focus",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/frozen_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1918,7 +1918,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-orb-direction",
@@ -1934,14 +1934,14 @@
         "kind": "masterwork",
         "key": "base/orb-direction",
         "form": "Focus",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/orb_direction.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1954,7 +1954,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-triorb",
@@ -1970,14 +1970,14 @@
         "kind": "masterwork",
         "key": "base/triorb",
         "form": "Focus",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/triorb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -1990,7 +1990,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-double-ringed-orb",
@@ -2006,14 +2006,14 @@
         "kind": "masterwork",
         "key": "base/double-ringed-orb",
         "form": "Focus",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/double_ringed_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2026,7 +2026,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-extraction-orb",
@@ -2042,14 +2042,14 @@
         "kind": "masterwork",
         "key": "base/extraction-orb",
         "form": "Focus",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/extraction_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2062,7 +2062,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-unstable-orb",
@@ -2078,14 +2078,14 @@
         "kind": "masterwork",
         "key": "base/unstable-orb",
         "form": "Focus",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/unstable_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2098,7 +2098,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Focus",
       "swid": "masterwork-smoking-orb",
@@ -2114,14 +2114,14 @@
         "kind": "masterwork",
         "key": "base/smoking-orb",
         "form": "Focus",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/smoking_orb.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2134,7 +2134,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-crystal-ball",
@@ -2150,14 +2150,14 @@
         "kind": "masterwork",
         "key": "base/crystal-ball",
         "form": "Wondrous",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_ball.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2170,7 +2170,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-crystal-eye",
@@ -2186,14 +2186,14 @@
         "kind": "masterwork",
         "key": "base/crystal-eye",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_eye.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2206,7 +2206,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-crystal-cluster",
@@ -2222,14 +2222,14 @@
         "kind": "masterwork",
         "key": "base/crystal-cluster",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_cluster.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2242,7 +2242,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-crystal-growth",
@@ -2258,14 +2258,14 @@
         "kind": "masterwork",
         "key": "base/crystal-growth",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_growth.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2278,7 +2278,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-crystal-bars",
@@ -2294,14 +2294,14 @@
         "kind": "masterwork",
         "key": "base/crystal-bars",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_bars.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2314,7 +2314,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-crystal-shine",
@@ -2330,14 +2330,14 @@
         "kind": "masterwork",
         "key": "base/crystal-shine",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/crystal_shine.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2350,7 +2350,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-floating-crystal",
@@ -2366,14 +2366,14 @@
         "kind": "masterwork",
         "key": "base/floating-crystal",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/floating_crystal.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2402,14 +2402,14 @@
         "kind": "masterwork",
         "key": "base/fire-gem",
         "form": "Wondrous",
-        "normalPriceGp": 75.0,
+        "normalPriceGp": 75,
         "priceGp": 112.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/fire_gem.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2422,7 +2422,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-gems",
@@ -2438,14 +2438,14 @@
         "kind": "masterwork",
         "key": "base/gems",
         "form": "Wondrous",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/gems.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2458,7 +2458,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-glowing-artifact",
@@ -2474,14 +2474,14 @@
         "kind": "masterwork",
         "key": "base/glowing-artifact",
         "form": "Wondrous",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/glowing_artifact.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2494,7 +2494,7 @@
       "weight": 0.5,
       "equippable": false,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-mirror-mirror",
@@ -2510,15 +2510,15 @@
         "kind": "masterwork",
         "key": "base/mirror-mirror",
         "form": "Wondrous",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0038",
         "weightProxy": "Mirror, small steel",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/mirror_mirror.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2547,14 +2547,14 @@
         "kind": "masterwork",
         "key": "base/shinto-shrine-mirror",
         "form": "Wondrous",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/shinto_shrine_mirror.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2583,14 +2583,14 @@
         "kind": "masterwork",
         "key": "base/compass",
         "form": "Wondrous",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/compass.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2603,7 +2603,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-astrolabe",
@@ -2619,14 +2619,14 @@
         "kind": "masterwork",
         "key": "base/astrolabe",
         "form": "Wondrous",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/astrolabe.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2655,14 +2655,14 @@
         "kind": "masterwork",
         "key": "base/magic-broom",
         "form": "Wondrous",
-        "normalPriceGp": 5.0,
+        "normalPriceGp": 5,
         "priceGp": 7.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/magic_broom.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2675,7 +2675,7 @@
       "weight": 3,
       "equippable": false,
       "isAmmo": false,
-      "price": 18.0,
+      "price": 18,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-magic-lamp",
@@ -2691,15 +2691,15 @@
         "kind": "masterwork",
         "key": "base/magic-lamp",
         "form": "Wondrous",
-        "normalPriceGp": 12.0,
-        "priceGp": 18.0,
+        "normalPriceGp": 12,
+        "priceGp": 18,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0034",
         "weightProxy": "Lantern",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/magic_lamp.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2728,15 +2728,15 @@
         "kind": "masterwork",
         "key": "base/magic-satchel-holding",
         "form": "Wondrous",
-        "normalPriceGp": 5.0,
+        "normalPriceGp": 5,
         "priceGp": 7.5,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0008",
         "weightProxy": "Belt Pouch",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/magic_satchel_holding.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2765,14 +2765,14 @@
         "kind": "masterwork",
         "key": "base/voodoo-doll",
         "form": "Wondrous",
-        "normalPriceGp": 5.0,
+        "normalPriceGp": 5,
         "priceGp": 7.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/voodoo_doll.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2801,15 +2801,15 @@
         "kind": "masterwork",
         "key": "base/holy-symbol",
         "form": "Wondrous",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0029",
         "weightProxy": "Holy Symbol, silver",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/holy_symbol.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2822,7 +2822,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 150.0,
+      "price": 150,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-holy-grail",
@@ -2838,14 +2838,14 @@
         "kind": "masterwork",
         "key": "base/holy-grail",
         "form": "Wondrous",
-        "normalPriceGp": 100.0,
-        "priceGp": 150.0,
+        "normalPriceGp": 100,
+        "priceGp": 150,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/holy_grail.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2858,7 +2858,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 225.0,
+      "price": 225,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-jeweled-chalice",
@@ -2874,14 +2874,14 @@
         "kind": "masterwork",
         "key": "base/jeweled-chalice",
         "form": "Wondrous",
-        "normalPriceGp": 150.0,
-        "priceGp": 225.0,
+        "normalPriceGp": 150,
+        "priceGp": 225,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/jeweled_chalice.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2910,14 +2910,14 @@
         "kind": "masterwork",
         "key": "base/pentacle",
         "form": "Wondrous",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/pentacle.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2946,14 +2946,14 @@
         "kind": "masterwork",
         "key": "base/pentagram-rose",
         "form": "Wondrous",
-        "normalPriceGp": 25.0,
+        "normalPriceGp": 25,
         "priceGp": 37.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/pentagram_rose.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -2966,7 +2966,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-moon-orbit",
@@ -2982,14 +2982,14 @@
         "kind": "masterwork",
         "key": "base/moon-orbit",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/moon_orbit.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3002,7 +3002,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-rune-stone",
@@ -3018,14 +3018,14 @@
         "kind": "masterwork",
         "key": "base/rune-stone",
         "form": "Wondrous",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/rune_stone.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3038,7 +3038,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-heart-key",
@@ -3054,14 +3054,14 @@
         "kind": "masterwork",
         "key": "base/heart-key",
         "form": "Wondrous",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/heart_key.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3074,7 +3074,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-skull-in-jar",
@@ -3090,14 +3090,14 @@
         "kind": "masterwork",
         "key": "base/skull-in-jar",
         "form": "Wondrous",
-        "normalPriceGp": 10.0,
-        "priceGp": 15.0,
+        "normalPriceGp": 10,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/skull_in_jar.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3126,14 +3126,14 @@
         "kind": "masterwork",
         "key": "base/cauldron",
         "form": "Wondrous",
-        "normalPriceGp": 5.0,
+        "normalPriceGp": 5,
         "priceGp": 7.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/cauldron.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3146,7 +3146,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-black-book",
@@ -3162,14 +3162,14 @@
         "kind": "masterwork",
         "key": "base/black-book",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/black_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3182,7 +3182,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-white-book",
@@ -3198,14 +3198,14 @@
         "kind": "masterwork",
         "key": "base/white-book",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/white_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3218,7 +3218,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-secret-book",
@@ -3234,14 +3234,14 @@
         "kind": "masterwork",
         "key": "base/secret-book",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/secret_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3254,7 +3254,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-evil-book",
@@ -3270,14 +3270,14 @@
         "kind": "masterwork",
         "key": "base/evil-book",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/evil_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3290,7 +3290,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-open-book",
@@ -3306,14 +3306,14 @@
         "kind": "masterwork",
         "key": "base/open-book",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/open_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3326,7 +3326,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-book-aura",
@@ -3342,14 +3342,14 @@
         "kind": "masterwork",
         "key": "base/book-aura",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/book_aura.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3362,7 +3362,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-book-storm",
@@ -3378,14 +3378,14 @@
         "kind": "masterwork",
         "key": "base/book-storm",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/book_storm.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3398,7 +3398,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-burning-book",
@@ -3414,14 +3414,14 @@
         "kind": "masterwork",
         "key": "base/burning-book",
         "form": "Wondrous",
-        "normalPriceGp": 50.0,
-        "priceGp": 75.0,
+        "normalPriceGp": 50,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/burning_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3450,14 +3450,14 @@
         "kind": "masterwork",
         "key": "base/book-cover",
         "form": "Wondrous",
-        "normalPriceGp": 15.0,
+        "normalPriceGp": 15,
         "priceGp": 22.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/book_cover.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3486,15 +3486,15 @@
         "kind": "masterwork",
         "key": "base/spell-book",
         "form": "Wondrous",
-        "normalPriceGp": 15.0,
+        "normalPriceGp": 15,
         "priceGp": 22.5,
         "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0055",
         "weightProxy": "Spellbook (blank)",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/spell_book.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3523,14 +3523,14 @@
         "kind": "masterwork",
         "key": "base/ring-box",
         "form": "Wondrous",
-        "normalPriceGp": 5.0,
+        "normalPriceGp": 5,
         "priceGp": 7.5,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/ring_box.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3543,7 +3543,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 15.0,
+      "price": 15,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-bracers",
@@ -3560,7 +3560,7 @@
         "key": "base/bracers",
         "form": "Jewelry",
         "normalPriceGp": 10,
-        "priceGp": 15.0,
+        "priceGp": 15,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
@@ -3579,7 +3579,7 @@
       "weight": 0,
       "equippable": true,
       "isAmmo": false,
-      "price": 75.0,
+      "price": 75,
       "quantity": 1,
       "category": "Masterwork Jewelry",
       "swid": "masterwork-torc",
@@ -3596,7 +3596,7 @@
         "key": "base/torc",
         "form": "Jewelry",
         "normalPriceGp": 50,
-        "priceGp": 75.0,
+        "priceGp": 75,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
@@ -3723,7 +3723,7 @@
       "weight": 0,
       "equippable": false,
       "isAmmo": false,
-      "price": 60.0,
+      "price": 60,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-carpet",
@@ -3740,7 +3740,7 @@
         "key": "base/carpet",
         "form": "Wondrous",
         "normalPriceGp": 40,
-        "priceGp": 60.0,
+        "priceGp": 60,
         "sourceReference": "approved catalog",
         "weightProvisional": true,
         "artworkPending": false,
@@ -3777,7 +3777,8 @@
         "form": "Wondrous",
         "normalPriceGp": 5,
         "priceGp": 7.5,
-        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0037",
+        "sourceReference": "approved catalog; weight awaits source confirmation",
+        "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/musical_instrument.png",
         "provisionalArtwork": true,
@@ -3830,7 +3831,7 @@
       "weight": 3,
       "equippable": false,
       "isAmmo": false,
-      "price": 18.0,
+      "price": 18,
       "quantity": 1,
       "category": "Masterwork Wondrous",
       "swid": "masterwork-lantern",
@@ -3847,8 +3848,9 @@
         "key": "base/lantern",
         "form": "Wondrous",
         "normalPriceGp": 12,
-        "priceGp": 18.0,
-        "sourceReference": "Compendium.swade-fantasy-companion.swade-fc-gear.Item.99NObbYTcoUc0034",
+        "priceGp": 18,
+        "sourceReference": "approved catalog; weight awaits source confirmation",
+        "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/lantern.png",
         "provisionalArtwork": true,
