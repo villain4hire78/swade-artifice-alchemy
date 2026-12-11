@@ -48,7 +48,7 @@ Known acceptance limits:
 - Curated artwork metadata records Drive file IDs and source folders, but individual Game-icons.net author/title attribution and redistribution rights still need confirmation. Provisional images are development assets, not final release art.
 - The v0.2.0 preflight initially stopped because SWADE represents `activities` as a `SetField`, while source JSON stores an equivalent array. The v0.2.1-dev.1 hotfix handles this conversion and tests it.
 - Live DEV acceptance succeeded after installing the hotfix: `initializeLibrary()` reports 473 expected/actual, `created: 473`, and `ok: true`; `validateLibrary({ checkIcons: true })` also reports `ok: true`. All 13 packs report their expected document counts and are locked. This confirms native compendium persistence, SWADE schema comparisons, and icon loading in the user's world.
-- Published prerelease `v0.2.1-dev.2` replaces the Dice Bag placeholder with a dice-bag image from the curated magic-items folder and the Bracers placeholder with the curated Vambraces artwork, both visually reviewed. Paths are unchanged; CI validates the new bytes and metadata. The release workflow passed; a live icon check after installation is still pending.
+- Published prerelease `v0.2.1-dev.2` replaces the Dice Bag placeholder with a dice-bag image from the curated magic-items folder and the Bracers placeholder with the curated Vambraces artwork, both visually reviewed. Paths are unchanged; CI validates the new bytes and metadata. Live DEV acceptance passed after initialization recreated all 473 Items: all 13 packs matched expected counts, were locked, and `validateLibrary({ checkIcons: true })` returned `ok: true`.
 - Manual sample Item drag/use testing on an Actor remains unverified.
 
 ### v0.3.0 — Enchanted Item Library
@@ -104,6 +104,6 @@ Release the full 1,169-document, 47-compendium library with final artwork and ri
 - [ ] Establish authoritative weights for magic-item bases; keep unsupported values flagged provisional.
 - [x] Install the DEV package into Foundry 14.371 / SWADE 6.0.4 and initialize/validate the 10 component compendiums.
 - [x] Install v0.2.1-dev.1 and initialize/validate all 13 compendiums in the target DEV world, including artwork checks.
-- [ ] Install v0.2.1-dev.2 and repeat the icon check for the two newly curated images.
+- [x] Install v0.2.1-dev.2, reinitialize after bootstrap pack replacement, and validate all 473 Items with icon checks.
 - [ ] Inspect representative weapons, armor, shields, and gear by opening and dragging sample Items to a test Actor.
 - [x] Review and approve the v0.2.0 implementation, commit, push, and initial DEV prerelease.

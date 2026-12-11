@@ -93,7 +93,7 @@ Stop the DEV Foundry server before copying the initialized `packs/` directories 
 
 ## Repository and release
 
-The repository is `villain4hire78/swade-artifice-alchemy`; `v0.2.1-dev.2` adds two curated masterwork images to the schema-validated v0.2.1-dev.1 build. Live initialization and validation of all 473 component/masterwork Items succeeded in the target DEV world on dev.1; a live icon check of the new dev.2 artwork is pending. GitHub Actions runs regression and artwork verification, updates manifest metadata from the release tag, and attaches `module.json` and `module.zip` (manifest at ZIP root). Stable packaging still requires final artwork and weights, attribution and distribution-rights review, and production acceptance. The workflow checks DB file presence, not live compendium contents.
+The repository is `villain4hire78/swade-artifice-alchemy`; `v0.2.1-dev.2` adds two curated masterwork images to the schema-validated v0.2.1-dev.1 build. In the target Foundry 14.371 / SWADE 6.0.4 DEV world, `initializeLibrary()` recreated all 473 Items after installation and `validateLibrary({ checkIcons: true })` passed across all 13 packs. GitHub Actions runs regression and artwork verification, updates manifest metadata from the release tag, and attaches `module.json` and `module.zip` (manifest at ZIP root). Stable packaging still requires final artwork and weights, attribution and distribution-rights review, and production acceptance. The workflow checks DB file presence, not live compendium contents.
 
 ### DEV prereleases via manifest
 
@@ -103,7 +103,7 @@ The separate `prerelease.yml` workflow packages a published GitHub prerelease wi
 
 https://github.com/villain4hire78/swade-artifice-alchemy/releases/download/v0.2.1-dev.2/module.json
 
-This version-specific address installs the DEV prerelease. Use Setup > Add-on Modules > Install Module > Manifest URL. The v0.2.0 preflight stopped before writing masterwork Items because SWADE represents weapon activities as Sets; v0.2.1-dev.1 fixes that comparison and adds a matching regression test. Back up locally initialized packs before upgrading the bootstrap package; updates may replace module files. Stable releases continue to require bundled icons and compiled packs. The stable update endpoint is reserved for production releases.
+This version-specific address installs the DEV prerelease. Use Setup > Add-on Modules > Install Module > Manifest URL. The v0.2.0 preflight stopped before writing masterwork Items because SWADE represents weapon activities as Sets; v0.2.1-dev.1 fixes that comparison and adds a matching regression test. Bootstrap packages contain empty pack databases, so after installing or upgrading one, run `await game.modules.get("swade-artifice-alchemy").api.initializeLibrary()` and then `await game.modules.get("swade-artifice-alchemy").api.validateLibrary({ checkIcons: true })`. Back up locally initialized packs before upgrading if you need to preserve them. Stable releases continue to require bundled icons and compiled packs. The stable update endpoint is reserved for production releases.
 
 ### Compendium organization
 
