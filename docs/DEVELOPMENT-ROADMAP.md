@@ -4,7 +4,7 @@
 
 - Repository: [villain4hire78/swade-artifice-alchemy](https://github.com/villain4hire78/swade-artifice-alchemy)
 - Active branch: `main`
-- Current published version: `v0.2.1-dev.1` prerelease
+- Current published version: `v0.2.1-dev.2` prerelease
 - Working target: Foundry VTT 14.371 and SWADE 6.0.4
 - License: MIT for original code and documentation, with separate third-party artwork licensing and attribution.
 - Approval gate: Jeremy's approval is required before committing, pushing, tagging, or publishing a release.
@@ -48,7 +48,7 @@ Known acceptance limits:
 - Curated artwork metadata records Drive file IDs and source folders, but individual Game-icons.net author/title attribution and redistribution rights still need confirmation. Provisional images are development assets, not final release art.
 - The v0.2.0 preflight initially stopped because SWADE represents `activities` as a `SetField`, while source JSON stores an equivalent array. The v0.2.1-dev.1 hotfix handles this conversion and tests it.
 - Live DEV acceptance succeeded after installing the hotfix: `initializeLibrary()` reports 473 expected/actual, `created: 473`, and `ok: true`; `validateLibrary({ checkIcons: true })` also reports `ok: true`. All 13 packs report their expected document counts and are locked. This confirms native compendium persistence, SWADE schema comparisons, and icon loading in the user's world.
-- The v0.2.1-dev.2 candidate replaces the Dice Bag placeholder with a dice-bag image from the curated magic-items folder and the Bracers placeholder with the curated Vambraces artwork, both visually reviewed. Paths are unchanged; automated checks validate the new bytes and metadata. The candidate still needs a live icon check after installation.
+- Published prerelease `v0.2.1-dev.2` replaces the Dice Bag placeholder with a dice-bag image from the curated magic-items folder and the Bracers placeholder with the curated Vambraces artwork, both visually reviewed. Paths are unchanged; CI validates the new bytes and metadata. The release workflow passed; a live icon check after installation is still pending.
 - Manual sample Item drag/use testing on an Actor remains unverified.
 
 ### v0.3.0 — Enchanted Item Library

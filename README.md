@@ -93,7 +93,7 @@ Stop the DEV Foundry server before copying the initialized `packs/` directories 
 
 ## Repository and release
 
-The repository is `villain4hire78/swade-artifice-alchemy`; `v0.2.1-dev.2` adds two curated masterwork images to the schema-validated v0.2.1-dev.1 build. Live initialization and validation of all 473 component/masterwork Items, including icon checks, succeeded in the target DEV world. GitHub Actions runs regression and artwork verification, updates manifest metadata from the release tag, and attaches `module.json` and `module.zip` (manifest at ZIP root). Stable packaging still requires final artwork and weights, attribution and distribution-rights review, and production acceptance. The workflow checks DB file presence, not live compendium contents.
+The repository is `villain4hire78/swade-artifice-alchemy`; `v0.2.1-dev.2` adds two curated masterwork images to the schema-validated v0.2.1-dev.1 build. Live initialization and validation of all 473 component/masterwork Items succeeded in the target DEV world on dev.1; a live icon check of the new dev.2 artwork is pending. GitHub Actions runs regression and artwork verification, updates manifest metadata from the release tag, and attaches `module.json` and `module.zip` (manifest at ZIP root). Stable packaging still requires final artwork and weights, attribution and distribution-rights review, and production acceptance. The workflow checks DB file presence, not live compendium contents.
 
 ### DEV prereleases via manifest
 
