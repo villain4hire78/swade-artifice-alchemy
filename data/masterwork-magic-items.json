@@ -3565,8 +3565,8 @@
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/bracers.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   },
@@ -3890,8 +3890,8 @@
         "weightProvisional": true,
         "artworkPending": false,
         "plannedIcon": "assets/icons/masterwork-magic-items/dice_bag.png",
-        "provisionalArtwork": true,
-        "artworkSource": "generated-draft"
+        "provisionalArtwork": false,
+        "artworkSource": "google-drive-curated"
       }
     }
   }

@@ -31,7 +31,7 @@ All compendiums are organized under **SWADE Artifice & Alchemy**, with sections 
 
 268 component Items in 10 compendiums, bundled component artwork, permanent UUIDs, initialization and validation APIs, and a prerelease workflow. The repository roadmap records prior successful live initialization and validation in Foundry 14.371 / SWADE 6.0.4.
 
-### v0.2.0 — Masterwork Item Library — DEV prerelease; v0.2.1-dev.1 hotfix
+### v0.2.0 — Masterwork Item Library — DEV prerelease; v0.2.1-dev.1 hotfix; v0.2.1-dev.2 artwork update
 
 Implemented and published on `main`:
 
@@ -40,7 +40,7 @@ Implemented and published on `main`:
 - `initializeMasterwork()`, `validateMasterwork()`, and `masterworkReference()`; combined `initializeLibrary()` and `validateLibrary()` APIs.
 - Approved recipe cross-reference checks for 280 masterwork bases and their quantity-adjusted prices across 348 recipes.
 - Automated tests, artwork checksums, and DEV/stable release workflow checks.
-- 167 exact-name curated artwork files integrated (188 documents use those shared paths). Seventeen unmatched paths remain provisional: seven ammunition icons and ten magic-item icons.
+- 167 exact-name curated images and two semantically confirmed matches are integrated across 169 paths (190 documents use those paths). Fifteen unmatched paths remain provisional: seven ammunition icons and eight magic-item icons.
 
 Known acceptance limits:
 
@@ -48,6 +48,7 @@ Known acceptance limits:
 - Curated artwork metadata records Drive file IDs and source folders, but individual Game-icons.net author/title attribution and redistribution rights still need confirmation. Provisional images are development assets, not final release art.
 - The v0.2.0 preflight initially stopped because SWADE represents `activities` as a `SetField`, while source JSON stores an equivalent array. The v0.2.1-dev.1 hotfix handles this conversion and tests it.
 - Live DEV acceptance succeeded after installing the hotfix: `initializeLibrary()` reports 473 expected/actual, `created: 473`, and `ok: true`; `validateLibrary({ checkIcons: true })` also reports `ok: true`. All 13 packs report their expected document counts and are locked. This confirms native compendium persistence, SWADE schema comparisons, and icon loading in the user's world.
+- The v0.2.1-dev.2 candidate replaces the Dice Bag placeholder with a dice-bag image from the curated magic-items folder and the Bracers placeholder with the curated Vambraces artwork, both visually reviewed. Paths are unchanged; automated checks validate the new bytes and metadata. The candidate still needs a live icon check after installation.
 - Manual sample Item drag/use testing on an Actor remains unverified.
 
 ### v0.3.0 — Enchanted Item Library
@@ -98,10 +99,11 @@ Release the full 1,169-document, 47-compendium library with final artwork and ri
 - [x] Preserve masterwork IDs and validate approved recipe references and prices.
 - [x] Add automated regression and asset integrity checks.
 - [x] Integrate available exact-match curated artwork and identify unmatched icons.
-- [ ] Confirm the 17 unmatched art files or replace them with approved final art.
+- [ ] Confirm the 15 unmatched art files or replace them with approved final art.
 - [ ] Verify individual artwork attribution and distribution rights.
 - [ ] Establish authoritative weights for magic-item bases; keep unsupported values flagged provisional.
 - [x] Install the DEV package into Foundry 14.371 / SWADE 6.0.4 and initialize/validate the 10 component compendiums.
 - [x] Install v0.2.1-dev.1 and initialize/validate all 13 compendiums in the target DEV world, including artwork checks.
+- [ ] Install v0.2.1-dev.2 and repeat the icon check for the two newly curated images.
 - [ ] Inspect representative weapons, armor, shields, and gear by opening and dragging sample Items to a test Actor.
 - [x] Review and approve the v0.2.0 implementation, commit, push, and initial DEV prerelease.

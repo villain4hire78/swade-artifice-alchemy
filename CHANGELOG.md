@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1-dev.2 — Curated artwork update
+- Replaced provisional dice-bag and bracers icons with visually matched artwork from the curated library.
+- Added Drive source IDs, semantic-match metadata, and SHA-256 validation; 15 masterwork icon paths remain provisional.
+
 ## 0.2.1-dev.1 — SWADE schema compatibility
 - Fixed masterwork initialization preflight to compare SWADE SetField `activities` values against their JSON array sources.
 - Added regression coverage for Set-backed activity values and detailed diagnostics for any remaining SWADE schema mismatch.

@@ -21,6 +21,9 @@ test('component assets have valid paths, PNG signatures, and recorded SHA-256 ha
 test('masterwork assets have valid paths, PNG signatures, and recorded SHA-256 hashes', () => {
   checkAssets('data/masterwork-asset-map.json', 'data/masterwork-asset-sha256.json', /^assets\/icons\/masterwork-(weapons|armor-shields|magic-items)\/[a-z0-9_-]+\.png$/, 184);
   const map = read('data/masterwork-asset-map.json');
-  assert.equal(map.filter(asset => !asset.provisional && asset.sourceDriveFileId).length, 167);
-  assert.equal(map.filter(asset => asset.provisional && !asset.sourceDriveFileId).length, 17);
+  const curated = map.filter(asset => !asset.provisional && asset.sourceDriveFileId);
+  assert.equal(curated.length, 169);
+  assert.equal(new Set(curated.map(asset => asset.sourceDriveFileId)).size, 168);
+  assert.equal(map.filter(asset => asset.provisional && !asset.sourceDriveFileId).length, 15);
+  assert.equal(map.filter(asset => asset.matchType === 'semantic').length, 2);
 });

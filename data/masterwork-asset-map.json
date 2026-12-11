@@ -206,11 +206,11 @@
   },
   {
     "destination": "assets/icons/masterwork-magic-items/bracers.png",
-    "source": "generated/masterwork/bracers.png",
-    "sourceDriveFileId": null,
-    "sourceUrl": null,
-    "provisional": true,
-    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
+    "source": "Google Drive item_icons/armor_shields/vambraces.png",
+    "sourceDriveFileId": "1xg_ag3RwnKiTAw_t0yPOePzP2k-NiVk7",
+    "sourceUrl": "https://drive.google.com/file/d/1xg_ag3RwnKiTAw_t0yPOePzP2k-NiVk7/view?usp=drivesdk",
+    "provisional": false,
+    "matchType": "semantic"
   },
   {
     "destination": "assets/icons/masterwork-magic-items/burning_book.png",
@@ -334,11 +334,11 @@
   },
   {
     "destination": "assets/icons/masterwork-magic-items/dice_bag.png",
-    "source": "generated/masterwork/dice_bag.png",
-    "sourceDriveFileId": null,
-    "sourceUrl": null,
-    "provisional": true,
-    "unmatchedReason": "No exact filename match in the curated masterwork artwork folders."
+    "source": "Google Drive item_icons/magic_items/dice_bag_c-grade.png",
+    "sourceDriveFileId": "1vGlS-sEMs_WFYEAU56urPQJ9Z8SGnYcX",
+    "sourceUrl": "https://drive.google.com/file/d/1vGlS-sEMs_WFYEAU56urPQJ9Z8SGnYcX/view?usp=drivesdk",
+    "provisional": false,
+    "matchType": "semantic"
   },
   {
     "destination": "assets/icons/masterwork-magic-items/double_necklace.png",

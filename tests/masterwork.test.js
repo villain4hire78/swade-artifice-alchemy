@@ -37,6 +37,8 @@ test('manifest registers masterwork packs beneath the expected folder and preser
     }
   }
   for (const doc of read('data/masterwork-magic-items.json')) assert.equal(doc.flags[ID].weightProvisional, true, `${doc.name} needs a verified weight source`);
+  assert.equal(artworkByPath.get('assets/icons/masterwork-magic-items/dice_bag.png').matchType, 'semantic');
+  assert.equal(artworkByPath.get('assets/icons/masterwork-magic-items/bracers.png').matchType, 'semantic');
 });
 
 test('all 348 approved crafting recipe base references and base prices resolve exactly', () => {

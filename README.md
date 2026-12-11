@@ -1,8 +1,8 @@
 # SWADE – Artifice & Alchemy
 
-**Version:** 0.2.1-dev.1 (DEV prerelease; masterwork schema compatibility fix)
+**Version:** 0.2.1-dev.2 (DEV prerelease; curated artwork update)
 
-Ranked crafting content for SWADE using Jeremy Colantonio's Artifice & Alchemy rules. The Fantasy Companion is not an authority for magical item design. Version 0.2.0 adds an explicit GM-only initializer and validator for the 268 crafting components and 205 masterwork base Items, with permanent document IDs and UUID registries. Version 0.2.1-dev.1 fixes SWADE's SetField-backed weapon activity schema during masterwork preflight. Crafting recipes and automation are not exposed in Foundry yet.
+Ranked crafting content for SWADE using Jeremy Colantonio's Artifice & Alchemy rules. The Fantasy Companion is not an authority for magical item design. Version 0.2.0 adds an explicit GM-only initializer and validator for the 268 crafting components and 205 masterwork base Items, with permanent document IDs and UUID registries. Version 0.2.1-dev.1 fixes SWADE's SetField-backed weapon activity schema during masterwork preflight. Version 0.2.1-dev.2 integrates two additional curated masterwork images. Crafting recipes and automation are not exposed in Foundry yet.
 
 ## Compatibility
 
@@ -40,7 +40,7 @@ The 97 masterwork weapons, ammunition, armor, barding, and shields use weights r
 
 ## DEV installation (Windows)
 
-This is a **bootstrap package**, not a precompiled content release. The ZIP contains `swade-artifice-alchemy/` at its root. There are thirteen empty pack directories; Foundry creates and writes their actual LevelDB databases when initialized. No fabricated database files are included. Component artwork and all 184 masterwork icon paths are SHA-256 checked. Curated artwork now replaces 167 masterwork assets; 17 unmatched paths remain provisional pending a suitable curated source.
+This is a **bootstrap package**, not a precompiled content release. The ZIP contains `swade-artifice-alchemy/` at its root. There are thirteen empty pack directories; Foundry creates and writes their actual LevelDB databases when initialized. No fabricated database files are included. Component artwork and all 184 masterwork icon paths are SHA-256 checked. Curated artwork now replaces 169 masterwork icon paths (190 Item documents); 15 unmatched paths remain provisional pending a suitable curated source.
 
 1. Stop the local Foundry server if replacing any module directory, and back up an existing directory first. For a fresh installation, extract the ZIP into the Data/modules folder. The final manifest must be `Data/modules/swade-artifice-alchemy/module.json`, not a nested duplicate module directory.
 2. Artwork is already bundled. No icon-copy step is required. Developers can run `node tools/verify-assets.mjs` and `node tools/verify-masterwork-assets.mjs` from the repository root to check PNG signatures and SHA-256 hashes. The masterwork verification covers provisional icons too.
@@ -93,17 +93,17 @@ Stop the DEV Foundry server before copying the initialized `packs/` directories 
 
 ## Repository and release
 
-The repository is `villain4hire78/swade-artifice-alchemy`; `v0.2.1-dev.1` is the current DEV prerelease and corrects the SWADE schema preflight for SetField-backed Item activities. Live initialization and validation of all 473 component/masterwork Items, including icon checks, succeeded in the target DEV world. GitHub Actions runs regression and artwork verification, updates manifest metadata from the release tag, and attaches `module.json` and `module.zip` (manifest at ZIP root). Stable packaging still requires final artwork and weights, attribution and distribution-rights review, and production acceptance. The workflow checks DB file presence, not live compendium contents.
+The repository is `villain4hire78/swade-artifice-alchemy`; `v0.2.1-dev.2` adds two curated masterwork images to the schema-validated v0.2.1-dev.1 build. Live initialization and validation of all 473 component/masterwork Items, including icon checks, succeeded in the target DEV world. GitHub Actions runs regression and artwork verification, updates manifest metadata from the release tag, and attaches `module.json` and `module.zip` (manifest at ZIP root). Stable packaging still requires final artwork and weights, attribution and distribution-rights review, and production acceptance. The workflow checks DB file presence, not live compendium contents.
 
 ### DEV prereleases via manifest
 
 The MIT license applies to original software and associated documentation to the extent owned by the copyright holder. Third-party artwork and game-system material retain their respective rights; confirm redistribution permission before making the repository or assets public. The supplied Game-icons.net PNG artwork is bundled under its upstream license; see `THIRD-PARTY-NOTICES.md` and `assets/ATTRIBUTION.md`. Centralized author credits are included; original titles and any special source notices remain unverified.
 
-The separate `prerelease.yml` workflow packages a published GitHub prerelease with mandatory component and masterwork asset verification but without requiring native LevelDB files. It retains the Windows staging utility, and the archive includes empty pack directories. Use a version-specific manifest for DEV prereleases, because GitHub's latest-release endpoint excludes prereleases. For `v0.2.1-dev.1`, use:
+The separate `prerelease.yml` workflow packages a published GitHub prerelease with mandatory component and masterwork asset verification but without requiring native LevelDB files. It retains the Windows staging utility, and the archive includes empty pack directories. Use a version-specific manifest for DEV prereleases, because GitHub's latest-release endpoint excludes prereleases. For `v0.2.1-dev.2`, use:
 
-https://github.com/villain4hire78/swade-artifice-alchemy/releases/download/v0.2.1-dev.1/module.json
+https://github.com/villain4hire78/swade-artifice-alchemy/releases/download/v0.2.1-dev.2/module.json
 
-This version-specific address installs the DEV prerelease. Use Setup > Add-on Modules > Install Module > Manifest URL. The v0.2.0 preflight stopped before writing masterwork Items because SWADE represents weapon activities as Sets; v0.2.1-dev.1 updates the comparison and adds a matching regression test. Back up locally initialized packs before upgrading the bootstrap package; updates may replace module files. Stable releases continue to require bundled icons and compiled packs. The stable update endpoint is reserved for production releases.
+This version-specific address installs the DEV prerelease. Use Setup > Add-on Modules > Install Module > Manifest URL. The v0.2.0 preflight stopped before writing masterwork Items because SWADE represents weapon activities as Sets; v0.2.1-dev.1 fixes that comparison and adds a matching regression test. Back up locally initialized packs before upgrading the bootstrap package; updates may replace module files. Stable releases continue to require bundled icons and compiled packs. The stable update endpoint is reserved for production releases.
 
 ### Compendium organization
 
@@ -118,6 +118,6 @@ This repository snapshot includes draft masterwork document sources and bundled 
 - 31 masterwork armor, barding, and shields
 - 108 masterwork magic item bases
 
-Curated artwork from the linked Drive library now replaces 167 unique masterwork images (188 Item documents). Seventeen unique paths remain provisional because the library has no exact matching source file: seven ammunition images and ten magic item base images. The source file IDs and provisional status are recorded in `data/masterwork-asset-map.json`; stable release packaging remains blocked until all masterwork sources are final.
+Curated artwork from the linked Drive library now replaces 169 masterwork icon paths (190 Item documents), including two semantically confirmed source matches. Fifteen unique paths remain provisional: seven ammunition images and eight magic-item base images. Source file IDs, match type, and provisional status are recorded in `data/masterwork-asset-map.json`; stable release packaging remains blocked until all masterwork sources are final.
 
-The `v0.2.1-dev.1` hotfix changes runtime comparison for SWADE's `activities` SetField, so valid masterwork Items pass strict schema preflight and validation. It also adds regression coverage that simulates Foundry's Set-backed schema data.
+The `v0.2.1-dev.1` hotfix changes runtime comparison for SWADE's `activities` SetField, so valid masterwork Items pass strict schema preflight and validation. It also adds regression coverage that simulates Foundry's Set-backed schema data. The `v0.2.1-dev.2` artwork update adds curated dice-bag and bracers icons while preserving their established asset paths.
