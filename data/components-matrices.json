@@ -1,0 +1,177 @@
+[
+  {
+    "_id": "bec711acac432f0b",
+    "name": "Manadew Bead (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-matrices/manadew-bead_e-grade.png",
+    "system": {
+      "description": "<p>Pays for built-in Power Modifier costs on stored powers. Subject to the item Grade’s Matrix limits.</p><ul><li><strong>Component:</strong> Matrix</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 150 gp</li><li><strong>Modifier capacity:</strong> 1 PP</li></ul><p>A stable drop of condensed mana.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-matrices-manadew-bead",
+      "category": "Artifice & Alchemy — Matrices",
+      "quantity": 1,
+      "price": 150,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "matrices/manadew-bead",
+        "role": "Matrix",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 150,
+        "questOnly": false,
+        "weightSpecified": false,
+        "modifierPP": 1
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "a24f97c66da87264",
+    "name": "Stillmana Pearl (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-matrices/stillmana-pearl_d-grade.png",
+    "system": {
+      "description": "<p>Pays for built-in Power Modifier costs on stored powers. Subject to the item Grade’s Matrix limits.</p><ul><li><strong>Component:</strong> Matrix</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Modifier capacity:</strong> 3 PP</li></ul><p>Layered mana solidified like pearl.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-matrices-stillmana-pearl",
+      "category": "Artifice & Alchemy — Matrices",
+      "quantity": 1,
+      "price": 400,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "matrices/stillmana-pearl",
+        "role": "Matrix",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 400,
+        "questOnly": false,
+        "weightSpecified": false,
+        "modifierPP": 3
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "b29df3fb70fbd9a0",
+    "name": "Leyglass Shard (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-matrices/leyglass-shard_c-grade.png",
+    "system": {
+      "description": "<p>Pays for built-in Power Modifier costs on stored powers. Subject to the item Grade’s Matrix limits.</p><ul><li><strong>Component:</strong> Matrix</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 700 gp</li><li><strong>Modifier capacity:</strong> 6 PP</li></ul><p>A fragment of a frozen ley current.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-matrices-leyglass-shard",
+      "category": "Artifice & Alchemy — Matrices",
+      "quantity": 1,
+      "price": 700,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "matrices/leyglass-shard",
+        "role": "Matrix",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 700,
+        "questOnly": false,
+        "weightSpecified": false,
+        "modifierPP": 6
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "61483079c29f4879",
+    "name": "Aether Ingot (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-matrices/aether-ingot_b-grade.png",
+    "system": {
+      "description": "<p>Pays for built-in Power Modifier costs on stored powers. Subject to the item Grade’s Matrix limits.</p><ul><li><strong>Component:</strong> Matrix</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 900 gp</li><li><strong>Modifier capacity:</strong> 9 PP</li></ul><p>Mana worked into a solid metallic ingot.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-matrices-aether-ingot",
+      "category": "Artifice & Alchemy — Matrices",
+      "quantity": 1,
+      "price": 900,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "matrices/aether-ingot",
+        "role": "Matrix",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 900,
+        "questOnly": false,
+        "weightSpecified": false,
+        "modifierPP": 9
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "486355fab0ae2a1c",
+    "name": "Wellheart Crystal (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-matrices/wellheart-crystal_a-grade.png",
+    "system": {
+      "description": "<p>Pays for built-in Power Modifier costs on stored powers. Subject to the item Grade’s Matrix limits.</p><ul><li><strong>Component:</strong> Matrix</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Modifier capacity:</strong> 12 PP</li></ul><p>A crystal formed at a depleted mana spring.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-matrices-wellheart-crystal",
+      "category": "Artifice & Alchemy — Matrices",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "matrices/wellheart-crystal",
+        "role": "Matrix",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "modifierPP": 12
+      }
+    },
+    "folder": null
+  }
+]

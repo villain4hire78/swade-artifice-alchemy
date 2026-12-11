@@ -1,0 +1,52 @@
+[
+  {
+    "name": "components-catalysts",
+    "count": 90,
+    "source": "data/components-catalysts.json"
+  },
+  {
+    "name": "components-reagents",
+    "count": 5,
+    "source": "data/components-reagents.json"
+  },
+  {
+    "name": "components-binders",
+    "count": 30,
+    "source": "data/components-binders.json"
+  },
+  {
+    "name": "components-amplifiers",
+    "count": 5,
+    "source": "data/components-amplifiers.json"
+  },
+  {
+    "name": "components-matrices",
+    "count": 5,
+    "source": "data/components-matrices.json"
+  },
+  {
+    "name": "components-catalyst-doses",
+    "count": 90,
+    "source": "data/components-catalyst-doses.json"
+  },
+  {
+    "name": "components-reagent-dust",
+    "count": 5,
+    "source": "data/components-reagent-dust.json"
+  },
+  {
+    "name": "components-amplifier-essences",
+    "count": 5,
+    "source": "data/components-amplifier-essences.json"
+  },
+  {
+    "name": "components-vessels",
+    "count": 20,
+    "source": "data/components-vessels.json"
+  },
+  {
+    "name": "components-relics",
+    "count": 13,
+    "source": "data/components-relics.json"
+  }
+]

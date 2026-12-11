@@ -1,0 +1,168 @@
+{
+  "id": "swade-artifice-alchemy",
+  "title": "SWADE – Artifice & Alchemy",
+  "description": "Ranked crafting components and integration foundation for the Artifice & Alchemy crafting system.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Jeremy Colantonio"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "swade",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.4"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "beavers-crafting",
+        "type": "module",
+        "compatibility": {
+          "minimum": "5.1.5"
+        }
+      },
+      {
+        "id": "beavers-system-interface",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.6.0"
+        }
+      },
+      {
+        "id": "bsa-swade",
+        "type": "module",
+        "compatibility": {
+          "minimum": "1.3.1"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "betterrolls-swade2",
+        "type": "module"
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "components-catalysts",
+      "label": "A&A – Catalysts",
+      "path": "packs/components-catalysts",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-reagents",
+      "label": "A&A – Reagents",
+      "path": "packs/components-reagents",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-binders",
+      "label": "A&A – Binders",
+      "path": "packs/components-binders",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-amplifiers",
+      "label": "A&A – Amplifiers",
+      "path": "packs/components-amplifiers",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-matrices",
+      "label": "A&A – Matrices",
+      "path": "packs/components-matrices",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-catalyst-doses",
+      "label": "A&A – Catalyst Doses",
+      "path": "packs/components-catalyst-doses",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-reagent-dust",
+      "label": "A&A – Reagent Dust",
+      "path": "packs/components-reagent-dust",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-amplifier-essences",
+      "label": "A&A – Amplifier Essences",
+      "path": "packs/components-amplifier-essences",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-vessels",
+      "label": "A&A – Alchemical Vessels",
+      "path": "packs/components-vessels",
+      "type": "Item",
+      "system": "swade"
+    },
+    {
+      "name": "components-relics",
+      "label": "A&A – Relic Components",
+      "path": "packs/components-relics",
+      "type": "Item",
+      "system": "swade"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "SWADE Artifice & Alchemy",
+      "color": "#564870",
+      "sorting": "a",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Crafting Components",
+          "color": "#564870",
+          "sorting": "a",
+          "packs": [
+            "components-catalysts",
+            "components-reagents",
+            "components-binders",
+            "components-amplifiers",
+            "components-matrices",
+            "components-catalyst-doses",
+            "components-reagent-dust",
+            "components-amplifier-essences",
+            "components-vessels",
+            "components-relics"
+          ],
+          "folders": []
+        }
+      ]
+    }
+  ],
+  "url": "https://github.com/villain4hire78/swade-artifice-alchemy",
+  "manifest": "https://github.com/villain4hire78/swade-artifice-alchemy/releases/latest/download/module.json",
+  "download": "https://github.com/villain4hire78/swade-artifice-alchemy/releases/download/v0.1.0/module.zip"
+}

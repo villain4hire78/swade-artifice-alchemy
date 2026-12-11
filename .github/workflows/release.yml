@@ -1,0 +1,41 @@
+name: Package module
+on:
+  release:
+    types: [published]
+permissions:
+  contents: write
+jobs:
+  package:
+    if: ${{ !github.event.release.prerelease }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: node tools/verify-assets.mjs
+      - name: Validate release prerequisites and set manifest version
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, re
+          p=pathlib.Path('module.json'); m=json.loads(p.read_text()); tag=os.environ['TAG']; repo=os.environ['REPO']
+          assert re.fullmatch(r'v\d+\.\d+\.\d+',tag), 'Expected vMAJOR.MINOR.PATCH'
+          assert pathlib.Path('LICENSE').is_file(), 'Select a license before releasing'
+          for pack in m['packs']:
+              folder=pathlib.Path(pack['path']); assert (folder/'CURRENT').is_file() and list(folder.glob('MANIFEST-*')), f'Initialize native LevelDB first: {folder}'
+          for a in json.loads(pathlib.Path('data/asset-map.json').read_text()):
+              f=pathlib.Path(a['destination']); assert f.is_file() and f.open('rb').read(8)==b'\x89PNG\r\n\x1a\n', f'Missing/invalid icon: {f}'
+          m['version']=tag[1:]; m['url']=f'https://github.com/{repo}'; m['manifest']=m['url']+'/releases/latest/download/module.json'; m['download']=m['url']+f'/releases/download/{tag}/module.zip'
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          PY
+      - name: Package and upload release artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          zip -qr module.zip module.json scripts lang data packs assets README.md CHANGELOG.md LICENSE THIRD-PARTY-NOTICES.md tools -x '*/LOCK' '*/LOG' '*/LOG.old'
+          gh release upload "$TAG" module.json module.zip --clobber

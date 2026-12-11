@@ -1,0 +1,9 @@
+# Artwork attribution
+
+Icons derived from Game-icons.net, by Lorc, Delapouite and contributors. Available at https://game-icons.net/. Upstream author directory: https://game-icons.net/about.html. License: https://creativecommons.org/licenses/by/3.0/ (or original public-domain designation where applicable).
+
+Upstream contributor credits (collection-wide, not a verified assignment of authors to individual files): Delapouite, Lorc, Skoll, Caro Asercion, Viscious Speed, sbed, Simon (aussiesim), DarkZaitzev, Cathelineau, Quoting, Faithtoken, Lord Berandas, Willdabeast, PriorBlue, Carl Olsen, SeregaCthtuf, Lucas, Felbrigg, Pierre Leducq, Guard13007, rihlsul, Kier Heyl, John Redman, various artists via Wikimedia Commons, Zajkonur, GeneralAce135, Zeromancer, Andy Meneely, HeavenlyDog, Pepijn Poolman, starseeker, catsu, SpencerDub, sparker, Irongamer, and John Colburn.
+
+The supplied PNG variants use customized Grade colors and crafting-specific names. This package copies the supplied PNG bytes unchanged, including repeated use for catalyst doses and reagent dust. `data/asset-map.json` records the supplied source filename for every bundled destination; `data/asset-sha256.json` records the exact bytes.
+
+**Centralized attribution and remaining provenance checks:** the supplied renamed PNGs do not identify their original icon pages or individual artists in embedded metadata. Game-icons.net permits centralized author credits (https://game-icons.net/faq.html). The list above credits the entire published contributor directory as of 2026-12-10; it does not assert that every contributor authored a bundled icon. Retain any original titles, source links and special notices where supplied, as required by CC BY 3.0 section 4(c). Exact original titles, special notices and any nonstandard license designations for these renamed files remain unverified. No per-Item credit is required. Do not assume the MIT license applies to the artwork.

@@ -1,0 +1,1074 @@
+[
+  {
+    "destination": "assets/icons/components-catalysts/small-fire-elemental-cinder_e-grade.png",
+    "source": "component_icons/small-fire-elemental-cinder_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/small-fire-elemental-cinder_e-grade.png",
+    "source": "component_icons/small-fire-elemental-cinder_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/fire-salamander-scale_d-grade.png",
+    "source": "component_icons/fire-salamander-scale_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/fire-salamander-scale_d-grade.png",
+    "source": "component_icons/fire-salamander-scale_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/lava-golem-core_c-grade.png",
+    "source": "component_icons/lava-golem-core_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/lava-golem-core_c-grade.png",
+    "source": "component_icons/lava-golem-core_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/elder-fire-elemental-heartcoal_b-grade.png",
+    "source": "component_icons/elder-fire-elemental-heartcoal_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_b-grade.png",
+    "source": "component_icons/elder-fire-elemental-heartcoal_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/phoenix-pyre-ash_a-grade.png",
+    "source": "component_icons/phoenix-pyre-ash_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/phoenix-pyre-ash_a-grade.png",
+    "source": "component_icons/phoenix-pyre-ash_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/frost-wolf-fang_e-grade.png",
+    "source": "component_icons/frost-wolf-fang_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/frost-wolf-fang_e-grade.png",
+    "source": "component_icons/frost-wolf-fang_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/yeti-rimehair_d-grade.png",
+    "source": "component_icons/yeti-rimehair_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/yeti-rimehair_d-grade.png",
+    "source": "component_icons/yeti-rimehair_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/frost-mammoth-ivory_c-grade.png",
+    "source": "component_icons/frost-mammoth-ivory_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/frost-mammoth-ivory_c-grade.png",
+    "source": "component_icons/frost-mammoth-ivory_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/frost-giant-heart-ice_b-grade.png",
+    "source": "component_icons/frost-giant-heart-ice_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/frost-giant-heart-ice_b-grade.png",
+    "source": "component_icons/frost-giant-heart-ice_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/great-dragon-rime-scale_a-grade.png",
+    "source": "component_icons/great-dragon-rime-scale_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/great-dragon-rime-scale_a-grade.png",
+    "source": "component_icons/great-dragon-rime-scale_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/small-air-elemental-mote_e-grade.png",
+    "source": "component_icons/small-air-elemental-mote_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/small-air-elemental-mote_e-grade.png",
+    "source": "component_icons/small-air-elemental-mote_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/air-elemental-vortex-core_d-grade.png",
+    "source": "component_icons/air-elemental-vortex-core_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/air-elemental-vortex-core_d-grade.png",
+    "source": "component_icons/air-elemental-vortex-core_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/roc-pinion_c-grade.png",
+    "source": "component_icons/roc-pinion_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/roc-pinion_c-grade.png",
+    "source": "component_icons/roc-pinion_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/elder-air-elemental-eye_b-grade.png",
+    "source": "component_icons/elder-air-elemental-eye_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/elder-air-elemental-eye_b-grade.png",
+    "source": "component_icons/elder-air-elemental-eye_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/storm-giant-thunder-heart_a-grade.png",
+    "source": "component_icons/storm-giant-thunder-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/storm-giant-thunder-heart_a-grade.png",
+    "source": "component_icons/storm-giant-thunder-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/small-earth-elemental-geode_e-grade.png",
+    "source": "component_icons/small-earth-elemental-geode_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/small-earth-elemental-geode_e-grade.png",
+    "source": "component_icons/small-earth-elemental-geode_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/stone-gargoyle-grit_d-grade.png",
+    "source": "component_icons/stone-gargoyle-grit_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/stone-gargoyle-grit_d-grade.png",
+    "source": "component_icons/stone-gargoyle-grit_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/basilisk-eye_c-grade.png",
+    "source": "component_icons/basilisk-eye_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/basilisk-eye_c-grade.png",
+    "source": "component_icons/basilisk-eye_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/stone-golem-core_b-grade.png",
+    "source": "component_icons/stone-golem-core_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/stone-golem-core_b-grade.png",
+    "source": "component_icons/stone-golem-core_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/elder-earth-elemental-heart_a-grade.png",
+    "source": "component_icons/elder-earth-elemental-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/elder-earth-elemental-heart_a-grade.png",
+    "source": "component_icons/elder-earth-elemental-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/small-water-elemental-pearl_e-grade.png",
+    "source": "component_icons/small-water-elemental-pearl_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/small-water-elemental-pearl_e-grade.png",
+    "source": "component_icons/small-water-elemental-pearl_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/mermaid-scale_d-grade.png",
+    "source": "component_icons/mermaid-scale_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/mermaid-scale_d-grade.png",
+    "source": "component_icons/mermaid-scale_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/giant-octopus-ink-sac_c-grade.png",
+    "source": "component_icons/giant-octopus-ink-sac_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/giant-octopus-ink-sac_c-grade.png",
+    "source": "component_icons/giant-octopus-ink-sac_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/elder-water-elemental-pearl_b-grade.png",
+    "source": "component_icons/elder-water-elemental-pearl_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/elder-water-elemental-pearl_b-grade.png",
+    "source": "component_icons/elder-water-elemental-pearl_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/sea-serpent-heart-pearl_a-grade.png",
+    "source": "component_icons/sea-serpent-heart-pearl_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_a-grade.png",
+    "source": "component_icons/sea-serpent-heart-pearl_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/slime-residue_e-grade.png",
+    "source": "component_icons/slime-residue_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/slime-residue_e-grade.png",
+    "source": "component_icons/slime-residue_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/gelatinous-cube-core_d-grade.png",
+    "source": "component_icons/gelatinous-cube-core_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/gelatinous-cube-core_d-grade.png",
+    "source": "component_icons/gelatinous-cube-core_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/rust-monster-antenna_c-grade.png",
+    "source": "component_icons/rust-monster-antenna_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/rust-monster-antenna_c-grade.png",
+    "source": "component_icons/rust-monster-antenna_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/giant-spider-queen-venom_b-grade.png",
+    "source": "component_icons/giant-spider-queen-venom_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/giant-spider-queen-venom_b-grade.png",
+    "source": "component_icons/giant-spider-queen-venom_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/great-dragon-bile_a-grade.png",
+    "source": "component_icons/great-dragon-bile_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/great-dragon-bile_a-grade.png",
+    "source": "component_icons/great-dragon-bile_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/giant-crab-chitin_e-grade.png",
+    "source": "component_icons/giant-crab-chitin_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/giant-crab-chitin_e-grade.png",
+    "source": "component_icons/giant-crab-chitin_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/golden-ram-fleece_d-grade.png",
+    "source": "component_icons/golden-ram-fleece_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/golden-ram-fleece_d-grade.png",
+    "source": "component_icons/golden-ram-fleece_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/glass-golem-lens_c-grade.png",
+    "source": "component_icons/glass-golem-lens_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/glass-golem-lens_c-grade.png",
+    "source": "component_icons/glass-golem-lens_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/metal-golem-plate_b-grade.png",
+    "source": "component_icons/metal-golem-plate_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/metal-golem-plate_b-grade.png",
+    "source": "component_icons/metal-golem-plate_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/great-dragon-scale_a-grade.png",
+    "source": "component_icons/great-dragon-scale_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/great-dragon-scale_a-grade.png",
+    "source": "component_icons/great-dragon-scale_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/bugbear-knucklebone_e-grade.png",
+    "source": "component_icons/bugbear-knucklebone_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/bugbear-knucklebone_e-grade.png",
+    "source": "component_icons/bugbear-knucklebone_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/minotaur-horn_d-grade.png",
+    "source": "component_icons/minotaur-horn_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/minotaur-horn_d-grade.png",
+    "source": "component_icons/minotaur-horn_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/hill-giant-sinew_c-grade.png",
+    "source": "component_icons/hill-giant-sinew_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/hill-giant-sinew_c-grade.png",
+    "source": "component_icons/hill-giant-sinew_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/skeletal-champion-marrow_b-grade.png",
+    "source": "component_icons/skeletal-champion-marrow_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/skeletal-champion-marrow_b-grade.png",
+    "source": "component_icons/skeletal-champion-marrow_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/century-beast-fang_a-grade.png",
+    "source": "component_icons/century-beast-fang_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/century-beast-fang_a-grade.png",
+    "source": "component_icons/century-beast-fang_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/moss-man-bloom_e-grade.png",
+    "source": "component_icons/moss-man-bloom_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/moss-man-bloom_e-grade.png",
+    "source": "component_icons/moss-man-bloom_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/common-troll-blood_d-grade.png",
+    "source": "component_icons/common-troll-blood_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/common-troll-blood_d-grade.png",
+    "source": "component_icons/common-troll-blood_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/unicorn-horn-shaving_c-grade.png",
+    "source": "component_icons/unicorn-horn-shaving_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/unicorn-horn-shaving_c-grade.png",
+    "source": "component_icons/unicorn-horn-shaving_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/tree-folk-heartsap_b-grade.png",
+    "source": "component_icons/tree-folk-heartsap_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/tree-folk-heartsap_b-grade.png",
+    "source": "component_icons/tree-folk-heartsap_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/great-tree-heartsap_a-grade.png",
+    "source": "component_icons/great-tree-heartsap_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/great-tree-heartsap_a-grade.png",
+    "source": "component_icons/great-tree-heartsap_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/pixie-dust_e-grade.png",
+    "source": "component_icons/pixie-dust_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/pixie-dust_e-grade.png",
+    "source": "component_icons/pixie-dust_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/nymphs-lock_d-grade.png",
+    "source": "component_icons/nymphs-lock_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/nymphs-lock_d-grade.png",
+    "source": "component_icons/nymphs-lock_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/lamia-scale_c-grade.png",
+    "source": "component_icons/lamia-scale_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/lamia-scale_c-grade.png",
+    "source": "component_icons/lamia-scale_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/naga-sorcerers-eye_b-grade.png",
+    "source": "component_icons/naga-sorcerers-eye_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/naga-sorcerers-eye_b-grade.png",
+    "source": "component_icons/naga-sorcerers-eye_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/sphinx-riddle-stone_a-grade.png",
+    "source": "component_icons/sphinx-riddle-stone_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/sphinx-riddle-stone_a-grade.png",
+    "source": "component_icons/sphinx-riddle-stone_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/darkmantle-ink_e-grade.png",
+    "source": "component_icons/darkmantle-ink_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/darkmantle-ink_e-grade.png",
+    "source": "component_icons/darkmantle-ink_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/shadow-residue_d-grade.png",
+    "source": "component_icons/shadow-residue_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/shadow-residue_d-grade.png",
+    "source": "component_icons/shadow-residue_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/greater-changeling-skin_c-grade.png",
+    "source": "component_icons/greater-changeling-skin_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/greater-changeling-skin_c-grade.png",
+    "source": "component_icons/greater-changeling-skin_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/wraith-shroud_b-grade.png",
+    "source": "component_icons/wraith-shroud_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/wraith-shroud_b-grade.png",
+    "source": "component_icons/wraith-shroud_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/rakshasa-pelt_a-grade.png",
+    "source": "component_icons/rakshasa-pelt_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/rakshasa-pelt_a-grade.png",
+    "source": "component_icons/rakshasa-pelt_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/giant-spider-silk-gland_e-grade.png",
+    "source": "component_icons/giant-spider-silk-gland_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/giant-spider-silk-gland_e-grade.png",
+    "source": "component_icons/giant-spider-silk-gland_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/hippogriff-feather_d-grade.png",
+    "source": "component_icons/hippogriff-feather_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/hippogriff-feather_d-grade.png",
+    "source": "component_icons/hippogriff-feather_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/pegasus-pinion_c-grade.png",
+    "source": "component_icons/pegasus-pinion_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/pegasus-pinion_c-grade.png",
+    "source": "component_icons/pegasus-pinion_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/bottled-jinni-breath_b-grade.png",
+    "source": "component_icons/bottled-jinni-breath_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/bottled-jinni-breath_b-grade.png",
+    "source": "component_icons/bottled-jinni-breath_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/nightmare-hoof_a-grade.png",
+    "source": "component_icons/nightmare-hoof_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/nightmare-hoof_a-grade.png",
+    "source": "component_icons/nightmare-hoof_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/bird-of-prey-eye_e-grade.png",
+    "source": "component_icons/bird-of-prey-eye_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/bird-of-prey-eye_e-grade.png",
+    "source": "component_icons/bird-of-prey-eye_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/peryton-antler_d-grade.png",
+    "source": "component_icons/peryton-antler_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/peryton-antler_d-grade.png",
+    "source": "component_icons/peryton-antler_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/observer-eye_c-grade.png",
+    "source": "component_icons/observer-eye_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/observer-eye_c-grade.png",
+    "source": "component_icons/observer-eye_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/cyclops-eye_b-grade.png",
+    "source": "component_icons/cyclops-eye_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/cyclops-eye_b-grade.png",
+    "source": "component_icons/cyclops-eye_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/beyonder-lens_a-grade.png",
+    "source": "component_icons/beyonder-lens_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/beyonder-lens_a-grade.png",
+    "source": "component_icons/beyonder-lens_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/ghoul-nail_e-grade.png",
+    "source": "component_icons/ghoul-nail_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/ghoul-nail_e-grade.png",
+    "source": "component_icons/ghoul-nail_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/wight-grave-dust_d-grade.png",
+    "source": "component_icons/wight-grave-dust_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/wight-grave-dust_d-grade.png",
+    "source": "component_icons/wight-grave-dust_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/mummy-wrappings_c-grade.png",
+    "source": "component_icons/mummy-wrappings_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/mummy-wrappings_c-grade.png",
+    "source": "component_icons/mummy-wrappings_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/draugr-barrow-iron_b-grade.png",
+    "source": "component_icons/draugr-barrow-iron_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/draugr-barrow-iron_b-grade.png",
+    "source": "component_icons/draugr-barrow-iron_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/lich-phylactery-shard_a-grade.png",
+    "source": "component_icons/lich-phylactery-shard_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/lich-phylactery-shard_a-grade.png",
+    "source": "component_icons/lich-phylactery-shard_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/saints-ash_e-grade.png",
+    "source": "component_icons/saints-ash_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/saints-ash_e-grade.png",
+    "source": "component_icons/saints-ash_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/celestial-down_d-grade.png",
+    "source": "component_icons/celestial-down_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/celestial-down_d-grade.png",
+    "source": "component_icons/celestial-down_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/consecrated-choir-glass_c-grade.png",
+    "source": "component_icons/consecrated-choir-glass_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/consecrated-choir-glass_c-grade.png",
+    "source": "component_icons/consecrated-choir-glass_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/celestial-pinion_b-grade.png",
+    "source": "component_icons/celestial-pinion_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/celestial-pinion_b-grade.png",
+    "source": "component_icons/celestial-pinion_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/halo-fragment_a-grade.png",
+    "source": "component_icons/halo-fragment_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/halo-fragment_a-grade.png",
+    "source": "component_icons/halo-fragment_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/imp-horn_e-grade.png",
+    "source": "component_icons/imp-horn_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/imp-horn_e-grade.png",
+    "source": "component_icons/imp-horn_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/hellhound-fang_d-grade.png",
+    "source": "component_icons/hellhound-fang_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/hellhound-fang_d-grade.png",
+    "source": "component_icons/hellhound-fang_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/demonic-soldiers-brand_c-grade.png",
+    "source": "component_icons/demonic-soldiers-brand_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/demonic-soldiers-brand_c-grade.png",
+    "source": "component_icons/demonic-soldiers-brand_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/fury-talon_b-grade.png",
+    "source": "component_icons/fury-talon_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/fury-talon_b-grade.png",
+    "source": "component_icons/fury-talon_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/balor-heart-ember_a-grade.png",
+    "source": "component_icons/balor-heart-ember_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/balor-heart-ember_a-grade.png",
+    "source": "component_icons/balor-heart-ember_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/dire-wolf-fang_e-grade.png",
+    "source": "component_icons/dire-wolf-fang_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/dire-wolf-fang_e-grade.png",
+    "source": "component_icons/dire-wolf-fang_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/owlbear-plume_d-grade.png",
+    "source": "component_icons/owlbear-plume_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/owlbear-plume_d-grade.png",
+    "source": "component_icons/owlbear-plume_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/sabre-tooth-fang_c-grade.png",
+    "source": "component_icons/sabre-tooth-fang_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/sabre-tooth-fang_c-grade.png",
+    "source": "component_icons/sabre-tooth-fang_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/nature-spirit-seed_b-grade.png",
+    "source": "component_icons/nature-spirit-seed_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/nature-spirit-seed_b-grade.png",
+    "source": "component_icons/nature-spirit-seed_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/hydra-heart_a-grade.png",
+    "source": "component_icons/hydra-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/hydra-heart_a-grade.png",
+    "source": "component_icons/hydra-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/glyph-chalk_e-grade.png",
+    "source": "component_icons/glyph-chalk_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/glyph-chalk_e-grade.png",
+    "source": "component_icons/glyph-chalk_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/serpentfolk-mage-scale_d-grade.png",
+    "source": "component_icons/serpentfolk-mage-scale_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/serpentfolk-mage-scale_d-grade.png",
+    "source": "component_icons/serpentfolk-mage-scale_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/ogre-mage-tusk_c-grade.png",
+    "source": "component_icons/ogre-mage-tusk_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/ogre-mage-tusk_c-grade.png",
+    "source": "component_icons/ogre-mage-tusk_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/mage-bane-mantle_b-grade.png",
+    "source": "component_icons/mage-bane-mantle_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/mage-bane-mantle_b-grade.png",
+    "source": "component_icons/mage-bane-mantle_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalysts/great-dragon-heart_a-grade.png",
+    "source": "component_icons/great-dragon-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-catalyst-doses/great-dragon-heart_a-grade.png",
+    "source": "component_icons/great-dragon-heart_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagents/glimmer-shard_e-grade.png",
+    "source": "component_icons/glimmer-shard_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagent-dust/glimmer-shard_e-grade.png",
+    "source": "component_icons/glimmer-shard_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifiers/echo-quartz_e-grade.png",
+    "source": "component_icons/echo-quartz_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifier-essences/echo-quartz-essence_e-grade.png",
+    "source": "component_icons/echo-quartz-essence_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-matrices/manadew-bead_e-grade.png",
+    "source": "component_icons/manadew-bead_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagents/aetherite_d-grade.png",
+    "source": "component_icons/aetherite_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagent-dust/aetherite_d-grade.png",
+    "source": "component_icons/aetherite_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifiers/chime-silver-fork_d-grade.png",
+    "source": "component_icons/chime-silver-fork_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifier-essences/chime-silver-fork-essence_d-grade.png",
+    "source": "component_icons/chime-silver-fork-essence_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-matrices/stillmana-pearl_d-grade.png",
+    "source": "component_icons/stillmana-pearl_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagents/arcanite-prism_c-grade.png",
+    "source": "component_icons/arcanite-prism_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagent-dust/arcanite-prism_c-grade.png",
+    "source": "component_icons/arcanite-prism_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifiers/resonant-moonstone_c-grade.png",
+    "source": "component_icons/resonant-moonstone_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifier-essences/resonant-moonstone-essence_c-grade.png",
+    "source": "component_icons/resonant-moonstone-essence_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-matrices/leyglass-shard_c-grade.png",
+    "source": "component_icons/leyglass-shard_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagents/starheart-sapphire_b-grade.png",
+    "source": "component_icons/starheart-sapphire_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagent-dust/starheart-sapphire_b-grade.png",
+    "source": "component_icons/starheart-sapphire_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifiers/thunderglass-lens_b-grade.png",
+    "source": "component_icons/thunderglass-lens_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifier-essences/thunderglass-lens-essence_b-grade.png",
+    "source": "component_icons/thunderglass-lens-essence_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-matrices/aether-ingot_b-grade.png",
+    "source": "component_icons/aether-ingot_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagents/primordial-diamond_a-grade.png",
+    "source": "component_icons/primordial-diamond_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-reagent-dust/primordial-diamond_a-grade.png",
+    "source": "component_icons/primordial-diamond_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifiers/eternity-gyre_a-grade.png",
+    "source": "component_icons/eternity-gyre_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-amplifier-essences/eternity-gyre-essence_a-grade.png",
+    "source": "component_icons/eternity-gyre-essence_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-matrices/wellheart-crystal_a-grade.png",
+    "source": "component_icons/wellheart-crystal_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/rune-temper-oil_e-grade.png",
+    "source": "component_icons/rune-temper-oil_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/warding-lacquer_e-grade.png",
+    "source": "component_icons/warding-lacquer_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/silver-filigree_e-grade.png",
+    "source": "component_icons/silver-filigree_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/giant-spider-silk_e-grade.png",
+    "source": "component_icons/giant-spider-silk_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/rowan-core_e-grade.png",
+    "source": "component_icons/rowan-core_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/squid-ink-sigils_e-grade.png",
+    "source": "component_icons/squid-ink-sigils_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/spring-water-vial_e-grade.png",
+    "source": "component_icons/spring-water-vial_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/lamp-oil-base_e-grade.png",
+    "source": "component_icons/lamp-oil-base_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/fired-clay-flask_e-grade.png",
+    "source": "component_icons/fired-clay-flask_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/vellum-and-iron-gall-ink_e-grade.png",
+    "source": "component_icons/vellum-and-iron-gall-ink_e-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/troll-blood-quench_d-grade.png",
+    "source": "component_icons/troll-blood-quench_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/cold-iron-rivets_d-grade.png",
+    "source": "component_icons/cold-iron-rivets_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/moonsilver-setting_d-grade.png",
+    "source": "component_icons/moonsilver-setting_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/arachne-silk_d-grade.png",
+    "source": "component_icons/arachne-silk_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/wyvern-sinew-core_d-grade.png",
+    "source": "component_icons/wyvern-sinew-core_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/octopus-ink-sigils_d-grade.png",
+    "source": "component_icons/octopus-ink-sigils_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/moonwell-water_d-grade.png",
+    "source": "component_icons/moonwell-water_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/ambergris-unguent_d-grade.png",
+    "source": "component_icons/ambergris-unguent_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/blown-glass-sphere_d-grade.png",
+    "source": "component_icons/blown-glass-sphere_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/kidskin-and-silver-ink_d-grade.png",
+    "source": "component_icons/kidskin-and-silver-ink_d-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/starsilver-inlay_c-grade.png",
+    "source": "component_icons/starsilver-inlay_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/mithral-lacing_c-grade.png",
+    "source": "component_icons/mithral-lacing_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/electrum-starsetting_c-grade.png",
+    "source": "component_icons/electrum-starsetting_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/spider-folk-weave_c-grade.png",
+    "source": "component_icons/spider-folk-weave_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/young-tree-heartwood-core_c-grade.png",
+    "source": "component_icons/young-tree-heartwood-core_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/basilisk-blood-sigils_c-grade.png",
+    "source": "component_icons/basilisk-blood-sigils_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/nymphs-tears_c-grade.png",
+    "source": "component_icons/nymphs-tears_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/troll-fat-salve_c-grade.png",
+    "source": "component_icons/troll-fat-salve_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/brass-shell_c-grade.png",
+    "source": "component_icons/brass-shell_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/wyvern-skin-vellum_c-grade.png",
+    "source": "component_icons/wyvern-skin-vellum_c-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/dragons-blood-quench_b-grade.png",
+    "source": "component_icons/dragons-blood-quench_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/dragonhide-lining_b-grade.png",
+    "source": "component_icons/dragonhide-lining_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/platinum-sigil-setting_b-grade.png",
+    "source": "component_icons/platinum-sigil-setting_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/moonweave-silk_b-grade.png",
+    "source": "component_icons/moonweave-silk_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/dragon-heartstring-core_b-grade.png",
+    "source": "component_icons/dragon-heartstring-core_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/phoenix-quill-sigils_b-grade.png",
+    "source": "component_icons/phoenix-quill-sigils_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/celestial-font-water_b-grade.png",
+    "source": "component_icons/celestial-font-water_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/wyvern-oil_b-grade.png",
+    "source": "component_icons/wyvern-oil_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/gargoyle-stone-shell_b-grade.png",
+    "source": "component_icons/gargoyle-stone-shell_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/dragonhide-vellum_b-grade.png",
+    "source": "component_icons/dragonhide-vellum_b-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/adamantine-rune-wire_a-grade.png",
+    "source": "component_icons/adamantine-rune-wire_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/titan-sinew-lacing_a-grade.png",
+    "source": "component_icons/titan-sinew-lacing_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/orichalcum-setting_a-grade.png",
+    "source": "component_icons/orichalcum-setting_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/starlight-weave_a-grade.png",
+    "source": "component_icons/starlight-weave_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/great-tree-heartwood-core_a-grade.png",
+    "source": "component_icons/great-tree-heartwood-core_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-binders/living-gold-sigils_a-grade.png",
+    "source": "component_icons/living-gold-sigils_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/water-of-the-first-spring_a-grade.png",
+    "source": "component_icons/water-of-the-first-spring_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/dragon-tallow_a-grade.png",
+    "source": "component_icons/dragon-tallow_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/adamantine-shell_a-grade.png",
+    "source": "component_icons/adamantine-shell_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-vessels/gold-leaf-codex-sheet_a-grade.png",
+    "source": "component_icons/gold-leaf-codex-sheet_a-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/ichor-of-a-fallen-god_s-grade.png",
+    "source": "component_icons/ichor-of-a-fallen-god_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/ashes-of-a-dead-god_s-grade.png",
+    "source": "component_icons/ashes-of-a-dead-god_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/first-phoenixs-feather_s-grade.png",
+    "source": "component_icons/first-phoenixs-feather_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/scale-of-the-world-serpent_s-grade.png",
+    "source": "component_icons/scale-of-the-world-serpent_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/tear-of-the-sea-god_s-grade.png",
+    "source": "component_icons/tear-of-the-sea-god_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/godtear_s-grade.png",
+    "source": "component_icons/godtear_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/heartstone-of-a-titan_s-grade.png",
+    "source": "component_icons/heartstone-of-a-titan_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/shard-of-the-celestial-throne_s-grade.png",
+    "source": "component_icons/shard-of-the-celestial-throne_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/ember-of-the-first-fire_s-grade.png",
+    "source": "component_icons/ember-of-the-first-fire_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/oath-of-the-faithful_s-grade.png",
+    "source": "component_icons/oath-of-the-faithful_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/chain-link-from-the-prisons_s-grade.png",
+    "source": "component_icons/chain-link-from-the-prisons_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/thread-of-order_s-grade.png",
+    "source": "component_icons/thread-of-order_s-grade.png"
+  },
+  {
+    "destination": "assets/icons/components-relics/seal-of-the-nexus_s-grade.png",
+    "source": "component_icons/seal-of-the-nexus_s-grade.png"
+  }
+]

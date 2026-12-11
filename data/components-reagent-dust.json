@@ -1,0 +1,177 @@
+[
+  {
+    "_id": "0dcf1655609be627",
+    "name": "Glimmer Shard Dust (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/glimmer-shard_e-grade.png",
+    "system": {
+      "description": "<p>One dose per PP of a consumable’s effect at the power’s Rank. Not an Artifice reservoir.</p><ul><li><strong>Component:</strong> Reagent Dust</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 10 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagent-dust-glimmer-shard-dust",
+      "category": "Artifice & Alchemy — Reagent Dust",
+      "quantity": 1,
+      "price": 10,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagent-dust/glimmer-shard-dust",
+        "role": "Reagent Dust",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 10,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "reagents/glimmer-shard"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "4175833f45e5ea41",
+    "name": "Aetherite Dust (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/aetherite_d-grade.png",
+    "system": {
+      "description": "<p>One dose per PP of a consumable’s effect at the power’s Rank. Not an Artifice reservoir.</p><ul><li><strong>Component:</strong> Reagent Dust</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 20 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagent-dust-aetherite-dust",
+      "category": "Artifice & Alchemy — Reagent Dust",
+      "quantity": 1,
+      "price": 20,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagent-dust/aetherite-dust",
+        "role": "Reagent Dust",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 20,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "reagents/aetherite"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "f1cef0de46152fdf",
+    "name": "Arcanite Prism Dust (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/arcanite-prism_c-grade.png",
+    "system": {
+      "description": "<p>One dose per PP of a consumable’s effect at the power’s Rank. Not an Artifice reservoir.</p><ul><li><strong>Component:</strong> Reagent Dust</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 30 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagent-dust-arcanite-prism-dust",
+      "category": "Artifice & Alchemy — Reagent Dust",
+      "quantity": 1,
+      "price": 30,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagent-dust/arcanite-prism-dust",
+        "role": "Reagent Dust",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 30,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "reagents/arcanite-prism"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "524bc4982091b148",
+    "name": "Starheart Sapphire Dust (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/starheart-sapphire_b-grade.png",
+    "system": {
+      "description": "<p>One dose per PP of a consumable’s effect at the power’s Rank. Not an Artifice reservoir.</p><ul><li><strong>Component:</strong> Reagent Dust</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 40 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagent-dust-starheart-sapphire-dust",
+      "category": "Artifice & Alchemy — Reagent Dust",
+      "quantity": 1,
+      "price": 40,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagent-dust/starheart-sapphire-dust",
+        "role": "Reagent Dust",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 40,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "reagents/starheart-sapphire"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "4e4e52f073cea24f",
+    "name": "Primordial Diamond Dust (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/primordial-diamond_a-grade.png",
+    "system": {
+      "description": "<p>One dose per PP of a consumable’s effect at the power’s Rank. Not an Artifice reservoir.</p><ul><li><strong>Component:</strong> Reagent Dust</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 50 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagent-dust-primordial-diamond-dust",
+      "category": "Artifice & Alchemy — Reagent Dust",
+      "quantity": 1,
+      "price": 50,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagent-dust/primordial-diamond-dust",
+        "role": "Reagent Dust",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 50,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "reagents/primordial-diamond"
+      }
+    },
+    "folder": null
+  }
+]

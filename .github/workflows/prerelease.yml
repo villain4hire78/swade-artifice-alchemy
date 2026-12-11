@@ -1,0 +1,43 @@
+name: Package DEV prerelease
+on:
+  release:
+    types: [published]
+permissions:
+  contents: write
+jobs:
+  bootstrap:
+    if: ${{ github.event.release.prerelease }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: node tools/verify-assets.mjs
+      - name: Build bootstrap package
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, re, zipfile
+          p=pathlib.Path('module.json'); m=json.loads(p.read_text()); tag=os.environ['TAG']; repo=os.environ['REPO']
+          assert re.fullmatch(r'v\d+\.\d+\.\d+(?:-dev\.\d+)?',tag), 'Expected vMAJOR.MINOR.PATCH or vMAJOR.MINOR.PATCH-dev.N'
+          assert pathlib.Path('LICENSE').is_file()
+          assert m['version']==tag[1:], 'Update module.json version before tagging'
+          base=f'https://github.com/{repo}/releases/download/{tag}'
+          m.update(url=f'https://github.com/{repo}',manifest=base+'/module.json',download=base+'/module.zip')
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          with zipfile.ZipFile('module.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for f in ('module.json','README.md','CHANGELOG.md','LICENSE','THIRD-PARTY-NOTICES.md'): z.write(f)
+              for root in ('scripts','lang','data','tools','packs','assets'):
+                  for f in sorted(pathlib.Path(root).rglob('*')):
+                      if f.is_dir(): z.write(f)
+                      elif f.name not in ('LOCK','LOG','LOG.old','.gitkeep'): z.write(f)
+          PY
+      - name: Upload manifest and module
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" module.json module.zip --clobber

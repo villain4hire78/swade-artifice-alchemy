@@ -1,0 +1,3620 @@
+[
+  {
+    "id": "8ef12a57ae50022f",
+    "name": "Long Sword of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "3f9687d1e4afbb80",
+    "name": "Long Sword of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "acd5270f654dee03",
+    "name": "Long Sword of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "8cb230e73795bff7",
+    "name": "Long Sword of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "dd35e61612ced52a",
+    "name": "Short Sword of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "241755a6289a944c",
+    "name": "Short Sword of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "b4f9eca1ca9a1a69",
+    "name": "Short Sword of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "8619f840fcad5543",
+    "name": "Short Sword of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "70c4fe0dcde0e194",
+    "name": "Great Sword of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "37bc6d2c2ef7388a",
+    "name": "Great Sword of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "ffc286be930d1664",
+    "name": "Great Sword of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "1a244e6dea42f50c",
+    "name": "Great Sword of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "ba167f2396b4fa8a",
+    "name": "Dagger of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "c14c0c4ecb0a42db",
+    "name": "Dagger of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "c956f8e0e89ad958",
+    "name": "Dagger of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "2d8ebed300889c08",
+    "name": "Dagger of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "0920903d94d9d941",
+    "name": "Battle Axe of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "f26af440989f3fe8",
+    "name": "Battle Axe of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "67e26df8a11ab4c0",
+    "name": "Battle Axe of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "3cde9077c7096743",
+    "name": "Battle Axe of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "3748451493af2070",
+    "name": "Great Axe of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "82ade10f4b4f3274",
+    "name": "Great Axe of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "a7e0b6bc081907ec",
+    "name": "Great Axe of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "fe605c491b12abfc",
+    "name": "Great Axe of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "657aac028685e58b",
+    "name": "Warhammer of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "301c6b4a0e0cee6b",
+    "name": "Warhammer of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "121a282bafb22711",
+    "name": "Warhammer of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "f9d4f27aae79c7ce",
+    "name": "Warhammer of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "d46e226a326e6887",
+    "name": "Rapier of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "b896dbf012a65323",
+    "name": "Rapier of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "ccb3eae67be2efcb",
+    "name": "Rapier of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "973c3df123679942",
+    "name": "Rapier of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "9feac0bb642bb595",
+    "name": "Spear of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "11e0ef5e38fb91ff",
+    "name": "Spear of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "1bf16491457a8212",
+    "name": "Spear of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "147d811c685a0ad3",
+    "name": "Spear of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "82b516741da9adce",
+    "name": "Halberd of Precision",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "cb414b0c9a011e99",
+    "name": "Halberd of Mastery",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "c3164a8f99155716",
+    "name": "Halberd of Perfect Form",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "cca7740d1501ffee",
+    "name": "Halberd of Unerring Form",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "99a55fd81ba64f2a",
+    "name": "Longbow of True Aim",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "713cc132a55f50b3",
+    "name": "Longbow of Deadeye",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "000d5b6055aa6401",
+    "name": "Longbow of Peerless Aim",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "99fa1895c538df3e",
+    "name": "Longbow of Infallible Aim",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "2bf95a86577919a6",
+    "name": "Short Bow of True Aim",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "836e80747ef79f73",
+    "name": "Short Bow of Deadeye",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "90ec65b94ccb8ce0",
+    "name": "Short Bow of Peerless Aim",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "72d1ae6f8db3bfc3",
+    "name": "Short Bow of Infallible Aim",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "22527f1685e3d32a",
+    "name": "Composite Bow of True Aim",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "2d72d354b36baf98",
+    "name": "Composite Bow of Deadeye",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "d7990f41a9dc3449",
+    "name": "Composite Bow of Peerless Aim",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "5f37e1a6132613bd",
+    "name": "Composite Bow of Infallible Aim",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "2fc17901365dbd4e",
+    "name": "Light Crossbow of True Aim",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "2fdabb5272c742bd",
+    "name": "Light Crossbow of Deadeye",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "80836364e2145e0e",
+    "name": "Light Crossbow of Peerless Aim",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "212bae9441e988d9",
+    "name": "Light Crossbow of Infallible Aim",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "9c80564bf5d20e76",
+    "name": "Heavy Crossbow of True Aim",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "dfb19bea67897f26",
+    "name": "Heavy Crossbow of Deadeye",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "ebdcfd24532bc374",
+    "name": "Heavy Crossbow of Peerless Aim",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "dd580312127c547c",
+    "name": "Heavy Crossbow of Infallible Aim",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "45165a6679dbab1c",
+    "name": "Greataxe of Force",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "49ce8308d6e1b358",
+    "name": "Greataxe of Ruin",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "b48a41b468fde907",
+    "name": "Greataxe of Devastation",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "0b4e4f145a7163ba",
+    "name": "Greataxe of Worldbreaker",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "efcc19ceb0c7c139",
+    "name": "Maul of Force",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "c10b726d4723d3f2",
+    "name": "Maul of Ruin",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "7090b35502608728",
+    "name": "Maul of Devastation",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "e97a33378df7a756",
+    "name": "Maul of Worldbreaker",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "3d9c9464a18d3d46",
+    "name": "Longsword of Force",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "fef3b3f247b4d382",
+    "name": "Longsword of Ruin",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "ca8207b26c3f4a96",
+    "name": "Longsword of Devastation",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "826418e78dcb8004",
+    "name": "Longsword of Worldbreaker",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "fcdcf4e3cbfc084e",
+    "name": "Rapier of Piercing",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "9314f86e52fc5837",
+    "name": "Rapier of Sundering",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "13ffd7a3f02c5292",
+    "name": "Rapier of Rending",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "9e51aa7004cc5cc1",
+    "name": "Rapier of Adamant Cleaving",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "c1690ba219d41ef0",
+    "name": "Spear of Piercing",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "d82fc703d941e186",
+    "name": "Spear of Sundering",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "a01f2f7d84ac07fd",
+    "name": "Spear of Rending",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "a021d230c64d304f",
+    "name": "Spear of Adamant Cleaving",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "b6ab04995000f10b",
+    "name": "Heavy Crossbow of Piercing",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "4c6fa7eba8891239",
+    "name": "Heavy Crossbow of Sundering",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "1e4f01491fb155ba",
+    "name": "Heavy Crossbow of Rending",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "781aafb3a1ec0e29",
+    "name": "Heavy Crossbow of Adamant Cleaving",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/century-beast-fang": 1,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "224689b28aa7cfa4",
+    "name": "Cloth Tunic of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "82fbe910e559b8e1",
+    "name": "Cloth Tunic of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "83175ef0f23c069f",
+    "name": "Cloth Tunic of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "46e240d0039f1694",
+    "name": "Cloth Tunic of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "27fe0dc495627354",
+    "name": "Leather Tunic of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "3ba6707571c21d5c",
+    "name": "Leather Tunic of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "fef84968759d09dc",
+    "name": "Leather Tunic of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "706928ea101981c3",
+    "name": "Leather Tunic of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "df68f80c1805a3c8",
+    "name": "Chain Shirt of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "64be4e1951092c8f",
+    "name": "Chain Shirt of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "d02f4d9e1805d7e2",
+    "name": "Chain Shirt of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "ad89b88a90d5ae77",
+    "name": "Chain Shirt of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "c43f23dc8203984f",
+    "name": "Breastplate of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "1ebae29a1a3aba22",
+    "name": "Breastplate of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "b7f397df86e8edc0",
+    "name": "Breastplate of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "f4f4b087bbb7d155",
+    "name": "Breastplate of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "4af3e3f4391b4e01",
+    "name": "Leather Leggings of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "551c338ca2dbeec0",
+    "name": "Leather Leggings of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "8fd67bc7978b7768",
+    "name": "Leather Leggings of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "1e49b7ae80d8421f",
+    "name": "Leather Leggings of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "bad7c1567ce2a66e",
+    "name": "Chain Leggings of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "d6fd632b5af7d990",
+    "name": "Chain Leggings of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "0449be6dec0b90a1",
+    "name": "Chain Leggings of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "0039f9a86fe055fa",
+    "name": "Chain Leggings of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "20f6ea5479b8ed91",
+    "name": "Plate Greaves of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "99384036110f812f",
+    "name": "Plate Greaves of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "b16f1c713d6ce9ba",
+    "name": "Plate Greaves of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "b6a5311d2dda843d",
+    "name": "Plate Greaves of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "9a6093649aff4d85",
+    "name": "Heavy Helm of Warding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "8fedec739c0e7179",
+    "name": "Heavy Helm of Safeguarding",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "d9a0d4320b0019cb",
+    "name": "Heavy Helm of Bastion",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "e698672c9aaadf21",
+    "name": "Heavy Helm of Impervious Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "653d7b632b6ac9ca",
+    "name": "Buckler of Guarding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "8d525b3b11d7c520",
+    "name": "Buckler of Interception",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "1107736ab6814cf1",
+    "name": "Buckler of Unbroken Guard",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "53f74a4a81b88ea0",
+    "name": "Buckler of Peerless Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "f8e05bb65875d508",
+    "name": "Round Shield of Guarding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "93d74db87251b888",
+    "name": "Round Shield of Interception",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "dd27a9396700bce2",
+    "name": "Round Shield of Unbroken Guard",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "ac0e5de312ecb950",
+    "name": "Round Shield of Peerless Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "b93d810b0072b553",
+    "name": "Kite Shield of Guarding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "bb2ba32cee40b5a5",
+    "name": "Kite Shield of Interception",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "c09fa1be4e7b06f1",
+    "name": "Kite Shield of Unbroken Guard",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "2acf8b90ff30759c",
+    "name": "Kite Shield of Peerless Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "1d56f2cea40eac80",
+    "name": "Tower Shield of Guarding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "b5700dfa8ff549a1",
+    "name": "Tower Shield of Interception",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "edfb11c7617ef997",
+    "name": "Tower Shield of Unbroken Guard",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "c29c902ae8c92f09",
+    "name": "Tower Shield of Peerless Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "1ca11d04b652b13b",
+    "name": "Pavise of Guarding",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "39277229b70867ab",
+    "name": "Pavise of Interception",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "c45660c0d67a10ab",
+    "name": "Pavise of Unbroken Guard",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/dragonhide-lining": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "b3e9ce2b9d315ec4",
+    "name": "Pavise of Peerless Guard",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/titan-sinew-lacing": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "e00a9338b163111f",
+    "name": "Pendant of Fortitude",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/moonsilver-setting": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "4c1d50bf5daa63b7",
+    "name": "Pendant of Greater Fortitude",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/electrum-starsetting": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "4be6185739ec3310",
+    "name": "Pendant of Iron Vitality",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/platinum-sigil-setting": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "dc9e20e0b959e25f",
+    "name": "Pendant of the Unbroken",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/orichalcum-setting": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "8f771b5691d71337",
+    "name": "Ring of Resilience",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/moonsilver-setting": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "c4d1ee0dcfd7c7a7",
+    "name": "Ring of Endurance",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/electrum-starsetting": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "e3f6b226bac8fd98",
+    "name": "Ring of Indomitable Resolve",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/metal-golem-plate": 1,
+      "binders/platinum-sigil-setting": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "add21168befaa96a",
+    "name": "Ring of the Last Stand",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-scale": 1,
+      "binders/orichalcum-setting": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "e6e4afa8ce7dadda",
+    "name": "Necklace of Awareness",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/peryton-antler": 1,
+      "binders/moonsilver-setting": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "b7f6531f1553ebd0",
+    "name": "Necklace of Insight",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/observer-eye": 1,
+      "binders/electrum-starsetting": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "f9e03f8b425d521c",
+    "name": "Necklace of Vigilance",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/cyclops-eye": 1,
+      "binders/platinum-sigil-setting": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "31dc421790c1ac83",
+    "name": "Necklace of the All-Seeing Eye",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/beyonder-lens": 1,
+      "binders/orichalcum-setting": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "1503ce901b0b1302",
+    "name": "Gloves of Dexterous Hands",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/shadow-residue": 1,
+      "binders/arachne-silk": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "ebc39d2f1acb2e3b",
+    "name": "Gloves of the Locksmith",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/greater-changeling-skin": 1,
+      "binders/spider-folk-weave": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "682941a90ef57214",
+    "name": "Gloves of the Silent Hand",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/wraith-shroud": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "0242c4d4abb640d2",
+    "name": "Gloves of the Unseen Hand",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/rakshasa-pelt": 1,
+      "binders/starlight-weave": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "08d814dd406fac59",
+    "name": "Hood of Occult Lore",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/serpentfolk-mage-scale": 1,
+      "binders/arachne-silk": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "8f3460a1527ae0e4",
+    "name": "Hood of the Occultist",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/spider-folk-weave": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "ca5107e34251f8a8",
+    "name": "Hood of the Esoteric Adept",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "b54e9668371a5e3a",
+    "name": "Hood of the Hidden Mysteries",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-heart": 1,
+      "binders/starlight-weave": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "8001437322500ead",
+    "name": "Robe of the Adept",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/serpentfolk-mage-scale": 1,
+      "binders/arachne-silk": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "084d7e1f7d2e9561",
+    "name": "Robe of the Magister",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/spider-folk-weave": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "b7c9a3f01720536e",
+    "name": "Robe of the Archmage",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "1326d78a064c7667",
+    "name": "Robe of the Astral Hierophant",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-heart": 1,
+      "binders/starlight-weave": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "3bcff570946d9023",
+    "name": "Tome of Scholarship",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/peryton-antler": 1,
+      "binders/octopus-ink-sigils": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "84eca7207b39703e",
+    "name": "Tome of Erudition",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/observer-eye": 1,
+      "binders/basilisk-blood-sigils": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "85cff45f746e9c64",
+    "name": "Tome of the Polymath",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/cyclops-eye": 1,
+      "binders/phoenix-quill-sigils": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "20a654c6ab02dcda",
+    "name": "Tome of the Infinite Archive",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/beyonder-lens": 1,
+      "binders/living-gold-sigils": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "3ecb3245b15759b9",
+    "name": "Instrument of Harmony",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/nymphs-lock": 1,
+      "binders/octopus-ink-sigils": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "089f9371d23aa7ac",
+    "name": "Instrument of Resonance",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/lamia-scale": 1,
+      "binders/basilisk-blood-sigils": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "f41069479c1fe452",
+    "name": "Instrument of Virtuosity",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/naga-sorcerers-eye": 1,
+      "binders/phoenix-quill-sigils": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "7765422bd9ef0e61",
+    "name": "Instrument of the Celestial Chorus",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/sphinx-riddle-stone": 1,
+      "binders/living-gold-sigils": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "168925c1011bf215",
+    "name": "Boots of the Swift Step",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/hippogriff-feather": 1,
+      "binders/arachne-silk": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "440b8316ad27cf61",
+    "name": "Boots of the Windrunner",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/pegasus-pinion": 1,
+      "binders/spider-folk-weave": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "0124a66aa8923958",
+    "name": "Boots of the Gale",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/bottled-jinni-breath": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "7067642a6b956a18",
+    "name": "Boots of the Horizon",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/nightmare-hoof": 1,
+      "binders/starlight-weave": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "baf3b8a13f50d351",
+    "name": "Ring of the Lesser Well",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/glyph-chalk": 1,
+      "binders/silver-filigree": 1
+    },
+    "componentsGp": 1000
+  },
+  {
+    "id": "977933070490d7ee",
+    "name": "Ring of the Flowing Well",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/serpentfolk-mage-scale": 1,
+      "binders/moonsilver-setting": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "7c680d675b3cf9b4",
+    "name": "Ring of the Greater Well",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/electrum-starsetting": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "3f8dc464bd95750e",
+    "name": "Ring of the Deep Well",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/platinum-sigil-setting": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "0423b05db6b6ab91",
+    "name": "Ring of the Eternal Well",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-heart": 1,
+      "binders/orichalcum-setting": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "c8e899ec932a87c0",
+    "name": "Orb of the Spellweaver",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/glyph-chalk": 1,
+      "binders/rowan-core": 1
+    },
+    "componentsGp": 1000
+  },
+  {
+    "id": "167fca03ff5ed47e",
+    "name": "Orb of the Arcane Weaver",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/serpentfolk-mage-scale": 1,
+      "binders/wyvern-sinew-core": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "5b23c056d08ba7f8",
+    "name": "Orb of the Master Weaver",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/young-tree-heartwood-core": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "9e5b3a3e9b2e7610",
+    "name": "Orb of the Grand Weaver",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/dragon-heartstring-core": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "da96db1af9e063ba",
+    "name": "Orb of the Primordial Weave",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/great-dragon-heart": 1,
+      "binders/great-tree-heartwood-core": 1
+    },
+    "componentsGp": 16000
+  },
+  {
+    "id": "e03fd6711fab2f69",
+    "name": "Ember Wand",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/small-fire-elemental-cinder": 1,
+      "binders/rowan-core": 1
+    },
+    "componentsGp": 1000
+  },
+  {
+    "id": "1adb0dd2105939c6",
+    "name": "Wand of the Living Flame",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/small-fire-elemental-cinder": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 1800
+  },
+  {
+    "id": "9e8e902e03eccc12",
+    "name": "Wand of the Inferno",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/small-fire-elemental-cinder": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2
+    },
+    "componentsGp": 2900
+  },
+  {
+    "id": "218e18dd07a521ff",
+    "name": "Wand of the Sunfire",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/small-fire-elemental-cinder": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/fire-salamander-scale": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1
+    },
+    "componentsGp": 6500
+  },
+  {
+    "id": "02b00d290dd2d5c7",
+    "name": "Wand of the First Flame",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/small-fire-elemental-cinder": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/fire-salamander-scale": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 9300
+  },
+  {
+    "id": "85c10c88649641ec",
+    "name": "Rime Wand",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/frost-wolf-fang": 1,
+      "binders/rowan-core": 1
+    },
+    "componentsGp": 1000
+  },
+  {
+    "id": "ab1203604dab224d",
+    "name": "Wand of Winter",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/frost-wolf-fang": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 1800
+  },
+  {
+    "id": "f512ca8be90c0715",
+    "name": "Wand of the White Gale",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/frost-wolf-fang": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2
+    },
+    "componentsGp": 2900
+  },
+  {
+    "id": "ffd4c15359e2af96",
+    "name": "Wand of the Frozen Star",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/frost-wolf-fang": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/yeti-rimehair": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1
+    },
+    "componentsGp": 6500
+  },
+  {
+    "id": "d7b6c661d78b5d9c",
+    "name": "Wand of the Endless Winter",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/frost-wolf-fang": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/yeti-rimehair": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 9300
+  },
+  {
+    "id": "0865615013867d55",
+    "name": "Spark Wand",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/rowan-core": 1
+    },
+    "componentsGp": 1000
+  },
+  {
+    "id": "11f075b6e69cc8c2",
+    "name": "Wand of Thunder",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 1800
+  },
+  {
+    "id": "b77f909eb19d952c",
+    "name": "Wand of the Tempest",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2
+    },
+    "componentsGp": 2900
+  },
+  {
+    "id": "a17931dcbb3c371d",
+    "name": "Wand of the Storm Crown",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/air-elemental-vortex-core": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1
+    },
+    "componentsGp": 6500
+  },
+  {
+    "id": "260ba072e98a8d25",
+    "name": "Wand of the Celestial Tempest",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/air-elemental-vortex-core": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 9300
+  },
+  {
+    "id": "6863772fee6f442b",
+    "name": "Satchel of the Hidden Pocket",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/hippogriff-feather": 1,
+      "binders/octopus-ink-sigils": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/manadew-bead": 1
+    },
+    "componentsGp": 4150
+  },
+  {
+    "id": "b3baa9e33ceae21f",
+    "name": "Satchel of the Deep Vault",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hippogriff-feather": 1,
+      "binders/octopus-ink-sigils": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/manadew-bead": 1
+    },
+    "componentsGp": 4750
+  },
+  {
+    "id": "081dc8df54067d31",
+    "name": "Satchel of the Endless Road",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/hippogriff-feather": 1,
+      "binders/octopus-ink-sigils": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/manadew-bead": 1
+    },
+    "componentsGp": 5950
+  },
+  {
+    "id": "17343676f323ed28",
+    "name": "Satchel of the Boundless Vault",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/hippogriff-feather": 1,
+      "binders/octopus-ink-sigils": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/manadew-bead": 1
+    },
+    "componentsGp": 8350
+  },
+  {
+    "id": "91065c2f04a2dfba",
+    "name": "Veil of the Hidden Step",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/shadow-residue": 2,
+      "binders/arachne-silk": 2,
+      "amplifiers/chime-silver-fork": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 4900
+  },
+  {
+    "id": "d107157e1934a2a8",
+    "name": "Veil of the Silent Step",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/shadow-residue": 1,
+      "binders/arachne-silk": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "amplifiers/echo-quartz": 1,
+      "catalysts/greater-changeling-skin": 1,
+      "binders/spider-folk-weave": 1
+    },
+    "componentsGp": 6900
+  },
+  {
+    "id": "2ecbacd2ce479ca5",
+    "name": "Mantle of the Unseen",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/shadow-residue": 1,
+      "binders/arachne-silk": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "amplifiers/echo-quartz": 1,
+      "catalysts/wraith-shroud": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 10900
+  },
+  {
+    "id": "2e469d04e82934e2",
+    "name": "Mantle of the Night Sovereign",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/shadow-residue": 1,
+      "binders/arachne-silk": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "amplifiers/echo-quartz": 1,
+      "catalysts/rakshasa-pelt": 1,
+      "binders/starlight-weave": 1
+    },
+    "componentsGp": 18900
+  },
+  {
+    "id": "4e5c4544329d98b8",
+    "name": "Robe of the Bound Ward",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/echo-quartz": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "catalysts/serpentfolk-mage-scale": 1,
+      "binders/arachne-silk": 1
+    },
+    "componentsGp": 7200
+  },
+  {
+    "id": "dcdd853f665d0487",
+    "name": "Robe of the Silver Aegis",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/echo-quartz": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/spider-folk-weave": 1
+    },
+    "componentsGp": 9200
+  },
+  {
+    "id": "526f65529653ebd6",
+    "name": "Mantle of the Astral Aegis",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/echo-quartz": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 13200
+  },
+  {
+    "id": "9552689732151552",
+    "name": "Vestment of the Unbroken Firmament",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/echo-quartz": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "catalysts/great-dragon-heart": 1,
+      "binders/starlight-weave": 1
+    },
+    "componentsGp": 21200
+  },
+  {
+    "id": "d3ed796b7290a7e8",
+    "name": "Windstep Boots",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/hippogriff-feather": 2,
+      "binders/arachne-silk": 2
+    },
+    "componentsGp": 3400
+  },
+  {
+    "id": "237f79dccb153d56",
+    "name": "Gale Strider Boots",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/pegasus-pinion": 2,
+      "binders/spider-folk-weave": 2
+    },
+    "componentsGp": 6800
+  },
+  {
+    "id": "43f173157ee6cca8",
+    "name": "Boots of the Skyroad",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/bottled-jinni-breath": 2,
+      "binders/moonweave-silk": 2
+    },
+    "componentsGp": 13600
+  },
+  {
+    "id": "0cbcc76231cacb4c",
+    "name": "Horizonwalker’s Treads",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/nightmare-hoof": 2,
+      "binders/starlight-weave": 2
+    },
+    "componentsGp": 27200
+  },
+  {
+    "id": "d4081a99d882fbd4",
+    "name": "Staff of the Living Flame",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/small-fire-elemental-cinder": 2,
+      "binders/rowan-core": 2,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/fire-salamander-scale": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/stillmana-pearl": 1,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/young-tree-heartwood-core": 1
+    },
+    "componentsGp": 9200
+  },
+  {
+    "id": "6f6a3e6574264ee9",
+    "name": "Staff of the Solar Crucible",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/small-fire-elemental-cinder": 2,
+      "binders/rowan-core": 2,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/fire-salamander-scale": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/stillmana-pearl": 1,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/dragon-heartstring-core": 1
+    },
+    "componentsGp": 13200
+  },
+  {
+    "id": "418c4ba162dfa069",
+    "name": "Aureth, Staff of the First Sun",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/small-fire-elemental-cinder": 2,
+      "binders/rowan-core": 2,
+      "amplifiers/echo-quartz": 2,
+      "catalysts/fire-salamander-scale": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/stillmana-pearl": 1,
+      "catalysts/great-dragon-heart": 1,
+      "binders/great-tree-heartwood-core": 1
+    },
+    "componentsGp": 21200
+  },
+  {
+    "id": "832ec27c14f22333",
+    "name": "Staff of the Lifebinder",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/moss-man-bloom": 2,
+      "binders/rowan-core": 2,
+      "amplifiers/echo-quartz": 3,
+      "catalysts/ogre-mage-tusk": 1,
+      "binders/young-tree-heartwood-core": 1
+    },
+    "componentsGp": 6900
+  },
+  {
+    "id": "902ac1ee6bbd557a",
+    "name": "Staff of the Vital Font",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/moss-man-bloom": 2,
+      "binders/rowan-core": 2,
+      "amplifiers/echo-quartz": 3,
+      "catalysts/mage-bane-mantle": 1,
+      "binders/dragon-heartstring-core": 2,
+      "catalysts/tree-folk-heartsap": 1,
+      "amplifiers/thunderglass-lens": 1
+    },
+    "componentsGp": 20500
+  },
+  {
+    "id": "426c455b482aca72",
+    "name": "Eiren, Branch of the Undying Grove",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/moss-man-bloom": 2,
+      "binders/rowan-core": 2,
+      "amplifiers/echo-quartz": 3,
+      "catalysts/great-dragon-heart": 1,
+      "binders/great-tree-heartwood-core": 1,
+      "catalysts/tree-folk-heartsap": 1,
+      "binders/dragon-heartstring-core": 1,
+      "amplifiers/thunderglass-lens": 1
+    },
+    "componentsGp": 28500
+  },
+  {
+    "id": "d5c88c9e78cad0cc",
+    "name": "Bow of the Twin Shot",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 2,
+      "binders/starsilver-inlay": 2
+    },
+    "componentsGp": 6800
+  },
+  {
+    "id": "69f51715857c2d90",
+    "name": "Bow of the Swift Volley",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 10800
+  },
+  {
+    "id": "8ccaf93b22e833d0",
+    "name": "Bow of the Thousand Paths",
+    "componentInputs": {
+      "reagents/primordial-diamond": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1,
+      "catalysts/century-beast-fang": 2,
+      "binders/adamantine-rune-wire": 2
+    },
+    "componentsGp": 30000
+  },
+  {
+    "id": "6bea93de960797a1",
+    "name": "Warden’s Mail",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/glass-golem-lens": 1,
+      "binders/mithral-lacing": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/warding-lacquer": 1
+    },
+    "componentsGp": 4700
+  },
+  {
+    "id": "803c32ca1f625e66",
+    "name": "Emberbrand Greataxe",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/lava-golem-core": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "be5d081e9f5015d3",
+    "name": "Frostguard Mantle",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/frost-wolf-fang": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 3400
+  },
+  {
+    "id": "9a74d100e39f3edc",
+    "name": "Cinderward Mantle",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/small-fire-elemental-cinder": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 3400
+  },
+  {
+    "id": "710dbf8934955ea2",
+    "name": "Stormward Mantle",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 3400
+  },
+  {
+    "id": "8ca2444fe1baf618",
+    "name": "Mantle of Arcane Reversal",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 5400
+  },
+  {
+    "id": "d71c96b298ed7c7b",
+    "name": "Bracers of the Bound Ward",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 1,
+      "binders/moonsilver-setting": 1,
+      "amplifiers/chime-silver-fork": 3,
+      "catalysts/giant-crab-chitin": 2,
+      "binders/silver-filigree": 2
+    },
+    "componentsGp": 6400
+  },
+  {
+    "id": "28cb54f289847f63",
+    "name": "Ring of the Vanishing",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/shadow-residue": 1,
+      "binders/moonsilver-setting": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "amplifiers/chime-silver-fork": 1
+    },
+    "componentsGp": 7000
+  },
+  {
+    "id": "461516fbe250e158",
+    "name": "Cloak of the Fractured Step",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/hippogriff-feather": 1,
+      "binders/arachne-silk": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "matrices/manadew-bead": 1
+    },
+    "componentsGp": 3150
+  },
+  {
+    "id": "2c55c32244234afc",
+    "name": "Treads of the Spider",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/giant-spider-silk-gland": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/resonant-moonstone": 1
+    },
+    "componentsGp": 3000
+  },
+  {
+    "id": "42397b81455e82a2",
+    "name": "Eye of the Night",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/bird-of-prey-eye": 1,
+      "binders/giant-spider-silk": 1,
+      "amplifiers/chime-silver-fork": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 2500
+  },
+  {
+    "id": "1904feec1e76e0ff",
+    "name": "Everlight Lamp",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/saints-ash": 1,
+      "binders/squid-ink-sigils": 1,
+      "amplifiers/resonant-moonstone": 1
+    },
+    "componentsGp": 3000
+  },
+  {
+    "id": "cc18395b4823b147",
+    "name": "Compass of the Lost",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/bird-of-prey-eye": 1,
+      "binders/squid-ink-sigils": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 1500
+  },
+  {
+    "id": "7e2c956c44cbfb4f",
+    "name": "Mirror of Echoed Ages",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/peryton-antler": 1,
+      "binders/octopus-ink-sigils": 1,
+      "amplifiers/chime-silver-fork": 2
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "8fd197008058ba7c",
+    "name": "Key of the Locksmith",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/glyph-chalk": 1,
+      "binders/squid-ink-sigils": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 1500
+  },
+  {
+    "id": "a90dc185eb7a3435",
+    "name": "Broom of the Cloud Road",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/pegasus-pinion": 1,
+      "binders/basilisk-blood-sigils": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "matrices/stillmana-pearl": 1
+    },
+    "componentsGp": 10400
+  },
+  {
+    "id": "5712207168a810ed",
+    "name": "Orb of Distant Witness",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/peryton-antler": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 2
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "620d4a786a1ab997",
+    "name": "Orb of the Oracle",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/peryton-antler": 1,
+      "binders/wyvern-sinew-core": 1,
+      "amplifiers/chime-silver-fork": 2
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "2c7ba5461974589d",
+    "name": "Staff of the Astral Gate",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/pegasus-pinion": 1,
+      "binders/young-tree-heartwood-core": 1,
+      "amplifiers/resonant-moonstone": 1
+    },
+    "componentsGp": 6000
+  },
+  {
+    "id": "312d8b5ad525d1a3",
+    "name": "Gravecaller’s Scepter",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/mummy-wrappings": 1,
+      "binders/young-tree-heartwood-core": 1,
+      "amplifiers/resonant-moonstone": 1,
+      "catalysts/ghoul-nail": 1,
+      "binders/rowan-core": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 7200
+  },
+  {
+    "id": "445b16707c0ea538",
+    "name": "Tome of the Living Tongue",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/pixie-dust": 1,
+      "binders/squid-ink-sigils": 1,
+      "amplifiers/resonant-moonstone": 1
+    },
+    "componentsGp": 3000
+  },
+  {
+    "id": "e5a094725c2b1be1",
+    "name": "Shield of the Aegis",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/giant-crab-chitin": 1,
+      "binders/warding-lacquer": 1,
+      "amplifiers/thunderglass-lens": 1,
+      "amplifiers/echo-quartz": 1
+    },
+    "componentsGp": 5500
+  },
+  {
+    "id": "1e61cc2e4ce071ee",
+    "name": "Stormcall Spear",
+    "componentInputs": {
+      "reagents/glimmer-shard": 1,
+      "catalysts/small-air-elemental-mote": 1,
+      "binders/rune-temper-oil": 1,
+      "amplifiers/echo-quartz": 2
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "28e463ff02247b52",
+    "name": "Titan’s Judgment",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 2,
+      "binders/starsilver-inlay": 2
+    },
+    "componentsGp": 6800
+  },
+  {
+    "id": "9fb5e2d7d4258f00",
+    "name": "Scepter of the Last Dawn",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/tree-folk-heartsap": 1,
+      "binders/dragon-heartstring-core": 1,
+      "amplifiers/thunderglass-lens": 1
+    },
+    "componentsGp": 12000
+  },
+  {
+    "id": "2355f763fcc9b8a1",
+    "name": "Stonecleaver",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "2288de50f61b9472",
+    "name": "Hammer of the Shattered Guard",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "6ea6108e529352da",
+    "name": "Dagger of the Close Guard",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/troll-blood-quench": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 9400
+  },
+  {
+    "id": "51b2e68d0ea4bb91",
+    "name": "Shield of the Vanguard Line",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/mithral-lacing": 1,
+      "catalysts/minotaur-horn": 1,
+      "binders/cold-iron-rivets": 1
+    },
+    "componentsGp": 5400
+  },
+  {
+    "id": "0f7b254b8e06a1ee",
+    "name": "Gauntlets of the Sure Foundation",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/peryton-antler": 1,
+      "binders/arachne-silk": 1
+    },
+    "componentsGp": 2000
+  },
+  {
+    "id": "381b5568608389b6",
+    "name": "Talisman of the Trapwatcher",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/observer-eye": 1,
+      "binders/electrum-starsetting": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "c1c2755531e6b58c",
+    "name": "Circlet of the Arcane Bastion",
+    "componentInputs": {
+      "reagents/aetherite": 1,
+      "catalysts/golden-ram-fleece": 2,
+      "binders/moonsilver-setting": 2
+    },
+    "componentsGp": 3400
+  },
+  {
+    "id": "8b2aee60220c6b4a",
+    "name": "Treads of the Unerring Reflex",
+    "componentInputs": {
+      "reagents/starheart-sapphire": 1,
+      "catalysts/skeletal-champion-marrow": 1,
+      "binders/moonweave-silk": 1
+    },
+    "componentsGp": 8000
+  },
+  {
+    "id": "be4c2e03aacefbb5",
+    "name": "Bracers of the Iron Resolve",
+    "componentInputs": {
+      "reagents/arcanite-prism": 1,
+      "catalysts/hill-giant-sinew": 1,
+      "binders/electrum-starsetting": 1
+    },
+    "componentsGp": 4000
+  },
+  {
+    "id": "dab79097b6964bb3",
+    "name": "Potion of Healing",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 3,
+      "reagent-dust/glimmer-shard-dust": 3,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 80
+  },
+  {
+    "id": "0cd2372270d52058",
+    "name": "Potion of Greater Healing",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 3,
+      "reagent-dust/glimmer-shard-dust": 3,
+      "vessels/spring-water-vial": 1,
+      "amplifier-essences/echo-quartz-essence": 1
+    },
+    "componentsGp": 100
+  },
+  {
+    "id": "118ce9b6fbf152b3",
+    "name": "Potion of Relief",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "3599135d0ece475f",
+    "name": "Potion of Greater Relief",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/spring-water-vial": 1,
+      "amplifier-essences/echo-quartz-essence": 1
+    },
+    "componentsGp": 50
+  },
+  {
+    "id": "c5855b3353aba46d",
+    "name": "Potion of Strength",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "560c5e1abbe7e3b4",
+    "name": "Potion of Greater Strength",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/spring-water-vial": 1,
+      "amplifier-essences/echo-quartz-essence": 1
+    },
+    "componentsGp": 75
+  },
+  {
+    "id": "89097c63a76e26d2",
+    "name": "Potion of Vigor",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "b94fb55aa29bbc80",
+    "name": "Potion of Greater Vigor",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/spring-water-vial": 1,
+      "amplifier-essences/echo-quartz-essence": 1
+    },
+    "componentsGp": 75
+  },
+  {
+    "id": "bca59b268906d29b",
+    "name": "Potion of Haste",
+    "componentInputs": {
+      "catalyst-doses/hippogriff-feather-dose": 2,
+      "reagent-dust/aetherite-dust": 2,
+      "vessels/moonwell-water": 1
+    },
+    "componentsGp": 110
+  },
+  {
+    "id": "376757b72bf14c31",
+    "name": "Potion of Greater Haste",
+    "componentInputs": {
+      "catalyst-doses/hippogriff-feather-dose": 2,
+      "reagent-dust/aetherite-dust": 2,
+      "vessels/moonwell-water": 1,
+      "amplifier-essences/chime-silver-fork-essence": 1
+    },
+    "componentsGp": 150
+  },
+  {
+    "id": "9d1fd61826b0f691",
+    "name": "Potion of Invisibility",
+    "componentInputs": {
+      "catalyst-doses/shadow-residue-dose": 5,
+      "reagent-dust/aetherite-dust": 5,
+      "vessels/moonwell-water": 1
+    },
+    "componentsGp": 260
+  },
+  {
+    "id": "b4b3e91e016a9d08",
+    "name": "Potion of Lingering Invisibility",
+    "componentInputs": {
+      "catalyst-doses/shadow-residue-dose": 5,
+      "reagent-dust/aetherite-dust": 5,
+      "vessels/moonwell-water": 1,
+      "amplifier-essences/chime-silver-fork-essence": 1
+    },
+    "componentsGp": 300
+  },
+  {
+    "id": "1f4ad898e420b1bb",
+    "name": "Potion of Darksight",
+    "componentInputs": {
+      "catalyst-doses/bird-of-prey-eye-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "328705d45d0e2427",
+    "name": "Potion of Flight",
+    "componentInputs": {
+      "catalyst-doses/pegasus-pinion-dose": 3,
+      "reagent-dust/arcanite-prism-dust": 3,
+      "vessels/nymphs-tears": 1
+    },
+    "componentsGp": 250
+  },
+  {
+    "id": "6f8d642dd9b3cf95",
+    "name": "Potion of Spider Climb",
+    "componentInputs": {
+      "catalyst-doses/giant-spider-silk-gland-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "a76489ca2f5a7974",
+    "name": "Potion of Tongues",
+    "componentInputs": {
+      "catalyst-doses/pixie-dust-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "40860df8b3c2926a",
+    "name": "Potion of Water Breathing",
+    "componentInputs": {
+      "catalyst-doses/small-water-elemental-pearl-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "cdf6a9580f81f5f2",
+    "name": "Potion of Fire Immunity",
+    "componentInputs": {
+      "catalyst-doses/small-fire-elemental-cinder-dose": 5,
+      "reagent-dust/glimmer-shard-dust": 5,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 130
+  },
+  {
+    "id": "b507df3941120bfc",
+    "name": "Potion of Cold Immunity",
+    "componentInputs": {
+      "catalyst-doses/frost-wolf-fang-dose": 5,
+      "reagent-dust/glimmer-shard-dust": 5,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 130
+  },
+  {
+    "id": "4c2af7de4f7a9bfe",
+    "name": "Potion of Protection",
+    "componentInputs": {
+      "catalyst-doses/giant-crab-chitin-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/spring-water-vial": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "4b3efaedc78e0c57",
+    "name": "Potion of Greater Protection",
+    "componentInputs": {
+      "catalyst-doses/giant-crab-chitin-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/spring-water-vial": 1,
+      "amplifier-essences/echo-quartz-essence": 1
+    },
+    "componentsGp": 50
+  },
+  {
+    "id": "c7156609c7300b02",
+    "name": "Potion of Intangibility",
+    "componentInputs": {
+      "catalyst-doses/greater-changeling-skin-dose": 5,
+      "reagent-dust/arcanite-prism-dust": 5,
+      "vessels/nymphs-tears": 1
+    },
+    "componentsGp": 400
+  },
+  {
+    "id": "ce81e284c1f184f9",
+    "name": "Oil of Smiting",
+    "componentInputs": {
+      "catalyst-doses/bugbear-knucklebone-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "2db4e0bd770ef5b9",
+    "name": "Oil of Greater Smiting",
+    "componentInputs": {
+      "catalyst-doses/bugbear-knucklebone-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1,
+      "amplifier-essences/echo-quartz-essence": 1
+    },
+    "componentsGp": 75
+  },
+  {
+    "id": "9cc64afed5c7ae21",
+    "name": "Oil of Lasting Smiting",
+    "componentInputs": {
+      "catalyst-doses/bugbear-knucklebone-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1,
+      "amplifier-essences/resonant-moonstone-essence": 1
+    },
+    "componentsGp": 155
+  },
+  {
+    "id": "805bc88ff93b76f3",
+    "name": "Oil of Flame",
+    "componentInputs": {
+      "catalyst-doses/small-fire-elemental-cinder-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "ca9a194a1676df29",
+    "name": "Oil of Frost",
+    "componentInputs": {
+      "catalyst-doses/frost-wolf-fang-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "a9ac92dca49040ee",
+    "name": "Oil of Lightning",
+    "componentInputs": {
+      "catalyst-doses/small-air-elemental-mote-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "586392f3a91abd98",
+    "name": "Oil of Concealment",
+    "componentInputs": {
+      "catalyst-doses/darkmantle-ink-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "f506fc2e24951ffb",
+    "name": "Oil of Radiance",
+    "componentInputs": {
+      "catalyst-doses/saints-ash-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/lamp-oil-base": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "125d78e863e4dce0",
+    "name": "Fireburst Bomb",
+    "componentInputs": {
+      "catalyst-doses/fire-salamander-scale-dose": 3,
+      "reagent-dust/aetherite-dust": 3,
+      "vessels/blown-glass-sphere": 1
+    },
+    "componentsGp": 160
+  },
+  {
+    "id": "e8ec2cef3c5822b4",
+    "name": "Inferno Bomb",
+    "componentInputs": {
+      "catalyst-doses/fire-salamander-scale-dose": 5,
+      "reagent-dust/aetherite-dust": 5,
+      "vessels/blown-glass-sphere": 1
+    },
+    "componentsGp": 260
+  },
+  {
+    "id": "19927cf87b7ea795",
+    "name": "Frostburst Bomb",
+    "componentInputs": {
+      "catalyst-doses/yeti-rimehair-dose": 3,
+      "reagent-dust/aetherite-dust": 3,
+      "vessels/blown-glass-sphere": 1
+    },
+    "componentsGp": 160
+  },
+  {
+    "id": "8713ee829912dece",
+    "name": "Stormburst Bomb",
+    "componentInputs": {
+      "catalyst-doses/air-elemental-vortex-core-dose": 3,
+      "reagent-dust/aetherite-dust": 3,
+      "vessels/blown-glass-sphere": 1
+    },
+    "componentsGp": 160
+  },
+  {
+    "id": "1bc4d515721ccaba",
+    "name": "Thunder Bomb",
+    "componentInputs": {
+      "catalyst-doses/small-air-elemental-mote-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/fired-clay-flask": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "c6a61b81e2e6e3a3",
+    "name": "Smoke Bomb",
+    "componentInputs": {
+      "catalyst-doses/darkmantle-ink-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/fired-clay-flask": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "d31b25ae176459f8",
+    "name": "Flash Bomb",
+    "componentInputs": {
+      "catalyst-doses/saints-ash-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/fired-clay-flask": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "60842934a51a2da6",
+    "name": "Binding Bomb",
+    "componentInputs": {
+      "catalyst-doses/giant-spider-silk-gland-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/fired-clay-flask": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "fa8f9b9e14f96f85",
+    "name": "Gale Bomb",
+    "componentInputs": {
+      "catalyst-doses/small-air-elemental-mote-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/fired-clay-flask": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "4bfda5b6972a3094",
+    "name": "Scroll of Bolt",
+    "componentInputs": {
+      "catalyst-doses/small-fire-elemental-cinder-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "8bd54eab2d051501",
+    "name": "Scroll of Healing",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 3,
+      "reagent-dust/glimmer-shard-dust": 3,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 80
+  },
+  {
+    "id": "fbee2a6ee2a75e3e",
+    "name": "Scroll of Relief",
+    "componentInputs": {
+      "catalyst-doses/moss-man-bloom-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "66c364c50684de00",
+    "name": "Scroll of Dispel",
+    "componentInputs": {
+      "catalyst-doses/glyph-chalk-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "58c25ed9dfd9b228",
+    "name": "Scroll of Light",
+    "componentInputs": {
+      "catalyst-doses/saints-ash-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "a2486c51d9de34c2",
+    "name": "Scroll of Darksight",
+    "componentInputs": {
+      "catalyst-doses/bird-of-prey-eye-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "4dc9cdf0374411d0",
+    "name": "Scroll of Protection",
+    "componentInputs": {
+      "catalyst-doses/giant-crab-chitin-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "1cf459fb0cfb6568",
+    "name": "Scroll of Arcane Protection",
+    "componentInputs": {
+      "catalyst-doses/giant-crab-chitin-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "a6d9d10fd0babf55",
+    "name": "Scroll of Deflection",
+    "componentInputs": {
+      "catalyst-doses/giant-crab-chitin-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "445b1c151cb8871a",
+    "name": "Scroll of Detect Arcana",
+    "componentInputs": {
+      "catalyst-doses/bird-of-prey-eye-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "b572c15d85a2e8a2",
+    "name": "Scroll of Lock/Unlock",
+    "componentInputs": {
+      "catalyst-doses/glyph-chalk-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "947a8c306bd33bb2",
+    "name": "Scroll of Speak Language",
+    "componentInputs": {
+      "catalyst-doses/pixie-dust-dose": 1,
+      "reagent-dust/glimmer-shard-dust": 1,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 30
+  },
+  {
+    "id": "8b0a73398d54d78c",
+    "name": "Scroll of Entangle",
+    "componentInputs": {
+      "catalyst-doses/dire-wolf-fang-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "c805bc0b01515ea5",
+    "name": "Scroll of Stun",
+    "componentInputs": {
+      "catalyst-doses/small-air-elemental-mote-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "20daf7661fb8a3be",
+    "name": "Scroll of Fear",
+    "componentInputs": {
+      "catalyst-doses/pixie-dust-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "1287b944437b0af7",
+    "name": "Scroll of Burrow",
+    "componentInputs": {
+      "catalyst-doses/small-earth-elemental-geode-dose": 2,
+      "reagent-dust/glimmer-shard-dust": 2,
+      "vessels/vellum-and-iron-gall-ink": 1
+    },
+    "componentsGp": 55
+  },
+  {
+    "id": "74853126024b00b2",
+    "name": "Scroll of Blast",
+    "componentInputs": {
+      "catalyst-doses/fire-salamander-scale-dose": 3,
+      "reagent-dust/aetherite-dust": 3,
+      "vessels/kidskin-and-silver-ink": 1
+    },
+    "componentsGp": 160
+  },
+  {
+    "id": "c65f6fdba835546c",
+    "name": "Scroll of Teleport",
+    "componentInputs": {
+      "catalyst-doses/hippogriff-feather-dose": 2,
+      "reagent-dust/aetherite-dust": 2,
+      "vessels/kidskin-and-silver-ink": 1
+    },
+    "componentsGp": 110
+  },
+  {
+    "id": "8fe23bcc21d60564",
+    "name": "Scroll of Invisibility",
+    "componentInputs": {
+      "catalyst-doses/shadow-residue-dose": 5,
+      "reagent-dust/aetherite-dust": 5,
+      "vessels/kidskin-and-silver-ink": 1
+    },
+    "componentsGp": 260
+  },
+  {
+    "id": "9a75ab54c10eb030",
+    "name": "Scroll of Divination",
+    "componentInputs": {
+      "catalyst-doses/peryton-antler-dose": 5,
+      "reagent-dust/aetherite-dust": 5,
+      "vessels/kidskin-and-silver-ink": 1
+    },
+    "componentsGp": 260
+  },
+  {
+    "id": "d405df696cffe066",
+    "name": "Scroll of Scrying",
+    "componentInputs": {
+      "catalyst-doses/peryton-antler-dose": 3,
+      "reagent-dust/aetherite-dust": 3,
+      "vessels/kidskin-and-silver-ink": 1
+    },
+    "componentsGp": 160
+  },
+  {
+    "id": "68685b48282ea748",
+    "name": "Scroll of Fly",
+    "componentInputs": {
+      "catalyst-doses/pegasus-pinion-dose": 3,
+      "reagent-dust/arcanite-prism-dust": 3,
+      "vessels/wyvern-skin-vellum": 1
+    },
+    "componentsGp": 250
+  },
+  {
+    "id": "be570bb1621e359b",
+    "name": "Scroll of Plane Shift",
+    "componentInputs": {
+      "catalyst-doses/pegasus-pinion-dose": 4,
+      "reagent-dust/arcanite-prism-dust": 4,
+      "vessels/wyvern-skin-vellum": 1
+    },
+    "componentsGp": 325
+  },
+  {
+    "id": "710680fa632062f1",
+    "name": "Scroll of Puppet",
+    "componentInputs": {
+      "catalyst-doses/lamia-scale-dose": 3,
+      "reagent-dust/arcanite-prism-dust": 3,
+      "vessels/wyvern-skin-vellum": 1
+    },
+    "componentsGp": 250
+  },
+  {
+    "id": "2829211dec44ff2a",
+    "name": "Scroll of Intangibility",
+    "componentInputs": {
+      "catalyst-doses/greater-changeling-skin-dose": 5,
+      "reagent-dust/arcanite-prism-dust": 5,
+      "vessels/wyvern-skin-vellum": 1
+    },
+    "componentsGp": 400
+  },
+  {
+    "id": "5181ea52e5fb0cc3",
+    "name": "Scroll of Resurrection",
+    "componentInputs": {
+      "catalyst-doses/tree-folk-heartsap-dose": 30,
+      "reagent-dust/starheart-sapphire-dust": 30,
+      "vessels/dragonhide-vellum": 1
+    },
+    "componentsGp": 3050
+  },
+  {
+    "id": "21d47be24750870c",
+    "name": "Scroll of Time Stop",
+    "componentInputs": {
+      "catalyst-doses/mage-bane-mantle-dose": 10,
+      "reagent-dust/starheart-sapphire-dust": 10,
+      "vessels/dragonhide-vellum": 1
+    },
+    "componentsGp": 1050
+  },
+  {
+    "id": "5fb82a6027ab8bfb",
+    "name": "Scroll of Wish",
+    "componentInputs": {
+      "catalyst-doses/great-dragon-heart-dose": 100,
+      "reagent-dust/primordial-diamond-dust": 100,
+      "vessels/gold-leaf-codex-sheet": 1
+    },
+    "componentsGp": 12600
+  },
+  {
+    "id": "921cb09a757d4e69",
+    "name": "Scroll of Mystic Intervention",
+    "componentInputs": {
+      "catalyst-doses/halo-fragment-dose": 100,
+      "reagent-dust/primordial-diamond-dust": 100,
+      "vessels/gold-leaf-codex-sheet": 1
+    },
+    "componentsGp": 12600
+  },
+  {
+    "id": "3ebd94c6732e0dae",
+    "name": "Arrows of Accuracy 1",
+    "componentInputs": {
+      "catalyst-doses/minotaur-horn-dose": 12,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 760
+  },
+  {
+    "id": "1df62cd6146c79a5",
+    "name": "Arrows of Accuracy 2",
+    "componentInputs": {
+      "catalyst-doses/hill-giant-sinew-dose": 12,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 1340
+  },
+  {
+    "id": "e7465b4191cc1d62",
+    "name": "Arrows of Accuracy 3",
+    "componentInputs": {
+      "catalyst-doses/skeletal-champion-marrow-dose": 12,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 2320
+  },
+  {
+    "id": "6e99b3f16476a11a",
+    "name": "Arrows of Accuracy 4",
+    "componentInputs": {
+      "catalyst-doses/century-beast-fang-dose": 12,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 4100
+  },
+  {
+    "id": "b6d5a74e2e6f6991",
+    "name": "Arrows of Penetration 1",
+    "componentInputs": {
+      "catalyst-doses/minotaur-horn-dose": 12,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 760
+  },
+  {
+    "id": "f1490495c461c23d",
+    "name": "Arrows of Penetration 2",
+    "componentInputs": {
+      "catalyst-doses/hill-giant-sinew-dose": 12,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 1340
+  },
+  {
+    "id": "40412dab571c31f8",
+    "name": "Arrows of Penetration 3",
+    "componentInputs": {
+      "catalyst-doses/skeletal-champion-marrow-dose": 12,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 2320
+  },
+  {
+    "id": "4a146a4e909df0cb",
+    "name": "Arrows of Penetration 4",
+    "componentInputs": {
+      "catalyst-doses/century-beast-fang-dose": 12,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 4100
+  },
+  {
+    "id": "5a80dd742e5cedc4",
+    "name": "Arrows of Impact 1",
+    "componentInputs": {
+      "catalyst-doses/minotaur-horn-dose": 12,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 760
+  },
+  {
+    "id": "4db6c7afbce4387f",
+    "name": "Arrows of Impact 2",
+    "componentInputs": {
+      "catalyst-doses/hill-giant-sinew-dose": 12,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 1340
+  },
+  {
+    "id": "f60ab837e9695ba4",
+    "name": "Arrows of Impact 3",
+    "componentInputs": {
+      "catalyst-doses/skeletal-champion-marrow-dose": 12,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 2320
+  },
+  {
+    "id": "8b7b1d637b01c51f",
+    "name": "Arrows of Impact 4",
+    "componentInputs": {
+      "catalyst-doses/century-beast-fang-dose": 12,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 4100
+  },
+  {
+    "id": "97c874892ba1202f",
+    "name": "Bolts of Accuracy 1",
+    "componentInputs": {
+      "catalyst-doses/minotaur-horn-dose": 12,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 760
+  },
+  {
+    "id": "451a11a09b5e3bab",
+    "name": "Bolts of Accuracy 2",
+    "componentInputs": {
+      "catalyst-doses/hill-giant-sinew-dose": 12,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 1340
+  },
+  {
+    "id": "7e8a48e532875861",
+    "name": "Bolts of Accuracy 3",
+    "componentInputs": {
+      "catalyst-doses/skeletal-champion-marrow-dose": 12,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 2320
+  },
+  {
+    "id": "766519bfef08df36",
+    "name": "Bolts of Accuracy 4",
+    "componentInputs": {
+      "catalyst-doses/century-beast-fang-dose": 12,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 4100
+  },
+  {
+    "id": "79d60ccfc4a4aee6",
+    "name": "Bolts of Penetration 1",
+    "componentInputs": {
+      "catalyst-doses/minotaur-horn-dose": 12,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 760
+  },
+  {
+    "id": "a6644057b8f1dc2c",
+    "name": "Bolts of Penetration 2",
+    "componentInputs": {
+      "catalyst-doses/hill-giant-sinew-dose": 12,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 1340
+  },
+  {
+    "id": "11817d6b785613c8",
+    "name": "Bolts of Penetration 3",
+    "componentInputs": {
+      "catalyst-doses/skeletal-champion-marrow-dose": 12,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 2320
+  },
+  {
+    "id": "3e37ccc396ac5d4e",
+    "name": "Bolts of Penetration 4",
+    "componentInputs": {
+      "catalyst-doses/century-beast-fang-dose": 12,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 4100
+  },
+  {
+    "id": "a6356ce7d20eeede",
+    "name": "Bolts of Impact 1",
+    "componentInputs": {
+      "catalyst-doses/minotaur-horn-dose": 12,
+      "binders/troll-blood-quench": 1
+    },
+    "componentsGp": 760
+  },
+  {
+    "id": "0184c5329c39670d",
+    "name": "Bolts of Impact 2",
+    "componentInputs": {
+      "catalyst-doses/hill-giant-sinew-dose": 12,
+      "binders/starsilver-inlay": 1
+    },
+    "componentsGp": 1340
+  },
+  {
+    "id": "a34346d7adcb4d89",
+    "name": "Bolts of Impact 3",
+    "componentInputs": {
+      "catalyst-doses/skeletal-champion-marrow-dose": 12,
+      "binders/dragons-blood-quench": 1
+    },
+    "componentsGp": 2320
+  },
+  {
+    "id": "cf726d93fb726af4",
+    "name": "Bolts of Impact 4",
+    "componentInputs": {
+      "catalyst-doses/century-beast-fang-dose": 12,
+      "binders/adamantine-rune-wire": 1
+    },
+    "componentsGp": 4100
+  }
+]

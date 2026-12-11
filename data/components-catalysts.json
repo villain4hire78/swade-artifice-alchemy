@@ -1,0 +1,3152 @@
+[
+  {
+    "_id": "c5722f555bd9ec80",
+    "name": "Small Fire Elemental Cinder (Novice Catalyst — Flame)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-fire-elemental-cinder_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Flame</li></ul><p><strong>Associated effects:</strong> Fire Trappings, Fire Trapping, fire immunity, damage field. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-small-fire-elemental-cinder",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/small-fire-elemental-cinder",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Flame"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "079047cd344fdb49",
+    "name": "Fire Salamander Scale (Seasoned Catalyst — Flame)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/fire-salamander-scale_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Flame</li></ul><p><strong>Associated effects:</strong> Fire Trappings, Fire Trapping, fire immunity, damage field. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-fire-salamander-scale",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/fire-salamander-scale",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Flame"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "390d5de7d620dc88",
+    "name": "Lava Golem Core (Veteran Catalyst — Flame)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lava-golem-core_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Flame</li></ul><p><strong>Associated effects:</strong> Fire Trappings, Fire Trapping, fire immunity, damage field. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-lava-golem-core",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/lava-golem-core",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Flame"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "d94be880dd4d3ccc",
+    "name": "Elder Fire Elemental Heartcoal (Heroic Catalyst — Flame)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-fire-elemental-heartcoal_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Flame</li></ul><p><strong>Associated effects:</strong> Fire Trappings, Fire Trapping, fire immunity, damage field. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-elder-fire-elemental-heartcoal",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/elder-fire-elemental-heartcoal",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Flame"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5022b96f3a8207a0",
+    "name": "Phoenix Pyre-Ash (Legendary Catalyst — Flame)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/phoenix-pyre-ash_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Flame</li></ul><p><strong>Associated effects:</strong> Fire Trappings, Fire Trapping, fire immunity, damage field. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-phoenix-pyre-ash",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/phoenix-pyre-ash",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Flame"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "061d03ebe1728d30",
+    "name": "Frost Wolf Fang (Novice Catalyst — Frost)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-wolf-fang_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Frost</li></ul><p><strong>Associated effects:</strong> Cold Trapping, cold immunity, ice Trappings. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-frost-wolf-fang",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/frost-wolf-fang",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Frost"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "7288407e23c4a284",
+    "name": "Yeti Rimehair (Seasoned Catalyst — Frost)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/yeti-rimehair_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Frost</li></ul><p><strong>Associated effects:</strong> Cold Trapping, cold immunity, ice Trappings. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-yeti-rimehair",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/yeti-rimehair",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Frost"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "8f02cc96677c1978",
+    "name": "Frost Mammoth Ivory (Veteran Catalyst — Frost)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-mammoth-ivory_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Frost</li></ul><p><strong>Associated effects:</strong> Cold Trapping, cold immunity, ice Trappings. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-frost-mammoth-ivory",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/frost-mammoth-ivory",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Frost"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "453629a2d2fa60dc",
+    "name": "Frost Giant Heart-Ice (Heroic Catalyst — Frost)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-giant-heart-ice_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Frost</li></ul><p><strong>Associated effects:</strong> Cold Trapping, cold immunity, ice Trappings. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-frost-giant-heart-ice",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/frost-giant-heart-ice",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Frost"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "34088b034653cf72",
+    "name": "Great Dragon Rime-Scale (Legendary Catalyst — Frost)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-rime-scale_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Frost</li></ul><p><strong>Associated effects:</strong> Cold Trapping, cold immunity, ice Trappings. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-great-dragon-rime-scale",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/great-dragon-rime-scale",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Frost"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "916b7ff6e8463de3",
+    "name": "Small Air Elemental Mote (Novice Catalyst — Storm)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-air-elemental-mote_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Storm</li></ul><p><strong>Associated effects:</strong> Electricity Trapping, air, havoc, thunder. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-small-air-elemental-mote",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/small-air-elemental-mote",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Storm"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "67c86630ed0806bd",
+    "name": "Air Elemental Vortex Core (Seasoned Catalyst — Storm)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/air-elemental-vortex-core_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Storm</li></ul><p><strong>Associated effects:</strong> Electricity Trapping, air, havoc, thunder. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-air-elemental-vortex-core",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/air-elemental-vortex-core",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Storm"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "34c5307ddf6166d4",
+    "name": "Roc Pinion (Veteran Catalyst — Storm)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/roc-pinion_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Storm</li></ul><p><strong>Associated effects:</strong> Electricity Trapping, air, havoc, thunder. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-roc-pinion",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/roc-pinion",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Storm"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "a38a3c3ed5f5df35",
+    "name": "Elder Air Elemental Eye (Heroic Catalyst — Storm)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-air-elemental-eye_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Storm</li></ul><p><strong>Associated effects:</strong> Electricity Trapping, air, havoc, thunder. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-elder-air-elemental-eye",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/elder-air-elemental-eye",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Storm"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "123911c2d989deb2",
+    "name": "Storm Giant Thunder-Heart (Legendary Catalyst — Storm)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/storm-giant-thunder-heart_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Storm</li></ul><p><strong>Associated effects:</strong> Electricity Trapping, air, havoc, thunder. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-storm-giant-thunder-heart",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/storm-giant-thunder-heart",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Storm"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5a6aa1b074762e59",
+    "name": "Small Earth Elemental Geode (Novice Catalyst — Stone)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-earth-elemental-geode_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Stone</li></ul><p><strong>Associated effects:</strong> Earth, burrow, barrier, petrification. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-small-earth-elemental-geode",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/small-earth-elemental-geode",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Stone"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5310b99a6b55e87b",
+    "name": "Stone Gargoyle Grit (Seasoned Catalyst — Stone)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/stone-gargoyle-grit_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Stone</li></ul><p><strong>Associated effects:</strong> Earth, burrow, barrier, petrification. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-stone-gargoyle-grit",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/stone-gargoyle-grit",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Stone"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "73486879fb736696",
+    "name": "Basilisk Eye (Veteran Catalyst — Stone)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/basilisk-eye_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Stone</li></ul><p><strong>Associated effects:</strong> Earth, burrow, barrier, petrification. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-basilisk-eye",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/basilisk-eye",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Stone"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "776649d6f359a566",
+    "name": "Stone Golem Core (Heroic Catalyst — Stone)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/stone-golem-core_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Stone</li></ul><p><strong>Associated effects:</strong> Earth, burrow, barrier, petrification. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-stone-golem-core",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/stone-golem-core",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Stone"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5b20976af3e64b00",
+    "name": "Elder Earth Elemental Heart (Legendary Catalyst — Stone)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-earth-elemental-heart_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Stone</li></ul><p><strong>Associated effects:</strong> Earth, burrow, barrier, petrification. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-elder-earth-elemental-heart",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/elder-earth-elemental-heart",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Stone"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "795a93fb2014d29d",
+    "name": "Small Water Elemental Pearl (Novice Catalyst — Tide)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-water-elemental-pearl_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Tide</li></ul><p><strong>Associated effects:</strong> Water, Aquatic, environmental protection (water). Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-small-water-elemental-pearl",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/small-water-elemental-pearl",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Tide"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e9d155bb75a6fc61",
+    "name": "Mermaid Scale (Seasoned Catalyst — Tide)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mermaid-scale_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Tide</li></ul><p><strong>Associated effects:</strong> Water, Aquatic, environmental protection (water). Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-mermaid-scale",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/mermaid-scale",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Tide"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e9ec453bf08f099e",
+    "name": "Giant Octopus Ink-Sac (Veteran Catalyst — Tide)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-octopus-ink-sac_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Tide</li></ul><p><strong>Associated effects:</strong> Water, Aquatic, environmental protection (water). Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-giant-octopus-ink-sac",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/giant-octopus-ink-sac",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Tide"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "635e5eb4b270ab29",
+    "name": "Elder Water Elemental Pearl (Heroic Catalyst — Tide)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-water-elemental-pearl_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Tide</li></ul><p><strong>Associated effects:</strong> Water, Aquatic, environmental protection (water). Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-elder-water-elemental-pearl",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/elder-water-elemental-pearl",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Tide"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "53cf9e39889c6bd3",
+    "name": "Sea Serpent Heart-Pearl (Legendary Catalyst — Tide)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sea-serpent-heart-pearl_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Tide</li></ul><p><strong>Associated effects:</strong> Water, Aquatic, environmental protection (water). Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-sea-serpent-heart-pearl",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/sea-serpent-heart-pearl",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Tide"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "a17a5ec40f8241f8",
+    "name": "Slime Residue (Novice Catalyst — Corrosion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/slime-residue_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Corrosion</li></ul><p><strong>Associated effects:</strong> Acid Trapping, rust, dissolving. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-slime-residue",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/slime-residue",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Corrosion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "40d4e70228e7d308",
+    "name": "Gelatinous Cube Core (Seasoned Catalyst — Corrosion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/gelatinous-cube-core_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Corrosion</li></ul><p><strong>Associated effects:</strong> Acid Trapping, rust, dissolving. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-gelatinous-cube-core",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/gelatinous-cube-core",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Corrosion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "cd23984c8612a30a",
+    "name": "Rust Monster Antenna (Veteran Catalyst — Corrosion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/rust-monster-antenna_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Corrosion</li></ul><p><strong>Associated effects:</strong> Acid Trapping, rust, dissolving. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-rust-monster-antenna",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/rust-monster-antenna",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Corrosion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2eea5e84fb7ddbee",
+    "name": "Giant Spider Queen Venom (Heroic Catalyst — Corrosion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-spider-queen-venom_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Corrosion</li></ul><p><strong>Associated effects:</strong> Acid Trapping, rust, dissolving. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-giant-spider-queen-venom",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/giant-spider-queen-venom",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Corrosion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "12fa8b32256deaf9",
+    "name": "Great Dragon Bile (Legendary Catalyst — Corrosion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-bile_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Corrosion</li></ul><p><strong>Associated effects:</strong> Acid Trapping, rust, dissolving. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-great-dragon-bile",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/great-dragon-bile",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Corrosion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "1bf22b75c6db3b50",
+    "name": "Giant Crab Chitin (Novice Catalyst — Warding)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-crab-chitin_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Warding</li></ul><p><strong>Associated effects:</strong> Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-giant-crab-chitin",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/giant-crab-chitin",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Warding"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "337cd821baa84661",
+    "name": "Golden Ram Fleece (Seasoned Catalyst — Warding)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/golden-ram-fleece_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Warding</li></ul><p><strong>Associated effects:</strong> Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-golden-ram-fleece",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/golden-ram-fleece",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Warding"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "b1f2536887640265",
+    "name": "Glass Golem Lens (Veteran Catalyst — Warding)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/glass-golem-lens_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Warding</li></ul><p><strong>Associated effects:</strong> Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-glass-golem-lens",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/glass-golem-lens",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Warding"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "6e7e09c28868d50d",
+    "name": "Metal Golem Plate (Heroic Catalyst — Warding)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/metal-golem-plate_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Warding</li></ul><p><strong>Associated effects:</strong> Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-metal-golem-plate",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/metal-golem-plate",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Warding"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2323275a5e822d95",
+    "name": "Great Dragon Scale (Legendary Catalyst — Warding)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-scale_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Warding</li></ul><p><strong>Associated effects:</strong> Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-great-dragon-scale",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/great-dragon-scale",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Warding"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2bae6be89a54c34a",
+    "name": "Bugbear Knucklebone (Novice Catalyst — Martial)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bugbear-knucklebone_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Martial</li></ul><p><strong>Associated effects:</strong> Attack, damage, AP bonuses; Combat Edges; smite, warrior&#x27;s gift. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-bugbear-knucklebone",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/bugbear-knucklebone",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Martial"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "a6418aa8ae43f2bb",
+    "name": "Minotaur Horn (Seasoned Catalyst — Martial)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/minotaur-horn_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Martial</li></ul><p><strong>Associated effects:</strong> Attack, damage, AP bonuses; Combat Edges; smite, warrior&#x27;s gift. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-minotaur-horn",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/minotaur-horn",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Martial"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "d5e3d64afbacf399",
+    "name": "Hill Giant Sinew (Veteran Catalyst — Martial)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hill-giant-sinew_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Martial</li></ul><p><strong>Associated effects:</strong> Attack, damage, AP bonuses; Combat Edges; smite, warrior&#x27;s gift. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-hill-giant-sinew",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/hill-giant-sinew",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Martial"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "0de0fff5e55c8f58",
+    "name": "Skeletal Champion Marrow (Heroic Catalyst — Martial)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/skeletal-champion-marrow_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Martial</li></ul><p><strong>Associated effects:</strong> Attack, damage, AP bonuses; Combat Edges; smite, warrior&#x27;s gift. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-skeletal-champion-marrow",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/skeletal-champion-marrow",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Martial"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "4d8bd65ee59a81cd",
+    "name": "Century Beast Fang (Legendary Catalyst — Martial)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/century-beast-fang_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Martial</li></ul><p><strong>Associated effects:</strong> Attack, damage, AP bonuses; Combat Edges; smite, warrior&#x27;s gift. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-century-beast-fang",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/century-beast-fang",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Martial"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "189ca5944a3bb614",
+    "name": "Moss Man Bloom (Novice Catalyst — Vitality)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/moss-man-bloom_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Vitality</li></ul><p><strong>Associated effects:</strong> Healing, relief, resurrection; Vigor and Strength boosts. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-moss-man-bloom",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/moss-man-bloom",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Vitality"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "b61c809246729448",
+    "name": "Common Troll Blood (Seasoned Catalyst — Vitality)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/common-troll-blood_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Vitality</li></ul><p><strong>Associated effects:</strong> Healing, relief, resurrection; Vigor and Strength boosts. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-common-troll-blood",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/common-troll-blood",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Vitality"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "1a310a4564bd1611",
+    "name": "Unicorn Horn Shaving (Veteran Catalyst — Vitality)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/unicorn-horn-shaving_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Vitality</li></ul><p><strong>Associated effects:</strong> Healing, relief, resurrection; Vigor and Strength boosts. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-unicorn-horn-shaving",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/unicorn-horn-shaving",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Vitality"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "8fc10df79d338cb7",
+    "name": "Tree Folk Heartsap (Heroic Catalyst — Vitality)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/tree-folk-heartsap_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Vitality</li></ul><p><strong>Associated effects:</strong> Healing, relief, resurrection; Vigor and Strength boosts. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-tree-folk-heartsap",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/tree-folk-heartsap",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Vitality"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "b3413e7080640d28",
+    "name": "Great Tree Heartsap (Legendary Catalyst — Vitality)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-tree-heartsap_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Vitality</li></ul><p><strong>Associated effects:</strong> Healing, relief, resurrection; Vigor and Strength boosts. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-great-tree-heartsap",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/great-tree-heartsap",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Vitality"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "10f6fba72dfc0f9c",
+    "name": "Pixie Dust (Novice Catalyst — Mind)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/pixie-dust_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Mind</li></ul><p><strong>Associated effects:</strong> Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-pixie-dust",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/pixie-dust",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Mind"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "1a50a8b2787a9f8f",
+    "name": "Nymph's Lock (Seasoned Catalyst — Mind)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nymphs-lock_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Mind</li></ul><p><strong>Associated effects:</strong> Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-nymphs-lock",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/nymphs-lock",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Mind"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2c114fab957521d1",
+    "name": "Lamia Scale (Veteran Catalyst — Mind)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lamia-scale_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Mind</li></ul><p><strong>Associated effects:</strong> Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-lamia-scale",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/lamia-scale",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Mind"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "b1863898b6181d37",
+    "name": "Naga Sorcerer's Eye (Heroic Catalyst — Mind)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/naga-sorcerers-eye_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Mind</li></ul><p><strong>Associated effects:</strong> Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-naga-sorcerers-eye",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/naga-sorcerers-eye",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Mind"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "af282fb2c8f9150f",
+    "name": "Sphinx Riddle-Stone (Legendary Catalyst — Mind)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sphinx-riddle-stone_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Mind</li></ul><p><strong>Associated effects:</strong> Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-sphinx-riddle-stone",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/sphinx-riddle-stone",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Mind"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2205cfa22c3c4704",
+    "name": "Darkmantle Ink (Novice Catalyst — Shadow)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/darkmantle-ink_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Shadow</li></ul><p><strong>Associated effects:</strong> Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-darkmantle-ink",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/darkmantle-ink",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Shadow"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "0a042ab1782f2b04",
+    "name": "Shadow Residue (Seasoned Catalyst — Shadow)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/shadow-residue_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Shadow</li></ul><p><strong>Associated effects:</strong> Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-shadow-residue",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/shadow-residue",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Shadow"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e40c2431bcc05c8d",
+    "name": "Greater Changeling Skin (Veteran Catalyst — Shadow)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/greater-changeling-skin_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Shadow</li></ul><p><strong>Associated effects:</strong> Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-greater-changeling-skin",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/greater-changeling-skin",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Shadow"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "fdb0ef9ff8d6d4dc",
+    "name": "Wraith Shroud (Heroic Catalyst — Shadow)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/wraith-shroud_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Shadow</li></ul><p><strong>Associated effects:</strong> Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-wraith-shroud",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/wraith-shroud",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Shadow"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "d31b305753849143",
+    "name": "Rakshasa Pelt (Legendary Catalyst — Shadow)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/rakshasa-pelt_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Shadow</li></ul><p><strong>Associated effects:</strong> Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-rakshasa-pelt",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/rakshasa-pelt",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Shadow"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "cedb4f656ae24c68",
+    "name": "Giant Spider Silk-Gland (Novice Catalyst — Motion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-spider-silk-gland_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Motion</li></ul><p><strong>Associated effects:</strong> Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-giant-spider-silk-gland",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/giant-spider-silk-gland",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Motion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5d6b156ac4b39fd4",
+    "name": "Hippogriff Feather (Seasoned Catalyst — Motion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hippogriff-feather_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Motion</li></ul><p><strong>Associated effects:</strong> Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-hippogriff-feather",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/hippogriff-feather",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Motion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "03099ed0aaf2654d",
+    "name": "Pegasus Pinion (Veteran Catalyst — Motion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/pegasus-pinion_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Motion</li></ul><p><strong>Associated effects:</strong> Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-pegasus-pinion",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/pegasus-pinion",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Motion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "6e940619f318b818",
+    "name": "Bottled Jinni Breath (Heroic Catalyst — Motion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bottled-jinni-breath_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Motion</li></ul><p><strong>Associated effects:</strong> Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-bottled-jinni-breath",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/bottled-jinni-breath",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Motion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "450649812d84ef86",
+    "name": "Nightmare Hoof (Legendary Catalyst — Motion)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nightmare-hoof_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Motion</li></ul><p><strong>Associated effects:</strong> Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-nightmare-hoof",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/nightmare-hoof",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Motion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "a05b06a38465d40e",
+    "name": "Bird of Prey Eye (Novice Catalyst — Insight)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bird-of-prey-eye_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Insight</li></ul><p><strong>Associated effects:</strong> Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-bird-of-prey-eye",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/bird-of-prey-eye",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Insight"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "b11a692f409383e2",
+    "name": "Peryton Antler (Seasoned Catalyst — Insight)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/peryton-antler_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Insight</li></ul><p><strong>Associated effects:</strong> Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-peryton-antler",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/peryton-antler",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Insight"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "0aca1bb36a8ccfbe",
+    "name": "Observer Eye (Veteran Catalyst — Insight)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/observer-eye_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Insight</li></ul><p><strong>Associated effects:</strong> Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-observer-eye",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/observer-eye",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Insight"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "27937ff3d209cbd5",
+    "name": "Cyclops Eye (Heroic Catalyst — Insight)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/cyclops-eye_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Insight</li></ul><p><strong>Associated effects:</strong> Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-cyclops-eye",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/cyclops-eye",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Insight"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "1b425d8ec95998e0",
+    "name": "Beyonder Lens (Legendary Catalyst — Insight)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/beyonder-lens_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Insight</li></ul><p><strong>Associated effects:</strong> Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-beyonder-lens",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/beyonder-lens",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Insight"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5bef2adfd4d32133",
+    "name": "Ghoul Nail (Novice Catalyst — Necrotic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/ghoul-nail_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Necrotic</li></ul><p><strong>Associated effects:</strong> Zombie, summon undead, drain Power Points, curse; death effects. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-ghoul-nail",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/ghoul-nail",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Necrotic"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "813c6f71016c9c66",
+    "name": "Wight Grave-Dust (Seasoned Catalyst — Necrotic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/wight-grave-dust_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Necrotic</li></ul><p><strong>Associated effects:</strong> Zombie, summon undead, drain Power Points, curse; death effects. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-wight-grave-dust",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/wight-grave-dust",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Necrotic"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "70f29228ac9c9778",
+    "name": "Mummy Wrappings (Veteran Catalyst — Necrotic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mummy-wrappings_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Necrotic</li></ul><p><strong>Associated effects:</strong> Zombie, summon undead, drain Power Points, curse; death effects. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-mummy-wrappings",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/mummy-wrappings",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Necrotic"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "9ba274e8d59d62ac",
+    "name": "Draugr Barrow-Iron (Heroic Catalyst — Necrotic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/draugr-barrow-iron_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Necrotic</li></ul><p><strong>Associated effects:</strong> Zombie, summon undead, drain Power Points, curse; death effects. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-draugr-barrow-iron",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/draugr-barrow-iron",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Necrotic"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2aaf92f09d29734a",
+    "name": "Lich Phylactery Shard (Legendary Catalyst — Necrotic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lich-phylactery-shard_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Necrotic</li></ul><p><strong>Associated effects:</strong> Zombie, summon undead, drain Power Points, curse; death effects. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-lich-phylactery-shard",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/lich-phylactery-shard",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Necrotic"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "1367cb30bbcad676",
+    "name": "Saint's Ash (Novice Catalyst — Sacred)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/saints-ash_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Sacred</li></ul><p><strong>Associated effects:</strong> Light, banish, Light Trapping, holy damage, anti-undead. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-saints-ash",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/saints-ash",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Sacred"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "64d36f5f0c1cdc44",
+    "name": "Celestial Down (Seasoned Catalyst — Sacred)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/celestial-down_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Sacred</li></ul><p><strong>Associated effects:</strong> Light, banish, Light Trapping, holy damage, anti-undead. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-celestial-down",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/celestial-down",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Sacred"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "64fa2c16cd153a11",
+    "name": "Consecrated Choir-Glass (Veteran Catalyst — Sacred)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/consecrated-choir-glass_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Sacred</li></ul><p><strong>Associated effects:</strong> Light, banish, Light Trapping, holy damage, anti-undead. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-consecrated-choir-glass",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/consecrated-choir-glass",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Sacred"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e01a6c5bdb7c1bd6",
+    "name": "Celestial Pinion (Heroic Catalyst — Sacred)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/celestial-pinion_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Sacred</li></ul><p><strong>Associated effects:</strong> Light, banish, Light Trapping, holy damage, anti-undead. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-celestial-pinion",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/celestial-pinion",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Sacred"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "94967d4018955352",
+    "name": "Halo Fragment (Legendary Catalyst — Sacred)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/halo-fragment_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Sacred</li></ul><p><strong>Associated effects:</strong> Light, banish, Light Trapping, holy damage, anti-undead. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-halo-fragment",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/halo-fragment",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Sacred"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "2f6441c06753110e",
+    "name": "Imp Horn (Novice Catalyst — Infernal)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/imp-horn_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Infernal</li></ul><p><strong>Associated effects:</strong> Hellfire and Darkness Trapping, summon ally (demonic), corruption. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-imp-horn",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/imp-horn",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Infernal"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "09665c9cc7eaa7b2",
+    "name": "Hellhound Fang (Seasoned Catalyst — Infernal)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hellhound-fang_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Infernal</li></ul><p><strong>Associated effects:</strong> Hellfire and Darkness Trapping, summon ally (demonic), corruption. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-hellhound-fang",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/hellhound-fang",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Infernal"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "1174aa77cacff915",
+    "name": "Demonic Soldier's Brand (Veteran Catalyst — Infernal)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/demonic-soldiers-brand_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Infernal</li></ul><p><strong>Associated effects:</strong> Hellfire and Darkness Trapping, summon ally (demonic), corruption. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-demonic-soldiers-brand",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/demonic-soldiers-brand",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Infernal"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "06775cb20e7e7f84",
+    "name": "Fury Talon (Heroic Catalyst — Infernal)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/fury-talon_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Infernal</li></ul><p><strong>Associated effects:</strong> Hellfire and Darkness Trapping, summon ally (demonic), corruption. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-fury-talon",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/fury-talon",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Infernal"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "aec1bfe55bfeaf71",
+    "name": "Balor Heart-Ember (Legendary Catalyst — Infernal)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/balor-heart-ember_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Infernal</li></ul><p><strong>Associated effects:</strong> Hellfire and Darkness Trapping, summon ally (demonic), corruption. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-balor-heart-ember",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/balor-heart-ember",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Infernal"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "767996207b1e2dca",
+    "name": "Dire Wolf Fang (Novice Catalyst — Wild)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/dire-wolf-fang_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Wild</li></ul><p><strong>Associated effects:</strong> Beast friend, summon animal, shape change; Survival, Riding. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-dire-wolf-fang",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/dire-wolf-fang",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Wild"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "7ee63e64c3d5a792",
+    "name": "Owlbear Plume (Seasoned Catalyst — Wild)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/owlbear-plume_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Wild</li></ul><p><strong>Associated effects:</strong> Beast friend, summon animal, shape change; Survival, Riding. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-owlbear-plume",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/owlbear-plume",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Wild"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e70cd0986aacca58",
+    "name": "Sabre-Tooth Fang (Veteran Catalyst — Wild)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sabre-tooth-fang_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Wild</li></ul><p><strong>Associated effects:</strong> Beast friend, summon animal, shape change; Survival, Riding. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-sabre-tooth-fang",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/sabre-tooth-fang",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Wild"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "ff3a4f1c820b5411",
+    "name": "Nature Spirit Seed (Heroic Catalyst — Wild)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nature-spirit-seed_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Wild</li></ul><p><strong>Associated effects:</strong> Beast friend, summon animal, shape change; Survival, Riding. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-nature-spirit-seed",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/nature-spirit-seed",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Wild"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e2e76b6501b500dc",
+    "name": "Hydra Heart (Legendary Catalyst — Wild)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hydra-heart_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Wild</li></ul><p><strong>Associated effects:</strong> Beast friend, summon animal, shape change; Survival, Riding. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-hydra-heart",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/hydra-heart",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Wild"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "41f3b5e4b66a1743",
+    "name": "Glyph Chalk (Novice Catalyst — Arcane)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/glyph-chalk_e-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li><li><strong>Family:</strong> Arcane</li></ul><p><strong>Associated effects:</strong> Dispel, detect arcana, arcane-skill bonuses, Spellweaver&#x27;s Focus, Wellspring, Power Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-glyph-chalk",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/glyph-chalk",
+        "role": "Catalyst",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Arcane"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "f003457373852b67",
+    "name": "Serpentfolk Mage Scale (Seasoned Catalyst — Arcane)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/serpentfolk-mage-scale_d-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li><li><strong>Family:</strong> Arcane</li></ul><p><strong>Associated effects:</strong> Dispel, detect arcana, arcane-skill bonuses, Spellweaver&#x27;s Focus, Wellspring, Power Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-serpentfolk-mage-scale",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/serpentfolk-mage-scale",
+        "role": "Catalyst",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Arcane"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "4dbe53bbe19fdb6b",
+    "name": "Ogre Mage Tusk (Veteran Catalyst — Arcane)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/ogre-mage-tusk_c-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li><li><strong>Family:</strong> Arcane</li></ul><p><strong>Associated effects:</strong> Dispel, detect arcana, arcane-skill bonuses, Spellweaver&#x27;s Focus, Wellspring, Power Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-ogre-mage-tusk",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/ogre-mage-tusk",
+        "role": "Catalyst",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Arcane"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "a029dd100115f2f1",
+    "name": "Mage Bane Mantle (Heroic Catalyst — Arcane)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mage-bane-mantle_b-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li><li><strong>Family:</strong> Arcane</li></ul><p><strong>Associated effects:</strong> Dispel, detect arcana, arcane-skill bonuses, Spellweaver&#x27;s Focus, Wellspring, Power Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-mage-bane-mantle",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/mage-bane-mantle",
+        "role": "Catalyst",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Arcane"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5133b9422b13dc47",
+    "name": "Great Dragon Heart (Legendary Catalyst — Arcane)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-heart_a-grade.png",
+    "system": {
+      "description": "<p>One per enchantment, matching its Rank and Trapping or effect family.</p><ul><li><strong>Component:</strong> Catalyst</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li><li><strong>Family:</strong> Arcane</li></ul><p><strong>Associated effects:</strong> Dispel, detect arcana, arcane-skill bonuses, Spellweaver&#x27;s Focus, Wellspring, Power Edges. Trappings alone do not grant additional mechanical effects.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-catalysts-great-dragon-heart",
+      "category": "Artifice & Alchemy — Catalysts",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "catalysts/great-dragon-heart",
+        "role": "Catalyst",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false,
+        "family": "Arcane"
+      }
+    },
+    "folder": null
+  }
+]

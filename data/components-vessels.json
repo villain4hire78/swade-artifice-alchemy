@@ -1,0 +1,702 @@
+[
+  {
+    "_id": "20d0cbb14e6f6e54",
+    "name": "Spring-Water Vial (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/spring-water-vial_e-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 5 gp</li><li><strong>Form:</strong> Potion</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-spring-water-vial",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 5,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/spring-water-vial",
+        "role": "Vessel",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 5,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Potion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "113dbe78e56d5674",
+    "name": "Lamp-Oil Base (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/lamp-oil-base_e-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 5 gp</li><li><strong>Form:</strong> Oil</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-lamp-oil-base",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 5,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/lamp-oil-base",
+        "role": "Vessel",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 5,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Oil"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "e19e185411605b2f",
+    "name": "Fired-Clay Flask (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/fired-clay-flask_e-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 5 gp</li><li><strong>Form:</strong> Bomb</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-fired-clay-flask",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 5,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/fired-clay-flask",
+        "role": "Vessel",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 5,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Bomb"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "0f1559e1f886acb0",
+    "name": "Vellum & Iron-Gall Ink (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/vellum-and-iron-gall-ink_e-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 5 gp</li><li><strong>Form:</strong> Scroll</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-vellum-and-iron-gall-ink",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 5,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/vellum-and-iron-gall-ink",
+        "role": "Vessel",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 5,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Scroll"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5e6544459d9dbf8f",
+    "name": "Moonwell Water (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/moonwell-water_d-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 10 gp</li><li><strong>Form:</strong> Potion</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-moonwell-water",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 10,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/moonwell-water",
+        "role": "Vessel",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 10,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Potion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "8e9f8577a8c269d8",
+    "name": "Ambergris Unguent (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/ambergris-unguent_d-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 10 gp</li><li><strong>Form:</strong> Oil</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-ambergris-unguent",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 10,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/ambergris-unguent",
+        "role": "Vessel",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 10,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Oil"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "00eb7d4167a8195a",
+    "name": "Blown-Glass Sphere (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/blown-glass-sphere_d-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 10 gp</li><li><strong>Form:</strong> Bomb</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-blown-glass-sphere",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 10,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/blown-glass-sphere",
+        "role": "Vessel",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 10,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Bomb"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "02c369bdf009858f",
+    "name": "Kidskin & Silver Ink (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/kidskin-and-silver-ink_d-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 10 gp</li><li><strong>Form:</strong> Scroll</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-kidskin-and-silver-ink",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 10,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/kidskin-and-silver-ink",
+        "role": "Vessel",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 10,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Scroll"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "cb1f2438356a0128",
+    "name": "Nymph's Tears (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/nymphs-tears_c-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 25 gp</li><li><strong>Form:</strong> Potion</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-nymphs-tears",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 25,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/nymphs-tears",
+        "role": "Vessel",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 25,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Potion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "3f3a3922b8c55ae5",
+    "name": "Troll-Fat Salve (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/troll-fat-salve_c-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 25 gp</li><li><strong>Form:</strong> Oil</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-troll-fat-salve",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 25,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/troll-fat-salve",
+        "role": "Vessel",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 25,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Oil"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "62ffc15e35b4982f",
+    "name": "Brass Shell (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/brass-shell_c-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 25 gp</li><li><strong>Form:</strong> Bomb</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-brass-shell",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 25,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/brass-shell",
+        "role": "Vessel",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 25,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Bomb"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "9c954bdd5b3fd97f",
+    "name": "Wyvern-Skin Vellum (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/wyvern-skin-vellum_c-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 25 gp</li><li><strong>Form:</strong> Scroll</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-wyvern-skin-vellum",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 25,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/wyvern-skin-vellum",
+        "role": "Vessel",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 25,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Scroll"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "8fc636a47378b565",
+    "name": "Celestial Font Water (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/celestial-font-water_b-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 50 gp</li><li><strong>Form:</strong> Potion</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-celestial-font-water",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 50,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/celestial-font-water",
+        "role": "Vessel",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 50,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Potion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "67eb9fc0916a08ab",
+    "name": "Wyvern Oil (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/wyvern-oil_b-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 50 gp</li><li><strong>Form:</strong> Oil</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-wyvern-oil",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 50,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/wyvern-oil",
+        "role": "Vessel",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 50,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Oil"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "645abc3e7035e575",
+    "name": "Gargoyle-Stone Shell (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/gargoyle-stone-shell_b-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 50 gp</li><li><strong>Form:</strong> Bomb</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-gargoyle-stone-shell",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 50,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/gargoyle-stone-shell",
+        "role": "Vessel",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 50,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Bomb"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "072eb0beaded3642",
+    "name": "Dragonhide Vellum (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/dragonhide-vellum_b-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 50 gp</li><li><strong>Form:</strong> Scroll</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-dragonhide-vellum",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 50,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/dragonhide-vellum",
+        "role": "Vessel",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 50,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Scroll"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "77a83600a8d3fe2c",
+    "name": "Water of the First Spring (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/water-of-the-first-spring_a-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 100 gp</li><li><strong>Form:</strong> Potion</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-water-of-the-first-spring",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 100,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/water-of-the-first-spring",
+        "role": "Vessel",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 100,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Potion"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "21ce62ebdd0c6421",
+    "name": "Dragon Tallow (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/dragon-tallow_a-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 100 gp</li><li><strong>Form:</strong> Oil</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-dragon-tallow",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 100,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/dragon-tallow",
+        "role": "Vessel",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 100,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Oil"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "907a5076dfa80c69",
+    "name": "Adamantine Shell (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/adamantine-shell_a-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 100 gp</li><li><strong>Form:</strong> Bomb</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-adamantine-shell",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 100,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/adamantine-shell",
+        "role": "Vessel",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 100,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Bomb"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "8552fd60395d18d2",
+    "name": "Gold-Leaf Codex Sheet (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-vessels/gold-leaf-codex-sheet_a-grade.png",
+    "system": {
+      "description": "<p>One vessel per consumable, matching its form and Rank.</p><ul><li><strong>Component:</strong> Vessel</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 100 gp</li><li><strong>Form:</strong> Scroll</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-vessels-gold-leaf-codex-sheet",
+      "category": "Artifice & Alchemy — Alchemical Vessels",
+      "quantity": 1,
+      "price": 100,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "vessels/gold-leaf-codex-sheet",
+        "role": "Vessel",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 100,
+        "questOnly": false,
+        "weightSpecified": false,
+        "form": "Scroll"
+      }
+    },
+    "folder": null
+  }
+]

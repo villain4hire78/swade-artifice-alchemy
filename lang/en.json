@@ -1,0 +1,19 @@
+{
+  "swade-artifice-alchemy": {
+    "Ready": "Component library ready. On DEV, run the documented GM initialization command to populate the packs.",
+    "DependencyWarning": "Required crafting dependencies are inactive: {modules}",
+    "GMOnly": "Component administration requires a ready world and a GM.",
+    "WrongSystem": "Requires Foundry VTT 14 and SWADE 6.0.4 or later.",
+    "ActiveGMOnly": "Only the active GM may administer the module's compendiums.",
+    "ReadFailed": "Could not load {path} (HTTP {status}).",
+    "InvalidCatalog": "Invalid component catalog: {detail}.",
+    "PackMissing": "Missing or invalid Item compendium: {pack}.",
+    "AlreadyRunning": "Component initialization is already running in this client.",
+    "Conflict": "Existing or altered document in {pack}: {name}. No automatic overwrites are permitted. Back up and review the pack.",
+    "SchemaMismatch": "The installed SWADE schema does not preserve the expected data for {name}.",
+    "CreateMismatch": "Foundry did not return the expected document IDs in {pack}. Review the pack before retrying.",
+    "ValidationFailed": "The component validation report contains errors.",
+    "Initialized": "Created {created} components; {total} verified in the library.",
+    "InitializationFailed": "Artifice & Alchemy initialization stopped. See the F12 console for details."
+  }
+}

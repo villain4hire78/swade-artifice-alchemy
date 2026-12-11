@@ -1,0 +1,172 @@
+[
+  {
+    "_id": "52f318a2d3ad020d",
+    "name": "Echo Quartz (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/echo-quartz_e-grade.png",
+    "system": {
+      "description": "<p>One per job per power. Duration, Raise, or Recharge is chosen when bound; Raise and Recharge match the power Rank.</p><ul><li><strong>Component:</strong> Amplifier</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 500 gp</li></ul><p>A cloudy crystal that echoes nearby sounds.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifiers-echo-quartz",
+      "category": "Artifice & Alchemy — Amplifiers",
+      "quantity": 1,
+      "price": 500,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifiers/echo-quartz",
+        "role": "Amplifier",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 500,
+        "questOnly": false,
+        "weightSpecified": false
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "f20f54e54e8d10c0",
+    "name": "Chime-Silver Fork (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/chime-silver-fork_d-grade.png",
+    "system": {
+      "description": "<p>One per job per power. Duration, Raise, or Recharge is chosen when bound; Raise and Recharge match the power Rank.</p><ul><li><strong>Component:</strong> Amplifier</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 1,000 gp</li></ul><p>A silver fork whose tone lingers after a strike.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifiers-chime-silver-fork",
+      "category": "Artifice & Alchemy — Amplifiers",
+      "quantity": 1,
+      "price": 1000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifiers/chime-silver-fork",
+        "role": "Amplifier",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 1000,
+        "questOnly": false,
+        "weightSpecified": false
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "dbb5f487bf750581",
+    "name": "Resonant Moonstone (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/resonant-moonstone_c-grade.png",
+    "system": {
+      "description": "<p>One per job per power. Duration, Raise, or Recharge is chosen when bound; Raise and Recharge match the power Rank.</p><ul><li><strong>Component:</strong> Amplifier</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 2,000 gp</li></ul><p>A stone that retains the glow of an ended spell.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifiers-resonant-moonstone",
+      "category": "Artifice & Alchemy — Amplifiers",
+      "quantity": 1,
+      "price": 2000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifiers/resonant-moonstone",
+        "role": "Amplifier",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 2000,
+        "questOnly": false,
+        "weightSpecified": false
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "842eff49af7e3e0c",
+    "name": "Thunderglass Lens (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/thunderglass-lens_b-grade.png",
+    "system": {
+      "description": "<p>One per job per power. Duration, Raise, or Recharge is chosen when bound; Raise and Recharge match the power Rank.</p><ul><li><strong>Component:</strong> Amplifier</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 4,000 gp</li></ul><p>Fused glass that concentrates the energy passing through it.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifiers-thunderglass-lens",
+      "category": "Artifice & Alchemy — Amplifiers",
+      "quantity": 1,
+      "price": 4000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifiers/thunderglass-lens",
+        "role": "Amplifier",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 4000,
+        "questOnly": false,
+        "weightSpecified": false
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "95dfdcac1b265271",
+    "name": "Eternity Gyre (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/eternity-gyre_a-grade.png",
+    "system": {
+      "description": "<p>One per job per power. Duration, Raise, or Recharge is chosen when bound; Raise and Recharge match the power Rank.</p><ul><li><strong>Component:</strong> Amplifier</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 8,000 gp</li></ul><p>Interlocked bands that turn continuously.</p>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifiers-eternity-gyre",
+      "category": "Artifice & Alchemy — Amplifiers",
+      "quantity": 1,
+      "price": 8000,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifiers/eternity-gyre",
+        "role": "Amplifier",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 8000,
+        "questOnly": false,
+        "weightSpecified": false
+      }
+    },
+    "folder": null
+  }
+]

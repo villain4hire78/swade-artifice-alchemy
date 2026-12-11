@@ -1,0 +1,177 @@
+[
+  {
+    "_id": "7dae5119fda2d0a3",
+    "name": "Echo Quartz essence (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/echo-quartz-essence_e-grade.png",
+    "system": {
+      "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 20 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifier-essences-echo-quartz-essence",
+      "category": "Artifice & Alchemy — Amplifier Essences",
+      "quantity": 1,
+      "price": 20,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifier-essences/echo-quartz-essence",
+        "role": "Amplifier Essence",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 20,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "amplifiers/echo-quartz"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "ddf1137e46985ffb",
+    "name": "Chime-Silver Fork essence (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/chime-silver-fork-essence_d-grade.png",
+    "system": {
+      "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 40 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifier-essences-chime-silver-fork-essence",
+      "category": "Artifice & Alchemy — Amplifier Essences",
+      "quantity": 1,
+      "price": 40,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifier-essences/chime-silver-fork-essence",
+        "role": "Amplifier Essence",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 40,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "amplifiers/chime-silver-fork"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "81fb5b0e890091f8",
+    "name": "Resonant Moonstone essence (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/resonant-moonstone-essence_c-grade.png",
+    "system": {
+      "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 100 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifier-essences-resonant-moonstone-essence",
+      "category": "Artifice & Alchemy — Amplifier Essences",
+      "quantity": 1,
+      "price": 100,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifier-essences/resonant-moonstone-essence",
+        "role": "Amplifier Essence",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 100,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "amplifiers/resonant-moonstone"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "5beb3a0483774a07",
+    "name": "Thunderglass Lens essence (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/thunderglass-lens-essence_b-grade.png",
+    "system": {
+      "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 200 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifier-essences-thunderglass-lens-essence",
+      "category": "Artifice & Alchemy — Amplifier Essences",
+      "quantity": 1,
+      "price": 200,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifier-essences/thunderglass-lens-essence",
+        "role": "Amplifier Essence",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 200,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "amplifiers/thunderglass-lens"
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "fa6af880189bb6a7",
+    "name": "Eternity Gyre essence (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/eternity-gyre-essence_a-grade.png",
+    "system": {
+      "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 400 gp</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-amplifier-essences-eternity-gyre-essence",
+      "category": "Artifice & Alchemy — Amplifier Essences",
+      "quantity": 1,
+      "price": 400,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "amplifier-essences/eternity-gyre-essence",
+        "role": "Amplifier Essence",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 400,
+        "questOnly": false,
+        "weightSpecified": false,
+        "parentComponentKey": "amplifiers/eternity-gyre"
+      }
+    },
+    "folder": null
+  }
+]

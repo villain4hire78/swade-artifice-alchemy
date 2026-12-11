@@ -1,0 +1,177 @@
+[
+  {
+    "_id": "c1ee200ff266808e",
+    "name": "Glimmer Shard (Novice)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/glimmer-shard_e-grade.png",
+    "system": {
+      "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 300 gp</li><li><strong>Reservoir capacity:</strong> 10 PP</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagents-glimmer-shard",
+      "category": "Artifice & Alchemy — Reagents",
+      "quantity": 1,
+      "price": 300,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagents/glimmer-shard",
+        "role": "Reagent",
+        "rank": "Novice",
+        "rankNumber": 1,
+        "grade": "E",
+        "priceGp": 300,
+        "questOnly": false,
+        "weightSpecified": false,
+        "reservoirPP": 10
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "55fc37cc3026830e",
+    "name": "Aetherite (Seasoned)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/aetherite_d-grade.png",
+    "system": {
+      "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 600 gp</li><li><strong>Reservoir capacity:</strong> 25 PP</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagents-aetherite",
+      "category": "Artifice & Alchemy — Reagents",
+      "quantity": 1,
+      "price": 600,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagents/aetherite",
+        "role": "Reagent",
+        "rank": "Seasoned",
+        "rankNumber": 2,
+        "grade": "D",
+        "priceGp": 600,
+        "questOnly": false,
+        "weightSpecified": false,
+        "reservoirPP": 25
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "ecdb2e43e7ba29d7",
+    "name": "Arcanite Prism (Veteran)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/arcanite-prism_c-grade.png",
+    "system": {
+      "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 1,200 gp</li><li><strong>Reservoir capacity:</strong> 50 PP</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagents-arcanite-prism",
+      "category": "Artifice & Alchemy — Reagents",
+      "quantity": 1,
+      "price": 1200,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagents/arcanite-prism",
+        "role": "Reagent",
+        "rank": "Veteran",
+        "rankNumber": 3,
+        "grade": "C",
+        "priceGp": 1200,
+        "questOnly": false,
+        "weightSpecified": false,
+        "reservoirPP": 50
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "d1fe6df703b24897",
+    "name": "Starheart Sapphire (Heroic)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/starheart-sapphire_b-grade.png",
+    "system": {
+      "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 2,400 gp</li><li><strong>Reservoir capacity:</strong> 80 PP</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagents-starheart-sapphire",
+      "category": "Artifice & Alchemy — Reagents",
+      "quantity": 1,
+      "price": 2400,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagents/starheart-sapphire",
+        "role": "Reagent",
+        "rank": "Heroic",
+        "rankNumber": 4,
+        "grade": "B",
+        "priceGp": 2400,
+        "questOnly": false,
+        "weightSpecified": false,
+        "reservoirPP": 80
+      }
+    },
+    "folder": null
+  },
+  {
+    "_id": "6b12835c6125ea57",
+    "name": "Primordial Diamond (Legendary)",
+    "type": "gear",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/primordial-diamond_a-grade.png",
+    "system": {
+      "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 4,800 gp</li><li><strong>Reservoir capacity:</strong> 100 PP</li></ul>",
+      "source": "Artifice & Alchemy",
+      "swid": "swade-artifice-alchemy-reagents-primordial-diamond",
+      "category": "Artifice & Alchemy — Reagents",
+      "quantity": 1,
+      "price": 4800,
+      "weight": 0,
+      "equippable": false,
+      "isAmmo": false,
+      "isArcaneDevice": false
+    },
+    "effects": [],
+    "flags": {
+      "swade-artifice-alchemy": {
+        "schemaVersion": 1,
+        "kind": "component",
+        "key": "reagents/primordial-diamond",
+        "role": "Reagent",
+        "rank": "Legendary",
+        "rankNumber": 5,
+        "grade": "A",
+        "priceGp": 4800,
+        "questOnly": false,
+        "weightSpecified": false,
+        "reservoirPP": 100
+      }
+    },
+    "folder": null
+  }
+]
