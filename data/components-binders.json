@@ -3,7 +3,7 @@
     "_id": "30b4918588ae35b1",
     "name": "Rune-Temper Oil (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/rune-temper-oil_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/rune-temper-oil_normal.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 200 gp</li><li><strong>Form:</strong> Weapon</li></ul>",
       "source": "Artifice & Alchemy",
@@ -38,7 +38,7 @@
     "_id": "5e80ff6ee847846a",
     "name": "Warding Lacquer (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/warding-lacquer_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/warding-lacquer_normal.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 200 gp</li><li><strong>Form:</strong> Armor</li></ul>",
       "source": "Artifice & Alchemy",
@@ -73,7 +73,7 @@
     "_id": "59437da6b7c55b11",
     "name": "Silver Filigree (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/silver-filigree_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/silver-filigree_normal.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 200 gp</li><li><strong>Form:</strong> Jewelry</li></ul>",
       "source": "Artifice & Alchemy",
@@ -108,7 +108,7 @@
     "_id": "1604a34de8c8dd61",
     "name": "Giant Spider Silk (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/giant-spider-silk_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/giant-spider-silk_normal.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 200 gp</li><li><strong>Form:</strong> Clothing</li></ul>",
       "source": "Artifice & Alchemy",
@@ -143,7 +143,7 @@
     "_id": "657f26d287817e21",
     "name": "Rowan Core (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/rowan-core_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/rowan-core_normal.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 200 gp</li><li><strong>Form:</strong> Focus</li></ul>",
       "source": "Artifice & Alchemy",
@@ -178,7 +178,7 @@
     "_id": "1fc90a221bac341c",
     "name": "Squid-Ink Sigils (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/squid-ink-sigils_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/squid-ink-sigils_normal.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 200 gp</li><li><strong>Form:</strong> Wondrous</li></ul>",
       "source": "Artifice & Alchemy",
@@ -213,7 +213,7 @@
     "_id": "79b18727babc4371",
     "name": "Troll-Blood Quench (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/troll-blood-quench_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/troll-blood-quench_novice.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Form:</strong> Weapon</li></ul>",
       "source": "Artifice & Alchemy",
@@ -248,7 +248,7 @@
     "_id": "582cb2f67faa16c6",
     "name": "Cold-Iron Rivets (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/cold-iron-rivets_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/cold-iron-rivets_novice.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Form:</strong> Armor</li></ul>",
       "source": "Artifice & Alchemy",
@@ -283,7 +283,7 @@
     "_id": "8860d5e5338a67ad",
     "name": "Moonsilver Setting (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonsilver-setting_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonsilver-setting_novice.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Form:</strong> Jewelry</li></ul>",
       "source": "Artifice & Alchemy",
@@ -318,7 +318,7 @@
     "_id": "5817085524831ab0",
     "name": "Arachne Silk (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/arachne-silk_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/arachne-silk_novice.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Form:</strong> Clothing</li></ul>",
       "source": "Artifice & Alchemy",
@@ -353,7 +353,7 @@
     "_id": "c16cc5179baf4328",
     "name": "Wyvern-Sinew Core (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/wyvern-sinew-core_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/wyvern-sinew-core_novice.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Form:</strong> Focus</li></ul>",
       "source": "Artifice & Alchemy",
@@ -388,7 +388,7 @@
     "_id": "c286cf267616ff21",
     "name": "Octopus-Ink Sigils (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/octopus-ink-sigils_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/octopus-ink-sigils_novice.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 400 gp</li><li><strong>Form:</strong> Wondrous</li></ul>",
       "source": "Artifice & Alchemy",
@@ -423,7 +423,7 @@
     "_id": "ba0f76b528f5c22c",
     "name": "Starsilver Inlay (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/starsilver-inlay_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/starsilver-inlay_seasoned.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 800 gp</li><li><strong>Form:</strong> Weapon</li></ul>",
       "source": "Artifice & Alchemy",
@@ -458,7 +458,7 @@
     "_id": "52538ecc22c6c4e2",
     "name": "Mithral Lacing (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/mithral-lacing_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/mithral-lacing_seasoned.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 800 gp</li><li><strong>Form:</strong> Armor</li></ul>",
       "source": "Artifice & Alchemy",
@@ -493,7 +493,7 @@
     "_id": "c56535feb8bc4c46",
     "name": "Electrum Starsetting (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/electrum-starsetting_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/electrum-starsetting_seasoned.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 800 gp</li><li><strong>Form:</strong> Jewelry</li></ul>",
       "source": "Artifice & Alchemy",
@@ -528,7 +528,7 @@
     "_id": "f33e41cd64f835e2",
     "name": "Spider-Folk Weave (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/spider-folk-weave_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/spider-folk-weave_seasoned.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 800 gp</li><li><strong>Form:</strong> Clothing</li></ul>",
       "source": "Artifice & Alchemy",
@@ -563,7 +563,7 @@
     "_id": "8c31585cc5173b0d",
     "name": "Young Tree Heartwood Core (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/young-tree-heartwood-core_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/young-tree-heartwood-core_seasoned.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 800 gp</li><li><strong>Form:</strong> Focus</li></ul>",
       "source": "Artifice & Alchemy",
@@ -598,7 +598,7 @@
     "_id": "4e11fdbc06c355bc",
     "name": "Basilisk-Blood Sigils (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/basilisk-blood-sigils_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/basilisk-blood-sigils_seasoned.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 800 gp</li><li><strong>Form:</strong> Wondrous</li></ul>",
       "source": "Artifice & Alchemy",
@@ -633,7 +633,7 @@
     "_id": "02036c5112c4c18b",
     "name": "Dragon's-Blood Quench (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragons-blood-quench_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragons-blood-quench_veteran.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 1,600 gp</li><li><strong>Form:</strong> Weapon</li></ul>",
       "source": "Artifice & Alchemy",
@@ -668,7 +668,7 @@
     "_id": "e939bdce232cb9e8",
     "name": "Dragonhide Lining (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragonhide-lining_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragonhide-lining_veteran.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 1,600 gp</li><li><strong>Form:</strong> Armor</li></ul>",
       "source": "Artifice & Alchemy",
@@ -703,7 +703,7 @@
     "_id": "6b6f6f389e2a4567",
     "name": "Platinum Sigil-Setting (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/platinum-sigil-setting_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/platinum-sigil-setting_veteran.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 1,600 gp</li><li><strong>Form:</strong> Jewelry</li></ul>",
       "source": "Artifice & Alchemy",
@@ -738,7 +738,7 @@
     "_id": "fb16dc940f0c6ac9",
     "name": "Moonweave Silk (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonweave-silk_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonweave-silk_veteran.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 1,600 gp</li><li><strong>Form:</strong> Clothing</li></ul>",
       "source": "Artifice & Alchemy",
@@ -773,7 +773,7 @@
     "_id": "742f1fbbdac46c5e",
     "name": "Dragon Heartstring Core (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragon-heartstring-core_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragon-heartstring-core_veteran.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 1,600 gp</li><li><strong>Form:</strong> Focus</li></ul>",
       "source": "Artifice & Alchemy",
@@ -808,7 +808,7 @@
     "_id": "9c823b48e06b8bc5",
     "name": "Phoenix-Quill Sigils (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/phoenix-quill-sigils_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/phoenix-quill-sigils_veteran.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 1,600 gp</li><li><strong>Form:</strong> Wondrous</li></ul>",
       "source": "Artifice & Alchemy",
@@ -843,7 +843,7 @@
     "_id": "6975870a391d8af4",
     "name": "Adamantine Rune-Wire (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/adamantine-rune-wire_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/adamantine-rune-wire_heroic.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 3,200 gp</li><li><strong>Form:</strong> Weapon</li></ul>",
       "source": "Artifice & Alchemy",
@@ -878,7 +878,7 @@
     "_id": "ffd23c0cde3d7506",
     "name": "Titan-Sinew Lacing (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/titan-sinew-lacing_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/titan-sinew-lacing_heroic.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 3,200 gp</li><li><strong>Form:</strong> Armor</li></ul>",
       "source": "Artifice & Alchemy",
@@ -913,7 +913,7 @@
     "_id": "d7e9ab1b1a07aac3",
     "name": "Orichalcum Setting (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/orichalcum-setting_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/orichalcum-setting_heroic.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 3,200 gp</li><li><strong>Form:</strong> Jewelry</li></ul>",
       "source": "Artifice & Alchemy",
@@ -948,7 +948,7 @@
     "_id": "bbfb9adb77f27edb",
     "name": "Starlight Weave (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/starlight-weave_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/starlight-weave_heroic.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 3,200 gp</li><li><strong>Form:</strong> Clothing</li></ul>",
       "source": "Artifice & Alchemy",
@@ -983,7 +983,7 @@
     "_id": "efe6cb30365bbf3f",
     "name": "Great Tree Heartwood Core (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/great-tree-heartwood-core_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/great-tree-heartwood-core_heroic.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 3,200 gp</li><li><strong>Form:</strong> Focus</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1018,7 +1018,7 @@
     "_id": "edd4b39ab92bc7c4",
     "name": "Living-Gold Sigils (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/living-gold-sigils_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-binders/living-gold-sigils_heroic.png",
     "system": {
       "description": "<p>One per enchantment, matching its Rank and the item form.</p><ul><li><strong>Component:</strong> Binder</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 3,200 gp</li><li><strong>Form:</strong> Wondrous</li></ul>",
       "source": "Artifice & Alchemy",

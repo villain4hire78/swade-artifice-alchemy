@@ -3,7 +3,7 @@
     "_id": "7dae5119fda2d0a3",
     "name": "Echo Quartz essence (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/echo-quartz-essence_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/echo-quartz-essence_normal.png",
     "system": {
       "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 20 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -38,7 +38,7 @@
     "_id": "ddf1137e46985ffb",
     "name": "Chime-Silver Fork essence (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/chime-silver-fork-essence_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/chime-silver-fork-essence_novice.png",
     "system": {
       "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 40 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -73,7 +73,7 @@
     "_id": "81fb5b0e890091f8",
     "name": "Resonant Moonstone essence (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/resonant-moonstone-essence_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/resonant-moonstone-essence_seasoned.png",
     "system": {
       "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 100 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -108,7 +108,7 @@
     "_id": "5beb3a0483774a07",
     "name": "Thunderglass Lens essence (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/thunderglass-lens-essence_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/thunderglass-lens-essence_veteran.png",
     "system": {
       "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 200 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -143,7 +143,7 @@
     "_id": "fa6af880189bb6a7",
     "name": "Eternity Gyre essence (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/eternity-gyre-essence_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/eternity-gyre-essence_heroic.png",
     "system": {
       "description": "<p>One per job per consumable; duration or raise only. No permanence or recharge. Raise matches the power Rank.</p><ul><li><strong>Component:</strong> Amplifier Essence</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 400 gp</li></ul>",
       "source": "Artifice & Alchemy",

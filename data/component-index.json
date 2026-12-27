@@ -6,7 +6,7 @@
     "name": "Small Fire Elemental Cinder (Novice Catalyst — Flame)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-fire-elemental-cinder_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-fire-elemental-cinder_normal.png"
   },
   "catalyst-doses/small-fire-elemental-cinder-dose": {
     "id": "6b26c7e9ceabccea",
@@ -15,7 +15,7 @@
     "name": "Small Fire Elemental Cinder (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-fire-elemental-cinder_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-fire-elemental-cinder_normal.png"
   },
   "catalysts/fire-salamander-scale": {
     "id": "079047cd344fdb49",
@@ -24,7 +24,7 @@
     "name": "Fire Salamander Scale (Seasoned Catalyst — Flame)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/fire-salamander-scale_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/fire-salamander-scale_novice.png"
   },
   "catalyst-doses/fire-salamander-scale-dose": {
     "id": "55232f952a3c2547",
@@ -33,7 +33,7 @@
     "name": "Fire Salamander Scale (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fire-salamander-scale_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fire-salamander-scale_novice.png"
   },
   "catalysts/lava-golem-core": {
     "id": "390d5de7d620dc88",
@@ -42,7 +42,7 @@
     "name": "Lava Golem Core (Veteran Catalyst — Flame)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lava-golem-core_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lava-golem-core_seasoned.png"
   },
   "catalyst-doses/lava-golem-core-dose": {
     "id": "ff09b969b191fd3b",
@@ -51,7 +51,7 @@
     "name": "Lava Golem Core (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lava-golem-core_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lava-golem-core_seasoned.png"
   },
   "catalysts/elder-fire-elemental-heartcoal": {
     "id": "d94be880dd4d3ccc",
@@ -60,7 +60,7 @@
     "name": "Elder Fire Elemental Heartcoal (Heroic Catalyst — Flame)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-fire-elemental-heartcoal_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-fire-elemental-heartcoal_veteran.png"
   },
   "catalyst-doses/elder-fire-elemental-heartcoal-dose": {
     "id": "8771f2a5f49edc2d",
@@ -69,7 +69,7 @@
     "name": "Elder Fire Elemental Heartcoal (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_veteran.png"
   },
   "catalysts/phoenix-pyre-ash": {
     "id": "5022b96f3a8207a0",
@@ -78,7 +78,7 @@
     "name": "Phoenix Pyre-Ash (Legendary Catalyst — Flame)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/phoenix-pyre-ash_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/phoenix-pyre-ash_heroic.png"
   },
   "catalyst-doses/phoenix-pyre-ash-dose": {
     "id": "189759ec8b6d9c11",
@@ -87,7 +87,7 @@
     "name": "Phoenix Pyre-Ash (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/phoenix-pyre-ash_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/phoenix-pyre-ash_heroic.png"
   },
   "catalysts/frost-wolf-fang": {
     "id": "061d03ebe1728d30",
@@ -96,7 +96,7 @@
     "name": "Frost Wolf Fang (Novice Catalyst — Frost)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-wolf-fang_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-wolf-fang_normal.png"
   },
   "catalyst-doses/frost-wolf-fang-dose": {
     "id": "5497802eb0799b98",
@@ -105,7 +105,7 @@
     "name": "Frost Wolf Fang (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-wolf-fang_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-wolf-fang_normal.png"
   },
   "catalysts/yeti-rimehair": {
     "id": "7288407e23c4a284",
@@ -114,7 +114,7 @@
     "name": "Yeti Rimehair (Seasoned Catalyst — Frost)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/yeti-rimehair_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/yeti-rimehair_novice.png"
   },
   "catalyst-doses/yeti-rimehair-dose": {
     "id": "95ec347f84c3deed",
@@ -123,7 +123,7 @@
     "name": "Yeti Rimehair (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/yeti-rimehair_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/yeti-rimehair_novice.png"
   },
   "catalysts/frost-mammoth-ivory": {
     "id": "8f02cc96677c1978",
@@ -132,7 +132,7 @@
     "name": "Frost Mammoth Ivory (Veteran Catalyst — Frost)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-mammoth-ivory_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-mammoth-ivory_seasoned.png"
   },
   "catalyst-doses/frost-mammoth-ivory-dose": {
     "id": "773a833b85140def",
@@ -141,7 +141,7 @@
     "name": "Frost Mammoth Ivory (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-mammoth-ivory_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-mammoth-ivory_seasoned.png"
   },
   "catalysts/frost-giant-heart-ice": {
     "id": "453629a2d2fa60dc",
@@ -150,7 +150,7 @@
     "name": "Frost Giant Heart-Ice (Heroic Catalyst — Frost)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-giant-heart-ice_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/frost-giant-heart-ice_veteran.png"
   },
   "catalyst-doses/frost-giant-heart-ice-dose": {
     "id": "e49340faf32c635b",
@@ -159,7 +159,7 @@
     "name": "Frost Giant Heart-Ice (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-giant-heart-ice_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-giant-heart-ice_veteran.png"
   },
   "catalysts/great-dragon-rime-scale": {
     "id": "34088b034653cf72",
@@ -168,7 +168,7 @@
     "name": "Great Dragon Rime-Scale (Legendary Catalyst — Frost)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-rime-scale_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-rime-scale_heroic.png"
   },
   "catalyst-doses/great-dragon-rime-scale-dose": {
     "id": "4e847062243d271f",
@@ -177,7 +177,7 @@
     "name": "Great Dragon Rime-Scale (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-rime-scale_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-rime-scale_heroic.png"
   },
   "catalysts/small-air-elemental-mote": {
     "id": "916b7ff6e8463de3",
@@ -186,7 +186,7 @@
     "name": "Small Air Elemental Mote (Novice Catalyst — Storm)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-air-elemental-mote_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-air-elemental-mote_normal.png"
   },
   "catalyst-doses/small-air-elemental-mote-dose": {
     "id": "6dbe2c62300db23d",
@@ -195,7 +195,7 @@
     "name": "Small Air Elemental Mote (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-air-elemental-mote_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-air-elemental-mote_normal.png"
   },
   "catalysts/air-elemental-vortex-core": {
     "id": "67c86630ed0806bd",
@@ -204,7 +204,7 @@
     "name": "Air Elemental Vortex Core (Seasoned Catalyst — Storm)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/air-elemental-vortex-core_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/air-elemental-vortex-core_novice.png"
   },
   "catalyst-doses/air-elemental-vortex-core-dose": {
     "id": "3dee351741327117",
@@ -213,7 +213,7 @@
     "name": "Air Elemental Vortex Core (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/air-elemental-vortex-core_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/air-elemental-vortex-core_novice.png"
   },
   "catalysts/roc-pinion": {
     "id": "34c5307ddf6166d4",
@@ -222,7 +222,7 @@
     "name": "Roc Pinion (Veteran Catalyst — Storm)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/roc-pinion_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/roc-pinion_seasoned.png"
   },
   "catalyst-doses/roc-pinion-dose": {
     "id": "324dd25e80d477be",
@@ -231,7 +231,7 @@
     "name": "Roc Pinion (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/roc-pinion_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/roc-pinion_seasoned.png"
   },
   "catalysts/elder-air-elemental-eye": {
     "id": "a38a3c3ed5f5df35",
@@ -240,7 +240,7 @@
     "name": "Elder Air Elemental Eye (Heroic Catalyst — Storm)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-air-elemental-eye_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-air-elemental-eye_veteran.png"
   },
   "catalyst-doses/elder-air-elemental-eye-dose": {
     "id": "df825297975c7ce7",
@@ -249,7 +249,7 @@
     "name": "Elder Air Elemental Eye (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-air-elemental-eye_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-air-elemental-eye_veteran.png"
   },
   "catalysts/storm-giant-thunder-heart": {
     "id": "123911c2d989deb2",
@@ -258,7 +258,7 @@
     "name": "Storm Giant Thunder-Heart (Legendary Catalyst — Storm)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/storm-giant-thunder-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/storm-giant-thunder-heart_heroic.png"
   },
   "catalyst-doses/storm-giant-thunder-heart-dose": {
     "id": "f481f8ff6836da19",
@@ -267,7 +267,7 @@
     "name": "Storm Giant Thunder-Heart (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/storm-giant-thunder-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/storm-giant-thunder-heart_heroic.png"
   },
   "catalysts/small-earth-elemental-geode": {
     "id": "5a6aa1b074762e59",
@@ -276,7 +276,7 @@
     "name": "Small Earth Elemental Geode (Novice Catalyst — Stone)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-earth-elemental-geode_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-earth-elemental-geode_normal.png"
   },
   "catalyst-doses/small-earth-elemental-geode-dose": {
     "id": "628e361821b8dbd8",
@@ -285,7 +285,7 @@
     "name": "Small Earth Elemental Geode (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-earth-elemental-geode_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-earth-elemental-geode_normal.png"
   },
   "catalysts/stone-gargoyle-grit": {
     "id": "5310b99a6b55e87b",
@@ -294,7 +294,7 @@
     "name": "Stone Gargoyle Grit (Seasoned Catalyst — Stone)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/stone-gargoyle-grit_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/stone-gargoyle-grit_novice.png"
   },
   "catalyst-doses/stone-gargoyle-grit-dose": {
     "id": "583c553f7ee0debb",
@@ -303,7 +303,7 @@
     "name": "Stone Gargoyle Grit (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-gargoyle-grit_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-gargoyle-grit_novice.png"
   },
   "catalysts/basilisk-eye": {
     "id": "73486879fb736696",
@@ -312,7 +312,7 @@
     "name": "Basilisk Eye (Veteran Catalyst — Stone)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/basilisk-eye_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/basilisk-eye_seasoned.png"
   },
   "catalyst-doses/basilisk-eye-dose": {
     "id": "9a301858ec4c496b",
@@ -321,7 +321,7 @@
     "name": "Basilisk Eye (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/basilisk-eye_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/basilisk-eye_seasoned.png"
   },
   "catalysts/stone-golem-core": {
     "id": "776649d6f359a566",
@@ -330,7 +330,7 @@
     "name": "Stone Golem Core (Heroic Catalyst — Stone)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/stone-golem-core_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/stone-golem-core_veteran.png"
   },
   "catalyst-doses/stone-golem-core-dose": {
     "id": "48bdc6e1b6a791e6",
@@ -339,7 +339,7 @@
     "name": "Stone Golem Core (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-golem-core_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-golem-core_veteran.png"
   },
   "catalysts/elder-earth-elemental-heart": {
     "id": "5b20976af3e64b00",
@@ -348,7 +348,7 @@
     "name": "Elder Earth Elemental Heart (Legendary Catalyst — Stone)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-earth-elemental-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-earth-elemental-heart_heroic.png"
   },
   "catalyst-doses/elder-earth-elemental-heart-dose": {
     "id": "cb4abb78382dfcaa",
@@ -357,7 +357,7 @@
     "name": "Elder Earth Elemental Heart (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-earth-elemental-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-earth-elemental-heart_heroic.png"
   },
   "catalysts/small-water-elemental-pearl": {
     "id": "795a93fb2014d29d",
@@ -366,7 +366,7 @@
     "name": "Small Water Elemental Pearl (Novice Catalyst — Tide)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-water-elemental-pearl_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/small-water-elemental-pearl_normal.png"
   },
   "catalyst-doses/small-water-elemental-pearl-dose": {
     "id": "dc0a18662d5de7d2",
@@ -375,7 +375,7 @@
     "name": "Small Water Elemental Pearl (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-water-elemental-pearl_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-water-elemental-pearl_normal.png"
   },
   "catalysts/mermaid-scale": {
     "id": "e9d155bb75a6fc61",
@@ -384,7 +384,7 @@
     "name": "Mermaid Scale (Seasoned Catalyst — Tide)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mermaid-scale_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mermaid-scale_novice.png"
   },
   "catalyst-doses/mermaid-scale-dose": {
     "id": "bb1b4e95cfdbe91b",
@@ -393,7 +393,7 @@
     "name": "Mermaid Scale (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mermaid-scale_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mermaid-scale_novice.png"
   },
   "catalysts/giant-octopus-ink-sac": {
     "id": "e9ec453bf08f099e",
@@ -402,7 +402,7 @@
     "name": "Giant Octopus Ink-Sac (Veteran Catalyst — Tide)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-octopus-ink-sac_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-octopus-ink-sac_seasoned.png"
   },
   "catalyst-doses/giant-octopus-ink-sac-dose": {
     "id": "c008a4e5d096b238",
@@ -411,7 +411,7 @@
     "name": "Giant Octopus Ink-Sac (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-octopus-ink-sac_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-octopus-ink-sac_seasoned.png"
   },
   "catalysts/elder-water-elemental-pearl": {
     "id": "635e5eb4b270ab29",
@@ -420,7 +420,7 @@
     "name": "Elder Water Elemental Pearl (Heroic Catalyst — Tide)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-water-elemental-pearl_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/elder-water-elemental-pearl_veteran.png"
   },
   "catalyst-doses/elder-water-elemental-pearl-dose": {
     "id": "755022334fd2a877",
@@ -429,7 +429,7 @@
     "name": "Elder Water Elemental Pearl (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-water-elemental-pearl_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-water-elemental-pearl_veteran.png"
   },
   "catalysts/sea-serpent-heart-pearl": {
     "id": "53cf9e39889c6bd3",
@@ -438,7 +438,7 @@
     "name": "Sea Serpent Heart-Pearl (Legendary Catalyst — Tide)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sea-serpent-heart-pearl_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sea-serpent-heart-pearl_heroic.png"
   },
   "catalyst-doses/sea-serpent-heart-pearl-dose": {
     "id": "65944755c9fdb840",
@@ -447,7 +447,7 @@
     "name": "Sea Serpent Heart-Pearl (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_heroic.png"
   },
   "catalysts/slime-residue": {
     "id": "a17a5ec40f8241f8",
@@ -456,7 +456,7 @@
     "name": "Slime Residue (Novice Catalyst — Corrosion)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/slime-residue_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/slime-residue_normal.png"
   },
   "catalyst-doses/slime-residue-dose": {
     "id": "4bb6d2a3eb25204d",
@@ -465,7 +465,7 @@
     "name": "Slime Residue (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/slime-residue_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/slime-residue_normal.png"
   },
   "catalysts/gelatinous-cube-core": {
     "id": "40d4e70228e7d308",
@@ -474,7 +474,7 @@
     "name": "Gelatinous Cube Core (Seasoned Catalyst — Corrosion)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/gelatinous-cube-core_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/gelatinous-cube-core_novice.png"
   },
   "catalyst-doses/gelatinous-cube-core-dose": {
     "id": "d718bc4c3e504bcd",
@@ -483,7 +483,7 @@
     "name": "Gelatinous Cube Core (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/gelatinous-cube-core_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/gelatinous-cube-core_novice.png"
   },
   "catalysts/rust-monster-antenna": {
     "id": "cd23984c8612a30a",
@@ -492,7 +492,7 @@
     "name": "Rust Monster Antenna (Veteran Catalyst — Corrosion)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/rust-monster-antenna_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/rust-monster-antenna_seasoned.png"
   },
   "catalyst-doses/rust-monster-antenna-dose": {
     "id": "73e365d7958a2b6b",
@@ -501,7 +501,7 @@
     "name": "Rust Monster Antenna (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rust-monster-antenna_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rust-monster-antenna_seasoned.png"
   },
   "catalysts/giant-spider-queen-venom": {
     "id": "2eea5e84fb7ddbee",
@@ -510,7 +510,7 @@
     "name": "Giant Spider Queen Venom (Heroic Catalyst — Corrosion)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-spider-queen-venom_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-spider-queen-venom_veteran.png"
   },
   "catalyst-doses/giant-spider-queen-venom-dose": {
     "id": "dbe05c7342d8cb8a",
@@ -519,7 +519,7 @@
     "name": "Giant Spider Queen Venom (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-queen-venom_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-queen-venom_veteran.png"
   },
   "catalysts/great-dragon-bile": {
     "id": "12fa8b32256deaf9",
@@ -528,7 +528,7 @@
     "name": "Great Dragon Bile (Legendary Catalyst — Corrosion)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-bile_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-bile_heroic.png"
   },
   "catalyst-doses/great-dragon-bile-dose": {
     "id": "2dc2d655d231bdce",
@@ -537,7 +537,7 @@
     "name": "Great Dragon Bile (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-bile_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-bile_heroic.png"
   },
   "catalysts/giant-crab-chitin": {
     "id": "1bf22b75c6db3b50",
@@ -546,7 +546,7 @@
     "name": "Giant Crab Chitin (Novice Catalyst — Warding)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-crab-chitin_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-crab-chitin_normal.png"
   },
   "catalyst-doses/giant-crab-chitin-dose": {
     "id": "fd6eb8527f1e9413",
@@ -555,7 +555,7 @@
     "name": "Giant Crab Chitin (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-crab-chitin_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-crab-chitin_normal.png"
   },
   "catalysts/golden-ram-fleece": {
     "id": "337cd821baa84661",
@@ -564,7 +564,7 @@
     "name": "Golden Ram Fleece (Seasoned Catalyst — Warding)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/golden-ram-fleece_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/golden-ram-fleece_novice.png"
   },
   "catalyst-doses/golden-ram-fleece-dose": {
     "id": "044671bf4c47f08a",
@@ -573,7 +573,7 @@
     "name": "Golden Ram Fleece (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/golden-ram-fleece_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/golden-ram-fleece_novice.png"
   },
   "catalysts/glass-golem-lens": {
     "id": "b1f2536887640265",
@@ -582,7 +582,7 @@
     "name": "Glass Golem Lens (Veteran Catalyst — Warding)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/glass-golem-lens_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/glass-golem-lens_seasoned.png"
   },
   "catalyst-doses/glass-golem-lens-dose": {
     "id": "aff527d23354109a",
@@ -591,7 +591,7 @@
     "name": "Glass Golem Lens (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glass-golem-lens_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glass-golem-lens_seasoned.png"
   },
   "catalysts/metal-golem-plate": {
     "id": "6e7e09c28868d50d",
@@ -600,7 +600,7 @@
     "name": "Metal Golem Plate (Heroic Catalyst — Warding)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/metal-golem-plate_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/metal-golem-plate_veteran.png"
   },
   "catalyst-doses/metal-golem-plate-dose": {
     "id": "b2618346589a92be",
@@ -609,7 +609,7 @@
     "name": "Metal Golem Plate (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/metal-golem-plate_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/metal-golem-plate_veteran.png"
   },
   "catalysts/great-dragon-scale": {
     "id": "2323275a5e822d95",
@@ -618,7 +618,7 @@
     "name": "Great Dragon Scale (Legendary Catalyst — Warding)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-scale_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-scale_heroic.png"
   },
   "catalyst-doses/great-dragon-scale-dose": {
     "id": "a573a9cdc468a134",
@@ -627,7 +627,7 @@
     "name": "Great Dragon Scale (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-scale_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-scale_heroic.png"
   },
   "catalysts/bugbear-knucklebone": {
     "id": "2bae6be89a54c34a",
@@ -636,7 +636,7 @@
     "name": "Bugbear Knucklebone (Novice Catalyst — Martial)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bugbear-knucklebone_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bugbear-knucklebone_normal.png"
   },
   "catalyst-doses/bugbear-knucklebone-dose": {
     "id": "2eb863741d7693c2",
@@ -645,7 +645,7 @@
     "name": "Bugbear Knucklebone (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bugbear-knucklebone_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bugbear-knucklebone_normal.png"
   },
   "catalysts/minotaur-horn": {
     "id": "a6418aa8ae43f2bb",
@@ -654,7 +654,7 @@
     "name": "Minotaur Horn (Seasoned Catalyst — Martial)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/minotaur-horn_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/minotaur-horn_novice.png"
   },
   "catalyst-doses/minotaur-horn-dose": {
     "id": "96bab5c6ce92b1b9",
@@ -663,7 +663,7 @@
     "name": "Minotaur Horn (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/minotaur-horn_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/minotaur-horn_novice.png"
   },
   "catalysts/hill-giant-sinew": {
     "id": "d5e3d64afbacf399",
@@ -672,7 +672,7 @@
     "name": "Hill Giant Sinew (Veteran Catalyst — Martial)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hill-giant-sinew_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hill-giant-sinew_seasoned.png"
   },
   "catalyst-doses/hill-giant-sinew-dose": {
     "id": "53b7636327ca91ae",
@@ -681,7 +681,7 @@
     "name": "Hill Giant Sinew (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hill-giant-sinew_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hill-giant-sinew_seasoned.png"
   },
   "catalysts/skeletal-champion-marrow": {
     "id": "0de0fff5e55c8f58",
@@ -690,7 +690,7 @@
     "name": "Skeletal Champion Marrow (Heroic Catalyst — Martial)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/skeletal-champion-marrow_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/skeletal-champion-marrow_veteran.png"
   },
   "catalyst-doses/skeletal-champion-marrow-dose": {
     "id": "2f47d54129afdf66",
@@ -699,7 +699,7 @@
     "name": "Skeletal Champion Marrow (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/skeletal-champion-marrow_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/skeletal-champion-marrow_veteran.png"
   },
   "catalysts/century-beast-fang": {
     "id": "4d8bd65ee59a81cd",
@@ -708,7 +708,7 @@
     "name": "Century Beast Fang (Legendary Catalyst — Martial)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/century-beast-fang_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/century-beast-fang_heroic.png"
   },
   "catalyst-doses/century-beast-fang-dose": {
     "id": "8d5560de3bc39d71",
@@ -717,7 +717,7 @@
     "name": "Century Beast Fang (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/century-beast-fang_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/century-beast-fang_heroic.png"
   },
   "catalysts/moss-man-bloom": {
     "id": "189ca5944a3bb614",
@@ -726,7 +726,7 @@
     "name": "Moss Man Bloom (Novice Catalyst — Vitality)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/moss-man-bloom_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/moss-man-bloom_normal.png"
   },
   "catalyst-doses/moss-man-bloom-dose": {
     "id": "fa79d5168416c05e",
@@ -735,7 +735,7 @@
     "name": "Moss Man Bloom (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/moss-man-bloom_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/moss-man-bloom_normal.png"
   },
   "catalysts/common-troll-blood": {
     "id": "b61c809246729448",
@@ -744,7 +744,7 @@
     "name": "Common Troll Blood (Seasoned Catalyst — Vitality)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/common-troll-blood_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/common-troll-blood_novice.png"
   },
   "catalyst-doses/common-troll-blood-dose": {
     "id": "da1151a1287ca7aa",
@@ -753,7 +753,7 @@
     "name": "Common Troll Blood (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/common-troll-blood_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/common-troll-blood_novice.png"
   },
   "catalysts/unicorn-horn-shaving": {
     "id": "1a310a4564bd1611",
@@ -762,7 +762,7 @@
     "name": "Unicorn Horn Shaving (Veteran Catalyst — Vitality)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/unicorn-horn-shaving_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/unicorn-horn-shaving_seasoned.png"
   },
   "catalyst-doses/unicorn-horn-shaving-dose": {
     "id": "f89d4aa82b5476b1",
@@ -771,7 +771,7 @@
     "name": "Unicorn Horn Shaving (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/unicorn-horn-shaving_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/unicorn-horn-shaving_seasoned.png"
   },
   "catalysts/tree-folk-heartsap": {
     "id": "8fc10df79d338cb7",
@@ -780,7 +780,7 @@
     "name": "Tree Folk Heartsap (Heroic Catalyst — Vitality)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/tree-folk-heartsap_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/tree-folk-heartsap_veteran.png"
   },
   "catalyst-doses/tree-folk-heartsap-dose": {
     "id": "4800232ff88a9abd",
@@ -789,7 +789,7 @@
     "name": "Tree Folk Heartsap (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/tree-folk-heartsap_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/tree-folk-heartsap_veteran.png"
   },
   "catalysts/great-tree-heartsap": {
     "id": "b3413e7080640d28",
@@ -798,7 +798,7 @@
     "name": "Great Tree Heartsap (Legendary Catalyst — Vitality)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-tree-heartsap_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-tree-heartsap_heroic.png"
   },
   "catalyst-doses/great-tree-heartsap-dose": {
     "id": "a28d202d48b8b676",
@@ -807,7 +807,7 @@
     "name": "Great Tree Heartsap (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-tree-heartsap_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-tree-heartsap_heroic.png"
   },
   "catalysts/pixie-dust": {
     "id": "10f6fba72dfc0f9c",
@@ -816,7 +816,7 @@
     "name": "Pixie Dust (Novice Catalyst — Mind)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/pixie-dust_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/pixie-dust_normal.png"
   },
   "catalyst-doses/pixie-dust-dose": {
     "id": "4107991135bb94a7",
@@ -825,7 +825,7 @@
     "name": "Pixie Dust (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pixie-dust_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pixie-dust_normal.png"
   },
   "catalysts/nymphs-lock": {
     "id": "1a50a8b2787a9f8f",
@@ -834,7 +834,7 @@
     "name": "Nymph's Lock (Seasoned Catalyst — Mind)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nymphs-lock_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nymphs-lock_novice.png"
   },
   "catalyst-doses/nymphs-lock-dose": {
     "id": "55a691363e985d19",
@@ -843,7 +843,7 @@
     "name": "Nymph's Lock (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nymphs-lock_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nymphs-lock_novice.png"
   },
   "catalysts/lamia-scale": {
     "id": "2c114fab957521d1",
@@ -852,7 +852,7 @@
     "name": "Lamia Scale (Veteran Catalyst — Mind)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lamia-scale_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lamia-scale_seasoned.png"
   },
   "catalyst-doses/lamia-scale-dose": {
     "id": "f50059a9e9df3bd2",
@@ -861,7 +861,7 @@
     "name": "Lamia Scale (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lamia-scale_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lamia-scale_seasoned.png"
   },
   "catalysts/naga-sorcerers-eye": {
     "id": "b1863898b6181d37",
@@ -870,7 +870,7 @@
     "name": "Naga Sorcerer's Eye (Heroic Catalyst — Mind)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/naga-sorcerers-eye_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/naga-sorcerers-eye_veteran.png"
   },
   "catalyst-doses/naga-sorcerers-eye-dose": {
     "id": "62dd2d4f6b9baaf7",
@@ -879,7 +879,7 @@
     "name": "Naga Sorcerer's Eye (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/naga-sorcerers-eye_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/naga-sorcerers-eye_veteran.png"
   },
   "catalysts/sphinx-riddle-stone": {
     "id": "af282fb2c8f9150f",
@@ -888,7 +888,7 @@
     "name": "Sphinx Riddle-Stone (Legendary Catalyst — Mind)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sphinx-riddle-stone_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sphinx-riddle-stone_heroic.png"
   },
   "catalyst-doses/sphinx-riddle-stone-dose": {
     "id": "b5e744f76509d87b",
@@ -897,7 +897,7 @@
     "name": "Sphinx Riddle-Stone (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sphinx-riddle-stone_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sphinx-riddle-stone_heroic.png"
   },
   "catalysts/darkmantle-ink": {
     "id": "2205cfa22c3c4704",
@@ -906,7 +906,7 @@
     "name": "Darkmantle Ink (Novice Catalyst — Shadow)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/darkmantle-ink_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/darkmantle-ink_normal.png"
   },
   "catalyst-doses/darkmantle-ink-dose": {
     "id": "ddd5d83e9fab815f",
@@ -915,7 +915,7 @@
     "name": "Darkmantle Ink (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/darkmantle-ink_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/darkmantle-ink_normal.png"
   },
   "catalysts/shadow-residue": {
     "id": "0a042ab1782f2b04",
@@ -924,7 +924,7 @@
     "name": "Shadow Residue (Seasoned Catalyst — Shadow)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/shadow-residue_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/shadow-residue_novice.png"
   },
   "catalyst-doses/shadow-residue-dose": {
     "id": "70dcffce584a0771",
@@ -933,7 +933,7 @@
     "name": "Shadow Residue (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/shadow-residue_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/shadow-residue_novice.png"
   },
   "catalysts/greater-changeling-skin": {
     "id": "e40c2431bcc05c8d",
@@ -942,7 +942,7 @@
     "name": "Greater Changeling Skin (Veteran Catalyst — Shadow)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/greater-changeling-skin_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/greater-changeling-skin_seasoned.png"
   },
   "catalyst-doses/greater-changeling-skin-dose": {
     "id": "e030dbb4fd941007",
@@ -951,7 +951,7 @@
     "name": "Greater Changeling Skin (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/greater-changeling-skin_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/greater-changeling-skin_seasoned.png"
   },
   "catalysts/wraith-shroud": {
     "id": "fdb0ef9ff8d6d4dc",
@@ -960,7 +960,7 @@
     "name": "Wraith Shroud (Heroic Catalyst — Shadow)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/wraith-shroud_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/wraith-shroud_veteran.png"
   },
   "catalyst-doses/wraith-shroud-dose": {
     "id": "e87226b793cf5a70",
@@ -969,7 +969,7 @@
     "name": "Wraith Shroud (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wraith-shroud_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wraith-shroud_veteran.png"
   },
   "catalysts/rakshasa-pelt": {
     "id": "d31b305753849143",
@@ -978,7 +978,7 @@
     "name": "Rakshasa Pelt (Legendary Catalyst — Shadow)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/rakshasa-pelt_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/rakshasa-pelt_heroic.png"
   },
   "catalyst-doses/rakshasa-pelt-dose": {
     "id": "c47df4b73af218ac",
@@ -987,7 +987,7 @@
     "name": "Rakshasa Pelt (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rakshasa-pelt_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rakshasa-pelt_heroic.png"
   },
   "catalysts/giant-spider-silk-gland": {
     "id": "cedb4f656ae24c68",
@@ -996,7 +996,7 @@
     "name": "Giant Spider Silk-Gland (Novice Catalyst — Motion)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-spider-silk-gland_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/giant-spider-silk-gland_normal.png"
   },
   "catalyst-doses/giant-spider-silk-gland-dose": {
     "id": "d4ac855dfc70a7f1",
@@ -1005,7 +1005,7 @@
     "name": "Giant Spider Silk-Gland (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-silk-gland_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-silk-gland_normal.png"
   },
   "catalysts/hippogriff-feather": {
     "id": "5d6b156ac4b39fd4",
@@ -1014,7 +1014,7 @@
     "name": "Hippogriff Feather (Seasoned Catalyst — Motion)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hippogriff-feather_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hippogriff-feather_novice.png"
   },
   "catalyst-doses/hippogriff-feather-dose": {
     "id": "8493a4962e230b99",
@@ -1023,7 +1023,7 @@
     "name": "Hippogriff Feather (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hippogriff-feather_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hippogriff-feather_novice.png"
   },
   "catalysts/pegasus-pinion": {
     "id": "03099ed0aaf2654d",
@@ -1032,7 +1032,7 @@
     "name": "Pegasus Pinion (Veteran Catalyst — Motion)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/pegasus-pinion_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/pegasus-pinion_seasoned.png"
   },
   "catalyst-doses/pegasus-pinion-dose": {
     "id": "ca070bd9eeff50ac",
@@ -1041,7 +1041,7 @@
     "name": "Pegasus Pinion (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pegasus-pinion_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pegasus-pinion_seasoned.png"
   },
   "catalysts/bottled-jinni-breath": {
     "id": "6e940619f318b818",
@@ -1050,7 +1050,7 @@
     "name": "Bottled Jinni Breath (Heroic Catalyst — Motion)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bottled-jinni-breath_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bottled-jinni-breath_veteran.png"
   },
   "catalyst-doses/bottled-jinni-breath-dose": {
     "id": "4f1539f71397dd27",
@@ -1059,7 +1059,7 @@
     "name": "Bottled Jinni Breath (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bottled-jinni-breath_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bottled-jinni-breath_veteran.png"
   },
   "catalysts/nightmare-hoof": {
     "id": "450649812d84ef86",
@@ -1068,7 +1068,7 @@
     "name": "Nightmare Hoof (Legendary Catalyst — Motion)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nightmare-hoof_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nightmare-hoof_heroic.png"
   },
   "catalyst-doses/nightmare-hoof-dose": {
     "id": "83326a32b67ec7cc",
@@ -1077,7 +1077,7 @@
     "name": "Nightmare Hoof (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nightmare-hoof_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nightmare-hoof_heroic.png"
   },
   "catalysts/bird-of-prey-eye": {
     "id": "a05b06a38465d40e",
@@ -1086,7 +1086,7 @@
     "name": "Bird of Prey Eye (Novice Catalyst — Insight)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bird-of-prey-eye_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/bird-of-prey-eye_normal.png"
   },
   "catalyst-doses/bird-of-prey-eye-dose": {
     "id": "7f50d541b307adbd",
@@ -1095,7 +1095,7 @@
     "name": "Bird of Prey Eye (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bird-of-prey-eye_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bird-of-prey-eye_normal.png"
   },
   "catalysts/peryton-antler": {
     "id": "b11a692f409383e2",
@@ -1104,7 +1104,7 @@
     "name": "Peryton Antler (Seasoned Catalyst — Insight)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/peryton-antler_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/peryton-antler_novice.png"
   },
   "catalyst-doses/peryton-antler-dose": {
     "id": "cf4d478fd58b399f",
@@ -1113,7 +1113,7 @@
     "name": "Peryton Antler (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/peryton-antler_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/peryton-antler_novice.png"
   },
   "catalysts/observer-eye": {
     "id": "0aca1bb36a8ccfbe",
@@ -1122,7 +1122,7 @@
     "name": "Observer Eye (Veteran Catalyst — Insight)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/observer-eye_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/observer-eye_seasoned.png"
   },
   "catalyst-doses/observer-eye-dose": {
     "id": "4aa5c36d5145081b",
@@ -1131,7 +1131,7 @@
     "name": "Observer Eye (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/observer-eye_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/observer-eye_seasoned.png"
   },
   "catalysts/cyclops-eye": {
     "id": "27937ff3d209cbd5",
@@ -1140,7 +1140,7 @@
     "name": "Cyclops Eye (Heroic Catalyst — Insight)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/cyclops-eye_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/cyclops-eye_veteran.png"
   },
   "catalyst-doses/cyclops-eye-dose": {
     "id": "6258e63532696fb7",
@@ -1149,7 +1149,7 @@
     "name": "Cyclops Eye (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/cyclops-eye_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/cyclops-eye_veteran.png"
   },
   "catalysts/beyonder-lens": {
     "id": "1b425d8ec95998e0",
@@ -1158,7 +1158,7 @@
     "name": "Beyonder Lens (Legendary Catalyst — Insight)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/beyonder-lens_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/beyonder-lens_heroic.png"
   },
   "catalyst-doses/beyonder-lens-dose": {
     "id": "c824d145bdf956f6",
@@ -1167,7 +1167,7 @@
     "name": "Beyonder Lens (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/beyonder-lens_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/beyonder-lens_heroic.png"
   },
   "catalysts/ghoul-nail": {
     "id": "5bef2adfd4d32133",
@@ -1176,7 +1176,7 @@
     "name": "Ghoul Nail (Novice Catalyst — Necrotic)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/ghoul-nail_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/ghoul-nail_normal.png"
   },
   "catalyst-doses/ghoul-nail-dose": {
     "id": "2a27658b71c24f61",
@@ -1185,7 +1185,7 @@
     "name": "Ghoul Nail (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ghoul-nail_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ghoul-nail_normal.png"
   },
   "catalysts/wight-grave-dust": {
     "id": "813c6f71016c9c66",
@@ -1194,7 +1194,7 @@
     "name": "Wight Grave-Dust (Seasoned Catalyst — Necrotic)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/wight-grave-dust_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/wight-grave-dust_novice.png"
   },
   "catalyst-doses/wight-grave-dust-dose": {
     "id": "91366b77b57e141a",
@@ -1203,7 +1203,7 @@
     "name": "Wight Grave-Dust (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wight-grave-dust_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wight-grave-dust_novice.png"
   },
   "catalysts/mummy-wrappings": {
     "id": "70f29228ac9c9778",
@@ -1212,7 +1212,7 @@
     "name": "Mummy Wrappings (Veteran Catalyst — Necrotic)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mummy-wrappings_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mummy-wrappings_seasoned.png"
   },
   "catalyst-doses/mummy-wrappings-dose": {
     "id": "56e48706c2c65e2c",
@@ -1221,7 +1221,7 @@
     "name": "Mummy Wrappings (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mummy-wrappings_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mummy-wrappings_seasoned.png"
   },
   "catalysts/draugr-barrow-iron": {
     "id": "9ba274e8d59d62ac",
@@ -1230,7 +1230,7 @@
     "name": "Draugr Barrow-Iron (Heroic Catalyst — Necrotic)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/draugr-barrow-iron_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/draugr-barrow-iron_veteran.png"
   },
   "catalyst-doses/draugr-barrow-iron-dose": {
     "id": "9e87f590d145b647",
@@ -1239,7 +1239,7 @@
     "name": "Draugr Barrow-Iron (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/draugr-barrow-iron_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/draugr-barrow-iron_veteran.png"
   },
   "catalysts/lich-phylactery-shard": {
     "id": "2aaf92f09d29734a",
@@ -1248,7 +1248,7 @@
     "name": "Lich Phylactery Shard (Legendary Catalyst — Necrotic)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lich-phylactery-shard_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/lich-phylactery-shard_heroic.png"
   },
   "catalyst-doses/lich-phylactery-shard-dose": {
     "id": "9b8f62f42945f5ec",
@@ -1257,7 +1257,7 @@
     "name": "Lich Phylactery Shard (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lich-phylactery-shard_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lich-phylactery-shard_heroic.png"
   },
   "catalysts/saints-ash": {
     "id": "1367cb30bbcad676",
@@ -1266,7 +1266,7 @@
     "name": "Saint's Ash (Novice Catalyst — Sacred)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/saints-ash_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/saints-ash_normal.png"
   },
   "catalyst-doses/saints-ash-dose": {
     "id": "3bbeae2ec2cb175f",
@@ -1275,7 +1275,7 @@
     "name": "Saint's Ash (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/saints-ash_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/saints-ash_normal.png"
   },
   "catalysts/celestial-down": {
     "id": "64d36f5f0c1cdc44",
@@ -1284,7 +1284,7 @@
     "name": "Celestial Down (Seasoned Catalyst — Sacred)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/celestial-down_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/celestial-down_novice.png"
   },
   "catalyst-doses/celestial-down-dose": {
     "id": "2b4d9284156ffaf9",
@@ -1293,7 +1293,7 @@
     "name": "Celestial Down (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-down_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-down_novice.png"
   },
   "catalysts/consecrated-choir-glass": {
     "id": "64fa2c16cd153a11",
@@ -1302,7 +1302,7 @@
     "name": "Consecrated Choir-Glass (Veteran Catalyst — Sacred)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/consecrated-choir-glass_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/consecrated-choir-glass_seasoned.png"
   },
   "catalyst-doses/consecrated-choir-glass-dose": {
     "id": "8ae6b79074644547",
@@ -1311,7 +1311,7 @@
     "name": "Consecrated Choir-Glass (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/consecrated-choir-glass_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/consecrated-choir-glass_seasoned.png"
   },
   "catalysts/celestial-pinion": {
     "id": "e01a6c5bdb7c1bd6",
@@ -1320,7 +1320,7 @@
     "name": "Celestial Pinion (Heroic Catalyst — Sacred)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/celestial-pinion_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/celestial-pinion_veteran.png"
   },
   "catalyst-doses/celestial-pinion-dose": {
     "id": "f277a7c278ddb2ae",
@@ -1329,7 +1329,7 @@
     "name": "Celestial Pinion (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-pinion_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-pinion_veteran.png"
   },
   "catalysts/halo-fragment": {
     "id": "94967d4018955352",
@@ -1338,7 +1338,7 @@
     "name": "Halo Fragment (Legendary Catalyst — Sacred)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/halo-fragment_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/halo-fragment_heroic.png"
   },
   "catalyst-doses/halo-fragment-dose": {
     "id": "c9c860ed492665e5",
@@ -1347,7 +1347,7 @@
     "name": "Halo Fragment (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/halo-fragment_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/halo-fragment_heroic.png"
   },
   "catalysts/imp-horn": {
     "id": "2f6441c06753110e",
@@ -1356,7 +1356,7 @@
     "name": "Imp Horn (Novice Catalyst — Infernal)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/imp-horn_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/imp-horn_normal.png"
   },
   "catalyst-doses/imp-horn-dose": {
     "id": "de8254eefff84cc2",
@@ -1365,7 +1365,7 @@
     "name": "Imp Horn (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/imp-horn_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/imp-horn_normal.png"
   },
   "catalysts/hellhound-fang": {
     "id": "09665c9cc7eaa7b2",
@@ -1374,7 +1374,7 @@
     "name": "Hellhound Fang (Seasoned Catalyst — Infernal)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hellhound-fang_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hellhound-fang_novice.png"
   },
   "catalyst-doses/hellhound-fang-dose": {
     "id": "d074defd6f2391d2",
@@ -1383,7 +1383,7 @@
     "name": "Hellhound Fang (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hellhound-fang_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hellhound-fang_novice.png"
   },
   "catalysts/demonic-soldiers-brand": {
     "id": "1174aa77cacff915",
@@ -1392,7 +1392,7 @@
     "name": "Demonic Soldier's Brand (Veteran Catalyst — Infernal)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/demonic-soldiers-brand_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/demonic-soldiers-brand_seasoned.png"
   },
   "catalyst-doses/demonic-soldiers-brand-dose": {
     "id": "04b98dceb29b9419",
@@ -1401,7 +1401,7 @@
     "name": "Demonic Soldier's Brand (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/demonic-soldiers-brand_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/demonic-soldiers-brand_seasoned.png"
   },
   "catalysts/fury-talon": {
     "id": "06775cb20e7e7f84",
@@ -1410,7 +1410,7 @@
     "name": "Fury Talon (Heroic Catalyst — Infernal)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/fury-talon_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/fury-talon_veteran.png"
   },
   "catalyst-doses/fury-talon-dose": {
     "id": "25d3bdc871115a21",
@@ -1419,7 +1419,7 @@
     "name": "Fury Talon (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fury-talon_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fury-talon_veteran.png"
   },
   "catalysts/balor-heart-ember": {
     "id": "aec1bfe55bfeaf71",
@@ -1428,7 +1428,7 @@
     "name": "Balor Heart-Ember (Legendary Catalyst — Infernal)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/balor-heart-ember_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/balor-heart-ember_heroic.png"
   },
   "catalyst-doses/balor-heart-ember-dose": {
     "id": "0bd0dbcc8b5d1297",
@@ -1437,7 +1437,7 @@
     "name": "Balor Heart-Ember (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/balor-heart-ember_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/balor-heart-ember_heroic.png"
   },
   "catalysts/dire-wolf-fang": {
     "id": "767996207b1e2dca",
@@ -1446,7 +1446,7 @@
     "name": "Dire Wolf Fang (Novice Catalyst — Wild)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/dire-wolf-fang_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/dire-wolf-fang_normal.png"
   },
   "catalyst-doses/dire-wolf-fang-dose": {
     "id": "a090a9838b462663",
@@ -1455,7 +1455,7 @@
     "name": "Dire Wolf Fang (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/dire-wolf-fang_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/dire-wolf-fang_normal.png"
   },
   "catalysts/owlbear-plume": {
     "id": "7ee63e64c3d5a792",
@@ -1464,7 +1464,7 @@
     "name": "Owlbear Plume (Seasoned Catalyst — Wild)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/owlbear-plume_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/owlbear-plume_novice.png"
   },
   "catalyst-doses/owlbear-plume-dose": {
     "id": "749c16b2237b96a0",
@@ -1473,7 +1473,7 @@
     "name": "Owlbear Plume (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/owlbear-plume_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/owlbear-plume_novice.png"
   },
   "catalysts/sabre-tooth-fang": {
     "id": "e70cd0986aacca58",
@@ -1482,7 +1482,7 @@
     "name": "Sabre-Tooth Fang (Veteran Catalyst — Wild)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sabre-tooth-fang_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/sabre-tooth-fang_seasoned.png"
   },
   "catalyst-doses/sabre-tooth-fang-dose": {
     "id": "67f2989f2ad0b246",
@@ -1491,7 +1491,7 @@
     "name": "Sabre-Tooth Fang (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sabre-tooth-fang_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sabre-tooth-fang_seasoned.png"
   },
   "catalysts/nature-spirit-seed": {
     "id": "ff3a4f1c820b5411",
@@ -1500,7 +1500,7 @@
     "name": "Nature Spirit Seed (Heroic Catalyst — Wild)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nature-spirit-seed_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/nature-spirit-seed_veteran.png"
   },
   "catalyst-doses/nature-spirit-seed-dose": {
     "id": "35720429cd219c86",
@@ -1509,7 +1509,7 @@
     "name": "Nature Spirit Seed (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nature-spirit-seed_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nature-spirit-seed_veteran.png"
   },
   "catalysts/hydra-heart": {
     "id": "e2e76b6501b500dc",
@@ -1518,7 +1518,7 @@
     "name": "Hydra Heart (Legendary Catalyst — Wild)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hydra-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/hydra-heart_heroic.png"
   },
   "catalyst-doses/hydra-heart-dose": {
     "id": "833295e96f20e7ee",
@@ -1527,7 +1527,7 @@
     "name": "Hydra Heart (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hydra-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hydra-heart_heroic.png"
   },
   "catalysts/glyph-chalk": {
     "id": "41f3b5e4b66a1743",
@@ -1536,7 +1536,7 @@
     "name": "Glyph Chalk (Novice Catalyst — Arcane)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/glyph-chalk_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/glyph-chalk_normal.png"
   },
   "catalyst-doses/glyph-chalk-dose": {
     "id": "318923e1c7e93d4c",
@@ -1545,7 +1545,7 @@
     "name": "Glyph Chalk (dose) (Novice)",
     "priceGp": 15,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glyph-chalk_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glyph-chalk_normal.png"
   },
   "catalysts/serpentfolk-mage-scale": {
     "id": "f003457373852b67",
@@ -1554,7 +1554,7 @@
     "name": "Serpentfolk Mage Scale (Seasoned Catalyst — Arcane)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/serpentfolk-mage-scale_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/serpentfolk-mage-scale_novice.png"
   },
   "catalyst-doses/serpentfolk-mage-scale-dose": {
     "id": "25fd14f5c50b3467",
@@ -1563,7 +1563,7 @@
     "name": "Serpentfolk Mage Scale (dose) (Seasoned)",
     "priceGp": 30,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/serpentfolk-mage-scale_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/serpentfolk-mage-scale_novice.png"
   },
   "catalysts/ogre-mage-tusk": {
     "id": "4dbe53bbe19fdb6b",
@@ -1572,7 +1572,7 @@
     "name": "Ogre Mage Tusk (Veteran Catalyst — Arcane)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/ogre-mage-tusk_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/ogre-mage-tusk_seasoned.png"
   },
   "catalyst-doses/ogre-mage-tusk-dose": {
     "id": "174d7f0607c98503",
@@ -1581,7 +1581,7 @@
     "name": "Ogre Mage Tusk (dose) (Veteran)",
     "priceGp": 45,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ogre-mage-tusk_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ogre-mage-tusk_seasoned.png"
   },
   "catalysts/mage-bane-mantle": {
     "id": "a029dd100115f2f1",
@@ -1590,7 +1590,7 @@
     "name": "Mage Bane Mantle (Heroic Catalyst — Arcane)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mage-bane-mantle_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/mage-bane-mantle_veteran.png"
   },
   "catalyst-doses/mage-bane-mantle-dose": {
     "id": "781e5352c0441647",
@@ -1599,7 +1599,7 @@
     "name": "Mage Bane Mantle (dose) (Heroic)",
     "priceGp": 60,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mage-bane-mantle_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mage-bane-mantle_veteran.png"
   },
   "catalysts/great-dragon-heart": {
     "id": "5133b9422b13dc47",
@@ -1608,7 +1608,7 @@
     "name": "Great Dragon Heart (Legendary Catalyst — Arcane)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalysts/great-dragon-heart_heroic.png"
   },
   "catalyst-doses/great-dragon-heart-dose": {
     "id": "a4d9ffac0248aebd",
@@ -1617,7 +1617,7 @@
     "name": "Great Dragon Heart (dose) (Legendary)",
     "priceGp": 75,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-heart_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-heart_heroic.png"
   },
   "reagents/glimmer-shard": {
     "id": "c1ee200ff266808e",
@@ -1626,7 +1626,7 @@
     "name": "Glimmer Shard (Novice)",
     "priceGp": 300,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/glimmer-shard_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/glimmer-shard_normal.png"
   },
   "reagent-dust/glimmer-shard-dust": {
     "id": "0dcf1655609be627",
@@ -1635,7 +1635,7 @@
     "name": "Glimmer Shard Dust (Novice)",
     "priceGp": 10,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/glimmer-shard_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/glimmer-shard_normal.png"
   },
   "amplifiers/echo-quartz": {
     "id": "52f318a2d3ad020d",
@@ -1644,7 +1644,7 @@
     "name": "Echo Quartz (Novice)",
     "priceGp": 500,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/echo-quartz_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/echo-quartz_normal.png"
   },
   "amplifier-essences/echo-quartz-essence": {
     "id": "7dae5119fda2d0a3",
@@ -1653,7 +1653,7 @@
     "name": "Echo Quartz essence (Novice)",
     "priceGp": 20,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/echo-quartz-essence_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/echo-quartz-essence_normal.png"
   },
   "matrices/manadew-bead": {
     "id": "bec711acac432f0b",
@@ -1662,7 +1662,7 @@
     "name": "Manadew Bead (Novice)",
     "priceGp": 150,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/manadew-bead_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/manadew-bead_normal.png"
   },
   "reagents/aetherite": {
     "id": "55fc37cc3026830e",
@@ -1671,7 +1671,7 @@
     "name": "Aetherite (Seasoned)",
     "priceGp": 600,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/aetherite_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/aetherite_novice.png"
   },
   "reagent-dust/aetherite-dust": {
     "id": "4175833f45e5ea41",
@@ -1680,7 +1680,7 @@
     "name": "Aetherite Dust (Seasoned)",
     "priceGp": 20,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/aetherite_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/aetherite_novice.png"
   },
   "amplifiers/chime-silver-fork": {
     "id": "f20f54e54e8d10c0",
@@ -1689,7 +1689,7 @@
     "name": "Chime-Silver Fork (Seasoned)",
     "priceGp": 1000,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/chime-silver-fork_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/chime-silver-fork_novice.png"
   },
   "amplifier-essences/chime-silver-fork-essence": {
     "id": "ddf1137e46985ffb",
@@ -1698,7 +1698,7 @@
     "name": "Chime-Silver Fork essence (Seasoned)",
     "priceGp": 40,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/chime-silver-fork-essence_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/chime-silver-fork-essence_novice.png"
   },
   "matrices/stillmana-pearl": {
     "id": "a24f97c66da87264",
@@ -1707,7 +1707,7 @@
     "name": "Stillmana Pearl (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/stillmana-pearl_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/stillmana-pearl_novice.png"
   },
   "reagents/arcanite-prism": {
     "id": "ecdb2e43e7ba29d7",
@@ -1716,7 +1716,7 @@
     "name": "Arcanite Prism (Veteran)",
     "priceGp": 1200,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/arcanite-prism_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/arcanite-prism_seasoned.png"
   },
   "reagent-dust/arcanite-prism-dust": {
     "id": "f1cef0de46152fdf",
@@ -1725,7 +1725,7 @@
     "name": "Arcanite Prism Dust (Veteran)",
     "priceGp": 30,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/arcanite-prism_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/arcanite-prism_seasoned.png"
   },
   "amplifiers/resonant-moonstone": {
     "id": "dbb5f487bf750581",
@@ -1734,7 +1734,7 @@
     "name": "Resonant Moonstone (Veteran)",
     "priceGp": 2000,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/resonant-moonstone_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/resonant-moonstone_seasoned.png"
   },
   "amplifier-essences/resonant-moonstone-essence": {
     "id": "81fb5b0e890091f8",
@@ -1743,7 +1743,7 @@
     "name": "Resonant Moonstone essence (Veteran)",
     "priceGp": 100,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/resonant-moonstone-essence_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/resonant-moonstone-essence_seasoned.png"
   },
   "matrices/leyglass-shard": {
     "id": "b29df3fb70fbd9a0",
@@ -1752,7 +1752,7 @@
     "name": "Leyglass Shard (Veteran)",
     "priceGp": 700,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/leyglass-shard_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/leyglass-shard_seasoned.png"
   },
   "reagents/starheart-sapphire": {
     "id": "d1fe6df703b24897",
@@ -1761,7 +1761,7 @@
     "name": "Starheart Sapphire (Heroic)",
     "priceGp": 2400,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/starheart-sapphire_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/starheart-sapphire_veteran.png"
   },
   "reagent-dust/starheart-sapphire-dust": {
     "id": "524bc4982091b148",
@@ -1770,7 +1770,7 @@
     "name": "Starheart Sapphire Dust (Heroic)",
     "priceGp": 40,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/starheart-sapphire_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/starheart-sapphire_veteran.png"
   },
   "amplifiers/thunderglass-lens": {
     "id": "842eff49af7e3e0c",
@@ -1779,7 +1779,7 @@
     "name": "Thunderglass Lens (Heroic)",
     "priceGp": 4000,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/thunderglass-lens_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/thunderglass-lens_veteran.png"
   },
   "amplifier-essences/thunderglass-lens-essence": {
     "id": "5beb3a0483774a07",
@@ -1788,7 +1788,7 @@
     "name": "Thunderglass Lens essence (Heroic)",
     "priceGp": 200,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/thunderglass-lens-essence_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/thunderglass-lens-essence_veteran.png"
   },
   "matrices/aether-ingot": {
     "id": "61483079c29f4879",
@@ -1797,7 +1797,7 @@
     "name": "Aether Ingot (Heroic)",
     "priceGp": 900,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/aether-ingot_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/aether-ingot_veteran.png"
   },
   "reagents/primordial-diamond": {
     "id": "6b12835c6125ea57",
@@ -1806,7 +1806,7 @@
     "name": "Primordial Diamond (Legendary)",
     "priceGp": 4800,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/primordial-diamond_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagents/primordial-diamond_heroic.png"
   },
   "reagent-dust/primordial-diamond-dust": {
     "id": "4e4e52f073cea24f",
@@ -1815,7 +1815,7 @@
     "name": "Primordial Diamond Dust (Legendary)",
     "priceGp": 50,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/primordial-diamond_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-reagent-dust/primordial-diamond_heroic.png"
   },
   "amplifiers/eternity-gyre": {
     "id": "95dfdcac1b265271",
@@ -1824,7 +1824,7 @@
     "name": "Eternity Gyre (Legendary)",
     "priceGp": 8000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/eternity-gyre_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifiers/eternity-gyre_heroic.png"
   },
   "amplifier-essences/eternity-gyre-essence": {
     "id": "fa6af880189bb6a7",
@@ -1833,7 +1833,7 @@
     "name": "Eternity Gyre essence (Legendary)",
     "priceGp": 400,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/eternity-gyre-essence_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-amplifier-essences/eternity-gyre-essence_heroic.png"
   },
   "matrices/wellheart-crystal": {
     "id": "486355fab0ae2a1c",
@@ -1842,7 +1842,7 @@
     "name": "Wellheart Crystal (Legendary)",
     "priceGp": 1000,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/wellheart-crystal_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-matrices/wellheart-crystal_heroic.png"
   },
   "binders/rune-temper-oil": {
     "id": "30b4918588ae35b1",
@@ -1851,7 +1851,7 @@
     "name": "Rune-Temper Oil (Novice)",
     "priceGp": 200,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/rune-temper-oil_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/rune-temper-oil_normal.png"
   },
   "binders/warding-lacquer": {
     "id": "5e80ff6ee847846a",
@@ -1860,7 +1860,7 @@
     "name": "Warding Lacquer (Novice)",
     "priceGp": 200,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/warding-lacquer_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/warding-lacquer_normal.png"
   },
   "binders/silver-filigree": {
     "id": "59437da6b7c55b11",
@@ -1869,7 +1869,7 @@
     "name": "Silver Filigree (Novice)",
     "priceGp": 200,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/silver-filigree_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/silver-filigree_normal.png"
   },
   "binders/giant-spider-silk": {
     "id": "1604a34de8c8dd61",
@@ -1878,7 +1878,7 @@
     "name": "Giant Spider Silk (Novice)",
     "priceGp": 200,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/giant-spider-silk_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/giant-spider-silk_normal.png"
   },
   "binders/rowan-core": {
     "id": "657f26d287817e21",
@@ -1887,7 +1887,7 @@
     "name": "Rowan Core (Novice)",
     "priceGp": 200,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/rowan-core_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/rowan-core_normal.png"
   },
   "binders/squid-ink-sigils": {
     "id": "1fc90a221bac341c",
@@ -1896,7 +1896,7 @@
     "name": "Squid-Ink Sigils (Novice)",
     "priceGp": 200,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/squid-ink-sigils_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/squid-ink-sigils_normal.png"
   },
   "vessels/spring-water-vial": {
     "id": "20d0cbb14e6f6e54",
@@ -1905,7 +1905,7 @@
     "name": "Spring-Water Vial (Novice)",
     "priceGp": 5,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/spring-water-vial_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/spring-water-vial_normal.png"
   },
   "vessels/lamp-oil-base": {
     "id": "113dbe78e56d5674",
@@ -1914,7 +1914,7 @@
     "name": "Lamp-Oil Base (Novice)",
     "priceGp": 5,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/lamp-oil-base_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/lamp-oil-base_normal.png"
   },
   "vessels/fired-clay-flask": {
     "id": "e19e185411605b2f",
@@ -1923,7 +1923,7 @@
     "name": "Fired-Clay Flask (Novice)",
     "priceGp": 5,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/fired-clay-flask_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/fired-clay-flask_normal.png"
   },
   "vessels/vellum-and-iron-gall-ink": {
     "id": "0f1559e1f886acb0",
@@ -1932,7 +1932,7 @@
     "name": "Vellum & Iron-Gall Ink (Novice)",
     "priceGp": 5,
     "grade": "E",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/vellum-and-iron-gall-ink_e-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/vellum-and-iron-gall-ink_normal.png"
   },
   "binders/troll-blood-quench": {
     "id": "79b18727babc4371",
@@ -1941,7 +1941,7 @@
     "name": "Troll-Blood Quench (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/troll-blood-quench_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/troll-blood-quench_novice.png"
   },
   "binders/cold-iron-rivets": {
     "id": "582cb2f67faa16c6",
@@ -1950,7 +1950,7 @@
     "name": "Cold-Iron Rivets (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/cold-iron-rivets_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/cold-iron-rivets_novice.png"
   },
   "binders/moonsilver-setting": {
     "id": "8860d5e5338a67ad",
@@ -1959,7 +1959,7 @@
     "name": "Moonsilver Setting (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonsilver-setting_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonsilver-setting_novice.png"
   },
   "binders/arachne-silk": {
     "id": "5817085524831ab0",
@@ -1968,7 +1968,7 @@
     "name": "Arachne Silk (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/arachne-silk_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/arachne-silk_novice.png"
   },
   "binders/wyvern-sinew-core": {
     "id": "c16cc5179baf4328",
@@ -1977,7 +1977,7 @@
     "name": "Wyvern-Sinew Core (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/wyvern-sinew-core_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/wyvern-sinew-core_novice.png"
   },
   "binders/octopus-ink-sigils": {
     "id": "c286cf267616ff21",
@@ -1986,7 +1986,7 @@
     "name": "Octopus-Ink Sigils (Seasoned)",
     "priceGp": 400,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/octopus-ink-sigils_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/octopus-ink-sigils_novice.png"
   },
   "vessels/moonwell-water": {
     "id": "5e6544459d9dbf8f",
@@ -1995,7 +1995,7 @@
     "name": "Moonwell Water (Seasoned)",
     "priceGp": 10,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/moonwell-water_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/moonwell-water_novice.png"
   },
   "vessels/ambergris-unguent": {
     "id": "8e9f8577a8c269d8",
@@ -2004,7 +2004,7 @@
     "name": "Ambergris Unguent (Seasoned)",
     "priceGp": 10,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/ambergris-unguent_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/ambergris-unguent_novice.png"
   },
   "vessels/blown-glass-sphere": {
     "id": "00eb7d4167a8195a",
@@ -2013,7 +2013,7 @@
     "name": "Blown-Glass Sphere (Seasoned)",
     "priceGp": 10,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/blown-glass-sphere_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/blown-glass-sphere_novice.png"
   },
   "vessels/kidskin-and-silver-ink": {
     "id": "02c369bdf009858f",
@@ -2022,7 +2022,7 @@
     "name": "Kidskin & Silver Ink (Seasoned)",
     "priceGp": 10,
     "grade": "D",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/kidskin-and-silver-ink_d-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/kidskin-and-silver-ink_novice.png"
   },
   "binders/starsilver-inlay": {
     "id": "ba0f76b528f5c22c",
@@ -2031,7 +2031,7 @@
     "name": "Starsilver Inlay (Veteran)",
     "priceGp": 800,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/starsilver-inlay_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/starsilver-inlay_seasoned.png"
   },
   "binders/mithral-lacing": {
     "id": "52538ecc22c6c4e2",
@@ -2040,7 +2040,7 @@
     "name": "Mithral Lacing (Veteran)",
     "priceGp": 800,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/mithral-lacing_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/mithral-lacing_seasoned.png"
   },
   "binders/electrum-starsetting": {
     "id": "c56535feb8bc4c46",
@@ -2049,7 +2049,7 @@
     "name": "Electrum Starsetting (Veteran)",
     "priceGp": 800,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/electrum-starsetting_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/electrum-starsetting_seasoned.png"
   },
   "binders/spider-folk-weave": {
     "id": "f33e41cd64f835e2",
@@ -2058,7 +2058,7 @@
     "name": "Spider-Folk Weave (Veteran)",
     "priceGp": 800,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/spider-folk-weave_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/spider-folk-weave_seasoned.png"
   },
   "binders/young-tree-heartwood-core": {
     "id": "8c31585cc5173b0d",
@@ -2067,7 +2067,7 @@
     "name": "Young Tree Heartwood Core (Veteran)",
     "priceGp": 800,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/young-tree-heartwood-core_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/young-tree-heartwood-core_seasoned.png"
   },
   "binders/basilisk-blood-sigils": {
     "id": "4e11fdbc06c355bc",
@@ -2076,7 +2076,7 @@
     "name": "Basilisk-Blood Sigils (Veteran)",
     "priceGp": 800,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/basilisk-blood-sigils_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/basilisk-blood-sigils_seasoned.png"
   },
   "vessels/nymphs-tears": {
     "id": "cb1f2438356a0128",
@@ -2085,7 +2085,7 @@
     "name": "Nymph's Tears (Veteran)",
     "priceGp": 25,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/nymphs-tears_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/nymphs-tears_seasoned.png"
   },
   "vessels/troll-fat-salve": {
     "id": "3f3a3922b8c55ae5",
@@ -2094,7 +2094,7 @@
     "name": "Troll-Fat Salve (Veteran)",
     "priceGp": 25,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/troll-fat-salve_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/troll-fat-salve_seasoned.png"
   },
   "vessels/brass-shell": {
     "id": "62ffc15e35b4982f",
@@ -2103,7 +2103,7 @@
     "name": "Brass Shell (Veteran)",
     "priceGp": 25,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/brass-shell_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/brass-shell_seasoned.png"
   },
   "vessels/wyvern-skin-vellum": {
     "id": "9c954bdd5b3fd97f",
@@ -2112,7 +2112,7 @@
     "name": "Wyvern-Skin Vellum (Veteran)",
     "priceGp": 25,
     "grade": "C",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/wyvern-skin-vellum_c-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/wyvern-skin-vellum_seasoned.png"
   },
   "binders/dragons-blood-quench": {
     "id": "02036c5112c4c18b",
@@ -2121,7 +2121,7 @@
     "name": "Dragon's-Blood Quench (Heroic)",
     "priceGp": 1600,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragons-blood-quench_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragons-blood-quench_veteran.png"
   },
   "binders/dragonhide-lining": {
     "id": "e939bdce232cb9e8",
@@ -2130,7 +2130,7 @@
     "name": "Dragonhide Lining (Heroic)",
     "priceGp": 1600,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragonhide-lining_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragonhide-lining_veteran.png"
   },
   "binders/platinum-sigil-setting": {
     "id": "6b6f6f389e2a4567",
@@ -2139,7 +2139,7 @@
     "name": "Platinum Sigil-Setting (Heroic)",
     "priceGp": 1600,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/platinum-sigil-setting_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/platinum-sigil-setting_veteran.png"
   },
   "binders/moonweave-silk": {
     "id": "fb16dc940f0c6ac9",
@@ -2148,7 +2148,7 @@
     "name": "Moonweave Silk (Heroic)",
     "priceGp": 1600,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonweave-silk_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/moonweave-silk_veteran.png"
   },
   "binders/dragon-heartstring-core": {
     "id": "742f1fbbdac46c5e",
@@ -2157,7 +2157,7 @@
     "name": "Dragon Heartstring Core (Heroic)",
     "priceGp": 1600,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragon-heartstring-core_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/dragon-heartstring-core_veteran.png"
   },
   "binders/phoenix-quill-sigils": {
     "id": "9c823b48e06b8bc5",
@@ -2166,7 +2166,7 @@
     "name": "Phoenix-Quill Sigils (Heroic)",
     "priceGp": 1600,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/phoenix-quill-sigils_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/phoenix-quill-sigils_veteran.png"
   },
   "vessels/celestial-font-water": {
     "id": "8fc636a47378b565",
@@ -2175,7 +2175,7 @@
     "name": "Celestial Font Water (Heroic)",
     "priceGp": 50,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/celestial-font-water_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/celestial-font-water_veteran.png"
   },
   "vessels/wyvern-oil": {
     "id": "67eb9fc0916a08ab",
@@ -2184,7 +2184,7 @@
     "name": "Wyvern Oil (Heroic)",
     "priceGp": 50,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/wyvern-oil_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/wyvern-oil_veteran.png"
   },
   "vessels/gargoyle-stone-shell": {
     "id": "645abc3e7035e575",
@@ -2193,7 +2193,7 @@
     "name": "Gargoyle-Stone Shell (Heroic)",
     "priceGp": 50,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/gargoyle-stone-shell_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/gargoyle-stone-shell_veteran.png"
   },
   "vessels/dragonhide-vellum": {
     "id": "072eb0beaded3642",
@@ -2202,7 +2202,7 @@
     "name": "Dragonhide Vellum (Heroic)",
     "priceGp": 50,
     "grade": "B",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/dragonhide-vellum_b-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/dragonhide-vellum_veteran.png"
   },
   "binders/adamantine-rune-wire": {
     "id": "6975870a391d8af4",
@@ -2211,7 +2211,7 @@
     "name": "Adamantine Rune-Wire (Legendary)",
     "priceGp": 3200,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/adamantine-rune-wire_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/adamantine-rune-wire_heroic.png"
   },
   "binders/titan-sinew-lacing": {
     "id": "ffd23c0cde3d7506",
@@ -2220,7 +2220,7 @@
     "name": "Titan-Sinew Lacing (Legendary)",
     "priceGp": 3200,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/titan-sinew-lacing_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/titan-sinew-lacing_heroic.png"
   },
   "binders/orichalcum-setting": {
     "id": "d7e9ab1b1a07aac3",
@@ -2229,7 +2229,7 @@
     "name": "Orichalcum Setting (Legendary)",
     "priceGp": 3200,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/orichalcum-setting_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/orichalcum-setting_heroic.png"
   },
   "binders/starlight-weave": {
     "id": "bbfb9adb77f27edb",
@@ -2238,7 +2238,7 @@
     "name": "Starlight Weave (Legendary)",
     "priceGp": 3200,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/starlight-weave_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/starlight-weave_heroic.png"
   },
   "binders/great-tree-heartwood-core": {
     "id": "efe6cb30365bbf3f",
@@ -2247,7 +2247,7 @@
     "name": "Great Tree Heartwood Core (Legendary)",
     "priceGp": 3200,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/great-tree-heartwood-core_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/great-tree-heartwood-core_heroic.png"
   },
   "binders/living-gold-sigils": {
     "id": "edd4b39ab92bc7c4",
@@ -2256,7 +2256,7 @@
     "name": "Living-Gold Sigils (Legendary)",
     "priceGp": 3200,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/living-gold-sigils_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-binders/living-gold-sigils_heroic.png"
   },
   "vessels/water-of-the-first-spring": {
     "id": "77a83600a8d3fe2c",
@@ -2265,7 +2265,7 @@
     "name": "Water of the First Spring (Legendary)",
     "priceGp": 100,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/water-of-the-first-spring_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/water-of-the-first-spring_heroic.png"
   },
   "vessels/dragon-tallow": {
     "id": "21ce62ebdd0c6421",
@@ -2274,7 +2274,7 @@
     "name": "Dragon Tallow (Legendary)",
     "priceGp": 100,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/dragon-tallow_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/dragon-tallow_heroic.png"
   },
   "vessels/adamantine-shell": {
     "id": "907a5076dfa80c69",
@@ -2283,7 +2283,7 @@
     "name": "Adamantine Shell (Legendary)",
     "priceGp": 100,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/adamantine-shell_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/adamantine-shell_heroic.png"
   },
   "vessels/gold-leaf-codex-sheet": {
     "id": "8552fd60395d18d2",
@@ -2292,7 +2292,7 @@
     "name": "Gold-Leaf Codex Sheet (Legendary)",
     "priceGp": 100,
     "grade": "A",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/gold-leaf-codex-sheet_a-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-vessels/gold-leaf-codex-sheet_heroic.png"
   },
   "relics/ichor-of-a-fallen-god": {
     "id": "07b82894a39c637b",
@@ -2301,7 +2301,7 @@
     "name": "Ichor of a Fallen God (Relic Catalyst)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/ichor-of-a-fallen-god_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/ichor-of-a-fallen-god_legendary.png"
   },
   "relics/ashes-of-a-dead-god": {
     "id": "257c2f8d667afe99",
@@ -2310,7 +2310,7 @@
     "name": "Ashes of a Dead God (Relic Catalyst)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/ashes-of-a-dead-god_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/ashes-of-a-dead-god_legendary.png"
   },
   "relics/first-phoenixs-feather": {
     "id": "e5327a7a8673f55a",
@@ -2319,7 +2319,7 @@
     "name": "First Phoenix's Feather (Relic Catalyst)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/first-phoenixs-feather_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/first-phoenixs-feather_legendary.png"
   },
   "relics/scale-of-the-world-serpent": {
     "id": "73043ff2df650173",
@@ -2328,7 +2328,7 @@
     "name": "Scale of the World Serpent (Relic Catalyst)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/scale-of-the-world-serpent_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/scale-of-the-world-serpent_legendary.png"
   },
   "relics/tear-of-the-sea-god": {
     "id": "48bc4c49ff046701",
@@ -2337,7 +2337,7 @@
     "name": "Tear of the Sea God (Relic Catalyst)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/tear-of-the-sea-god_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/tear-of-the-sea-god_legendary.png"
   },
   "relics/godtear": {
     "id": "4298239f6abce246",
@@ -2346,7 +2346,7 @@
     "name": "Godtear (Relic Reagent)",
     "priceGp": 50000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/godtear_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/godtear_legendary.png"
   },
   "relics/heartstone-of-a-titan": {
     "id": "cdbded49b2d44a7f",
@@ -2355,7 +2355,7 @@
     "name": "Heartstone of a Titan (Relic Reagent)",
     "priceGp": 50000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/heartstone-of-a-titan_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/heartstone-of-a-titan_legendary.png"
   },
   "relics/shard-of-the-celestial-throne": {
     "id": "673ac5d1d93bcd47",
@@ -2364,7 +2364,7 @@
     "name": "Shard of the Celestial Throne (Relic Reagent)",
     "priceGp": 50000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/shard-of-the-celestial-throne_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/shard-of-the-celestial-throne_legendary.png"
   },
   "relics/ember-of-the-first-fire": {
     "id": "bec4131951bc0a67",
@@ -2373,7 +2373,7 @@
     "name": "Ember of the First Fire (Relic Reagent)",
     "priceGp": 50000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/ember-of-the-first-fire_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/ember-of-the-first-fire_legendary.png"
   },
   "relics/oath-of-the-faithful": {
     "id": "21c673e324318865",
@@ -2382,7 +2382,7 @@
     "name": "Oath of the Faithful (Relic Binder)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/oath-of-the-faithful_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/oath-of-the-faithful_legendary.png"
   },
   "relics/chain-link-from-the-prisons": {
     "id": "09ec358bf4819aeb",
@@ -2391,7 +2391,7 @@
     "name": "Chain-Link from the Prisons (Relic Binder)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/chain-link-from-the-prisons_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/chain-link-from-the-prisons_legendary.png"
   },
   "relics/thread-of-order": {
     "id": "8a58e5faadd65889",
@@ -2400,7 +2400,7 @@
     "name": "Thread of Order (Relic Binder)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/thread-of-order_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/thread-of-order_legendary.png"
   },
   "relics/seal-of-the-nexus": {
     "id": "8a3c5847acb6b287",
@@ -2409,6 +2409,6 @@
     "name": "Seal of the Nexus (Relic Binder)",
     "priceGp": 25000,
     "grade": "S",
-    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/seal-of-the-nexus_s-grade.png"
+    "icon": "modules/swade-artifice-alchemy/assets/icons/components-relics/seal-of-the-nexus_legendary.png"
   }
 }

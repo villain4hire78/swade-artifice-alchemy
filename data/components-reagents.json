@@ -3,7 +3,7 @@
     "_id": "c1ee200ff266808e",
     "name": "Glimmer Shard (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/glimmer-shard_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/glimmer-shard_normal.png",
     "system": {
       "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 300 gp</li><li><strong>Reservoir capacity:</strong> 10 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -38,7 +38,7 @@
     "_id": "55fc37cc3026830e",
     "name": "Aetherite (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/aetherite_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/aetherite_novice.png",
     "system": {
       "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 600 gp</li><li><strong>Reservoir capacity:</strong> 25 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -73,7 +73,7 @@
     "_id": "ecdb2e43e7ba29d7",
     "name": "Arcanite Prism (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/arcanite-prism_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/arcanite-prism_seasoned.png",
     "system": {
       "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 1,200 gp</li><li><strong>Reservoir capacity:</strong> 50 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -108,7 +108,7 @@
     "_id": "d1fe6df703b24897",
     "name": "Starheart Sapphire (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/starheart-sapphire_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/starheart-sapphire_veteran.png",
     "system": {
       "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 2,400 gp</li><li><strong>Reservoir capacity:</strong> 80 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -143,7 +143,7 @@
     "_id": "6b12835c6125ea57",
     "name": "Primordial Diamond (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/primordial-diamond_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-reagents/primordial-diamond_heroic.png",
     "system": {
       "description": "<p>One per Artifice item. Sets Grade and reservoir capacity; its Rank must meet or exceed the highest enchantment Rank. A bare Reagent also serves as a power stone.</p><ul><li><strong>Component:</strong> Reagent</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 4,800 gp</li><li><strong>Reservoir capacity:</strong> 100 PP</li></ul>",
       "source": "Artifice & Alchemy",

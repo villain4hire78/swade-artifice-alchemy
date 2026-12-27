@@ -3,7 +3,7 @@
     "_id": "07b82894a39c637b",
     "name": "Ichor of a Fallen God (Relic Catalyst)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/ichor-of-a-fallen-god_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/ichor-of-a-fallen-god_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Catalyst (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -38,7 +38,7 @@
     "_id": "257c2f8d667afe99",
     "name": "Ashes of a Dead God (Relic Catalyst)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/ashes-of-a-dead-god_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/ashes-of-a-dead-god_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Catalyst (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -73,7 +73,7 @@
     "_id": "e5327a7a8673f55a",
     "name": "First Phoenix's Feather (Relic Catalyst)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/first-phoenixs-feather_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/first-phoenixs-feather_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Catalyst (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -108,7 +108,7 @@
     "_id": "73043ff2df650173",
     "name": "Scale of the World Serpent (Relic Catalyst)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/scale-of-the-world-serpent_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/scale-of-the-world-serpent_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Catalyst (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -143,7 +143,7 @@
     "_id": "48bc4c49ff046701",
     "name": "Tear of the Sea God (Relic Catalyst)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/tear-of-the-sea-god_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/tear-of-the-sea-god_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Catalyst (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -178,7 +178,7 @@
     "_id": "4298239f6abce246",
     "name": "Godtear (Relic Reagent)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/godtear_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/godtear_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Reagent (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 50,000 gp</li><li><strong>Reservoir capacity:</strong> 150 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -214,7 +214,7 @@
     "_id": "cdbded49b2d44a7f",
     "name": "Heartstone of a Titan (Relic Reagent)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/heartstone-of-a-titan_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/heartstone-of-a-titan_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Reagent (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 50,000 gp</li><li><strong>Reservoir capacity:</strong> 150 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -250,7 +250,7 @@
     "_id": "673ac5d1d93bcd47",
     "name": "Shard of the Celestial Throne (Relic Reagent)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/shard-of-the-celestial-throne_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/shard-of-the-celestial-throne_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Reagent (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 50,000 gp</li><li><strong>Reservoir capacity:</strong> 150 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -286,7 +286,7 @@
     "_id": "bec4131951bc0a67",
     "name": "Ember of the First Fire (Relic Reagent)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/ember-of-the-first-fire_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/ember-of-the-first-fire_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Reagent (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 50,000 gp</li><li><strong>Reservoir capacity:</strong> 150 PP</li></ul>",
       "source": "Artifice & Alchemy",
@@ -322,7 +322,7 @@
     "_id": "21c673e324318865",
     "name": "Oath of the Faithful (Relic Binder)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/oath-of-the-faithful_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/oath-of-the-faithful_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Binder (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -357,7 +357,7 @@
     "_id": "09ec358bf4819aeb",
     "name": "Chain-Link from the Prisons (Relic Binder)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/chain-link-from-the-prisons_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/chain-link-from-the-prisons_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Binder (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -392,7 +392,7 @@
     "_id": "8a58e5faadd65889",
     "name": "Thread of Order (Relic Binder)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/thread-of-order_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/thread-of-order_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Binder (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",
@@ -427,7 +427,7 @@
     "_id": "8a3c5847acb6b287",
     "name": "Seal of the Nexus (Relic Binder)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/seal-of-the-nexus_s-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-relics/seal-of-the-nexus_legendary.png",
     "system": {
       "description": "<p>Quest reward only; not available for purchase. The price is a bookkeeping value. One component of each Relic role upgrades an eligible Heroic or Legendary Grade item.</p><ul><li><strong>Component:</strong> Binder (Relic)</li><li><strong>Rank:</strong> Relic</li><li><strong>Grade:</strong> S</li><li><strong>Book value:</strong> 25,000 gp</li></ul>",
       "source": "Artifice & Alchemy",

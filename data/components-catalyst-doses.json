@@ -3,7 +3,7 @@
     "_id": "6b26c7e9ceabccea",
     "name": "Small Fire Elemental Cinder (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-fire-elemental-cinder_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-fire-elemental-cinder_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Flame</li></ul>",
       "source": "Artifice & Alchemy",
@@ -39,7 +39,7 @@
     "_id": "55232f952a3c2547",
     "name": "Fire Salamander Scale (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fire-salamander-scale_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fire-salamander-scale_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Flame</li></ul>",
       "source": "Artifice & Alchemy",
@@ -75,7 +75,7 @@
     "_id": "ff09b969b191fd3b",
     "name": "Lava Golem Core (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lava-golem-core_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lava-golem-core_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Flame</li></ul>",
       "source": "Artifice & Alchemy",
@@ -111,7 +111,7 @@
     "_id": "8771f2a5f49edc2d",
     "name": "Elder Fire Elemental Heartcoal (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Flame</li></ul>",
       "source": "Artifice & Alchemy",
@@ -147,7 +147,7 @@
     "_id": "189759ec8b6d9c11",
     "name": "Phoenix Pyre-Ash (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/phoenix-pyre-ash_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/phoenix-pyre-ash_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Flame</li></ul>",
       "source": "Artifice & Alchemy",
@@ -183,7 +183,7 @@
     "_id": "5497802eb0799b98",
     "name": "Frost Wolf Fang (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-wolf-fang_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-wolf-fang_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Frost</li></ul>",
       "source": "Artifice & Alchemy",
@@ -219,7 +219,7 @@
     "_id": "95ec347f84c3deed",
     "name": "Yeti Rimehair (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/yeti-rimehair_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/yeti-rimehair_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Frost</li></ul>",
       "source": "Artifice & Alchemy",
@@ -255,7 +255,7 @@
     "_id": "773a833b85140def",
     "name": "Frost Mammoth Ivory (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-mammoth-ivory_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-mammoth-ivory_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Frost</li></ul>",
       "source": "Artifice & Alchemy",
@@ -291,7 +291,7 @@
     "_id": "e49340faf32c635b",
     "name": "Frost Giant Heart-Ice (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-giant-heart-ice_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/frost-giant-heart-ice_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Frost</li></ul>",
       "source": "Artifice & Alchemy",
@@ -327,7 +327,7 @@
     "_id": "4e847062243d271f",
     "name": "Great Dragon Rime-Scale (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-rime-scale_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-rime-scale_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Frost</li></ul>",
       "source": "Artifice & Alchemy",
@@ -363,7 +363,7 @@
     "_id": "6dbe2c62300db23d",
     "name": "Small Air Elemental Mote (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-air-elemental-mote_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-air-elemental-mote_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Storm</li></ul>",
       "source": "Artifice & Alchemy",
@@ -399,7 +399,7 @@
     "_id": "3dee351741327117",
     "name": "Air Elemental Vortex Core (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/air-elemental-vortex-core_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/air-elemental-vortex-core_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Storm</li></ul>",
       "source": "Artifice & Alchemy",
@@ -435,7 +435,7 @@
     "_id": "324dd25e80d477be",
     "name": "Roc Pinion (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/roc-pinion_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/roc-pinion_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Storm</li></ul>",
       "source": "Artifice & Alchemy",
@@ -471,7 +471,7 @@
     "_id": "df825297975c7ce7",
     "name": "Elder Air Elemental Eye (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-air-elemental-eye_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-air-elemental-eye_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Storm</li></ul>",
       "source": "Artifice & Alchemy",
@@ -507,7 +507,7 @@
     "_id": "f481f8ff6836da19",
     "name": "Storm Giant Thunder-Heart (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/storm-giant-thunder-heart_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/storm-giant-thunder-heart_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Storm</li></ul>",
       "source": "Artifice & Alchemy",
@@ -543,7 +543,7 @@
     "_id": "628e361821b8dbd8",
     "name": "Small Earth Elemental Geode (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-earth-elemental-geode_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-earth-elemental-geode_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Stone</li></ul>",
       "source": "Artifice & Alchemy",
@@ -579,7 +579,7 @@
     "_id": "583c553f7ee0debb",
     "name": "Stone Gargoyle Grit (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-gargoyle-grit_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-gargoyle-grit_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Stone</li></ul>",
       "source": "Artifice & Alchemy",
@@ -615,7 +615,7 @@
     "_id": "9a301858ec4c496b",
     "name": "Basilisk Eye (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/basilisk-eye_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/basilisk-eye_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Stone</li></ul>",
       "source": "Artifice & Alchemy",
@@ -651,7 +651,7 @@
     "_id": "48bdc6e1b6a791e6",
     "name": "Stone Golem Core (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-golem-core_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/stone-golem-core_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Stone</li></ul>",
       "source": "Artifice & Alchemy",
@@ -687,7 +687,7 @@
     "_id": "cb4abb78382dfcaa",
     "name": "Elder Earth Elemental Heart (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-earth-elemental-heart_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-earth-elemental-heart_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Stone</li></ul>",
       "source": "Artifice & Alchemy",
@@ -723,7 +723,7 @@
     "_id": "dc0a18662d5de7d2",
     "name": "Small Water Elemental Pearl (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-water-elemental-pearl_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/small-water-elemental-pearl_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Tide</li></ul>",
       "source": "Artifice & Alchemy",
@@ -759,7 +759,7 @@
     "_id": "bb1b4e95cfdbe91b",
     "name": "Mermaid Scale (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mermaid-scale_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mermaid-scale_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Tide</li></ul>",
       "source": "Artifice & Alchemy",
@@ -795,7 +795,7 @@
     "_id": "c008a4e5d096b238",
     "name": "Giant Octopus Ink-Sac (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-octopus-ink-sac_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-octopus-ink-sac_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Tide</li></ul>",
       "source": "Artifice & Alchemy",
@@ -831,7 +831,7 @@
     "_id": "755022334fd2a877",
     "name": "Elder Water Elemental Pearl (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-water-elemental-pearl_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/elder-water-elemental-pearl_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Tide</li></ul>",
       "source": "Artifice & Alchemy",
@@ -867,7 +867,7 @@
     "_id": "65944755c9fdb840",
     "name": "Sea Serpent Heart-Pearl (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Tide</li></ul>",
       "source": "Artifice & Alchemy",
@@ -903,7 +903,7 @@
     "_id": "4bb6d2a3eb25204d",
     "name": "Slime Residue (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/slime-residue_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/slime-residue_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Corrosion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -939,7 +939,7 @@
     "_id": "d718bc4c3e504bcd",
     "name": "Gelatinous Cube Core (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/gelatinous-cube-core_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/gelatinous-cube-core_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Corrosion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -975,7 +975,7 @@
     "_id": "73e365d7958a2b6b",
     "name": "Rust Monster Antenna (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rust-monster-antenna_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rust-monster-antenna_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Corrosion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1011,7 +1011,7 @@
     "_id": "dbe05c7342d8cb8a",
     "name": "Giant Spider Queen Venom (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-queen-venom_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-queen-venom_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Corrosion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1047,7 +1047,7 @@
     "_id": "2dc2d655d231bdce",
     "name": "Great Dragon Bile (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-bile_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-bile_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Corrosion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1083,7 +1083,7 @@
     "_id": "fd6eb8527f1e9413",
     "name": "Giant Crab Chitin (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-crab-chitin_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-crab-chitin_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Warding</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1119,7 +1119,7 @@
     "_id": "044671bf4c47f08a",
     "name": "Golden Ram Fleece (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/golden-ram-fleece_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/golden-ram-fleece_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Warding</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1155,7 +1155,7 @@
     "_id": "aff527d23354109a",
     "name": "Glass Golem Lens (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glass-golem-lens_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glass-golem-lens_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Warding</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1191,7 +1191,7 @@
     "_id": "b2618346589a92be",
     "name": "Metal Golem Plate (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/metal-golem-plate_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/metal-golem-plate_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Warding</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1227,7 +1227,7 @@
     "_id": "a573a9cdc468a134",
     "name": "Great Dragon Scale (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-scale_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-scale_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Warding</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1263,7 +1263,7 @@
     "_id": "2eb863741d7693c2",
     "name": "Bugbear Knucklebone (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bugbear-knucklebone_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bugbear-knucklebone_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Martial</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1299,7 +1299,7 @@
     "_id": "96bab5c6ce92b1b9",
     "name": "Minotaur Horn (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/minotaur-horn_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/minotaur-horn_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Martial</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1335,7 +1335,7 @@
     "_id": "53b7636327ca91ae",
     "name": "Hill Giant Sinew (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hill-giant-sinew_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hill-giant-sinew_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Martial</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1371,7 +1371,7 @@
     "_id": "2f47d54129afdf66",
     "name": "Skeletal Champion Marrow (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/skeletal-champion-marrow_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/skeletal-champion-marrow_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Martial</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1407,7 +1407,7 @@
     "_id": "8d5560de3bc39d71",
     "name": "Century Beast Fang (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/century-beast-fang_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/century-beast-fang_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Martial</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1443,7 +1443,7 @@
     "_id": "fa79d5168416c05e",
     "name": "Moss Man Bloom (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/moss-man-bloom_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/moss-man-bloom_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Vitality</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1479,7 +1479,7 @@
     "_id": "da1151a1287ca7aa",
     "name": "Common Troll Blood (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/common-troll-blood_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/common-troll-blood_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Vitality</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1515,7 +1515,7 @@
     "_id": "f89d4aa82b5476b1",
     "name": "Unicorn Horn Shaving (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/unicorn-horn-shaving_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/unicorn-horn-shaving_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Vitality</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1551,7 +1551,7 @@
     "_id": "4800232ff88a9abd",
     "name": "Tree Folk Heartsap (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/tree-folk-heartsap_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/tree-folk-heartsap_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Vitality</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1587,7 +1587,7 @@
     "_id": "a28d202d48b8b676",
     "name": "Great Tree Heartsap (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-tree-heartsap_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-tree-heartsap_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Vitality</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1623,7 +1623,7 @@
     "_id": "4107991135bb94a7",
     "name": "Pixie Dust (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pixie-dust_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pixie-dust_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Mind</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1659,7 +1659,7 @@
     "_id": "55a691363e985d19",
     "name": "Nymph's Lock (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nymphs-lock_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nymphs-lock_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Mind</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1695,7 +1695,7 @@
     "_id": "f50059a9e9df3bd2",
     "name": "Lamia Scale (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lamia-scale_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lamia-scale_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Mind</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1731,7 +1731,7 @@
     "_id": "62dd2d4f6b9baaf7",
     "name": "Naga Sorcerer's Eye (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/naga-sorcerers-eye_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/naga-sorcerers-eye_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Mind</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1767,7 +1767,7 @@
     "_id": "b5e744f76509d87b",
     "name": "Sphinx Riddle-Stone (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sphinx-riddle-stone_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sphinx-riddle-stone_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Mind</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1803,7 +1803,7 @@
     "_id": "ddd5d83e9fab815f",
     "name": "Darkmantle Ink (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/darkmantle-ink_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/darkmantle-ink_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Shadow</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1839,7 +1839,7 @@
     "_id": "70dcffce584a0771",
     "name": "Shadow Residue (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/shadow-residue_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/shadow-residue_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Shadow</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1875,7 +1875,7 @@
     "_id": "e030dbb4fd941007",
     "name": "Greater Changeling Skin (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/greater-changeling-skin_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/greater-changeling-skin_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Shadow</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1911,7 +1911,7 @@
     "_id": "e87226b793cf5a70",
     "name": "Wraith Shroud (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wraith-shroud_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wraith-shroud_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Shadow</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1947,7 +1947,7 @@
     "_id": "c47df4b73af218ac",
     "name": "Rakshasa Pelt (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rakshasa-pelt_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/rakshasa-pelt_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Shadow</li></ul>",
       "source": "Artifice & Alchemy",
@@ -1983,7 +1983,7 @@
     "_id": "d4ac855dfc70a7f1",
     "name": "Giant Spider Silk-Gland (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-silk-gland_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/giant-spider-silk-gland_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Motion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2019,7 +2019,7 @@
     "_id": "8493a4962e230b99",
     "name": "Hippogriff Feather (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hippogriff-feather_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hippogriff-feather_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Motion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2055,7 +2055,7 @@
     "_id": "ca070bd9eeff50ac",
     "name": "Pegasus Pinion (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pegasus-pinion_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/pegasus-pinion_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Motion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2091,7 +2091,7 @@
     "_id": "4f1539f71397dd27",
     "name": "Bottled Jinni Breath (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bottled-jinni-breath_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bottled-jinni-breath_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Motion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2127,7 +2127,7 @@
     "_id": "83326a32b67ec7cc",
     "name": "Nightmare Hoof (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nightmare-hoof_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nightmare-hoof_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Motion</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2163,7 +2163,7 @@
     "_id": "7f50d541b307adbd",
     "name": "Bird of Prey Eye (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bird-of-prey-eye_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/bird-of-prey-eye_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Insight</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2199,7 +2199,7 @@
     "_id": "cf4d478fd58b399f",
     "name": "Peryton Antler (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/peryton-antler_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/peryton-antler_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Insight</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2235,7 +2235,7 @@
     "_id": "4aa5c36d5145081b",
     "name": "Observer Eye (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/observer-eye_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/observer-eye_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Insight</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2271,7 +2271,7 @@
     "_id": "6258e63532696fb7",
     "name": "Cyclops Eye (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/cyclops-eye_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/cyclops-eye_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Insight</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2307,7 +2307,7 @@
     "_id": "c824d145bdf956f6",
     "name": "Beyonder Lens (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/beyonder-lens_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/beyonder-lens_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Insight</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2343,7 +2343,7 @@
     "_id": "2a27658b71c24f61",
     "name": "Ghoul Nail (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ghoul-nail_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ghoul-nail_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Necrotic</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2379,7 +2379,7 @@
     "_id": "91366b77b57e141a",
     "name": "Wight Grave-Dust (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wight-grave-dust_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/wight-grave-dust_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Necrotic</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2415,7 +2415,7 @@
     "_id": "56e48706c2c65e2c",
     "name": "Mummy Wrappings (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mummy-wrappings_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mummy-wrappings_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Necrotic</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2451,7 +2451,7 @@
     "_id": "9e87f590d145b647",
     "name": "Draugr Barrow-Iron (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/draugr-barrow-iron_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/draugr-barrow-iron_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Necrotic</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2487,7 +2487,7 @@
     "_id": "9b8f62f42945f5ec",
     "name": "Lich Phylactery Shard (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lich-phylactery-shard_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/lich-phylactery-shard_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Necrotic</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2523,7 +2523,7 @@
     "_id": "3bbeae2ec2cb175f",
     "name": "Saint's Ash (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/saints-ash_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/saints-ash_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Sacred</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2559,7 +2559,7 @@
     "_id": "2b4d9284156ffaf9",
     "name": "Celestial Down (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-down_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-down_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Sacred</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2595,7 +2595,7 @@
     "_id": "8ae6b79074644547",
     "name": "Consecrated Choir-Glass (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/consecrated-choir-glass_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/consecrated-choir-glass_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Sacred</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2631,7 +2631,7 @@
     "_id": "f277a7c278ddb2ae",
     "name": "Celestial Pinion (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-pinion_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/celestial-pinion_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Sacred</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2667,7 +2667,7 @@
     "_id": "c9c860ed492665e5",
     "name": "Halo Fragment (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/halo-fragment_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/halo-fragment_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Sacred</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2703,7 +2703,7 @@
     "_id": "de8254eefff84cc2",
     "name": "Imp Horn (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/imp-horn_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/imp-horn_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Infernal</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2739,7 +2739,7 @@
     "_id": "d074defd6f2391d2",
     "name": "Hellhound Fang (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hellhound-fang_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hellhound-fang_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Infernal</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2775,7 +2775,7 @@
     "_id": "04b98dceb29b9419",
     "name": "Demonic Soldier's Brand (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/demonic-soldiers-brand_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/demonic-soldiers-brand_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Infernal</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2811,7 +2811,7 @@
     "_id": "25d3bdc871115a21",
     "name": "Fury Talon (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fury-talon_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/fury-talon_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Infernal</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2847,7 +2847,7 @@
     "_id": "0bd0dbcc8b5d1297",
     "name": "Balor Heart-Ember (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/balor-heart-ember_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/balor-heart-ember_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Infernal</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2883,7 +2883,7 @@
     "_id": "a090a9838b462663",
     "name": "Dire Wolf Fang (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/dire-wolf-fang_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/dire-wolf-fang_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Wild</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2919,7 +2919,7 @@
     "_id": "749c16b2237b96a0",
     "name": "Owlbear Plume (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/owlbear-plume_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/owlbear-plume_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Wild</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2955,7 +2955,7 @@
     "_id": "67f2989f2ad0b246",
     "name": "Sabre-Tooth Fang (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sabre-tooth-fang_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/sabre-tooth-fang_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Wild</li></ul>",
       "source": "Artifice & Alchemy",
@@ -2991,7 +2991,7 @@
     "_id": "35720429cd219c86",
     "name": "Nature Spirit Seed (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nature-spirit-seed_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/nature-spirit-seed_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Wild</li></ul>",
       "source": "Artifice & Alchemy",
@@ -3027,7 +3027,7 @@
     "_id": "833295e96f20e7ee",
     "name": "Hydra Heart (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hydra-heart_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/hydra-heart_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Wild</li></ul>",
       "source": "Artifice & Alchemy",
@@ -3063,7 +3063,7 @@
     "_id": "318923e1c7e93d4c",
     "name": "Glyph Chalk (dose) (Novice)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glyph-chalk_e-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/glyph-chalk_normal.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Novice</li><li><strong>Grade:</strong> E</li><li><strong>Unit price:</strong> 15 gp</li><li><strong>Family:</strong> Arcane</li></ul>",
       "source": "Artifice & Alchemy",
@@ -3099,7 +3099,7 @@
     "_id": "25fd14f5c50b3467",
     "name": "Serpentfolk Mage Scale (dose) (Seasoned)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/serpentfolk-mage-scale_d-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/serpentfolk-mage-scale_novice.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Seasoned</li><li><strong>Grade:</strong> D</li><li><strong>Unit price:</strong> 30 gp</li><li><strong>Family:</strong> Arcane</li></ul>",
       "source": "Artifice & Alchemy",
@@ -3135,7 +3135,7 @@
     "_id": "174d7f0607c98503",
     "name": "Ogre Mage Tusk (dose) (Veteran)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ogre-mage-tusk_c-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/ogre-mage-tusk_seasoned.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Veteran</li><li><strong>Grade:</strong> C</li><li><strong>Unit price:</strong> 45 gp</li><li><strong>Family:</strong> Arcane</li></ul>",
       "source": "Artifice & Alchemy",
@@ -3171,7 +3171,7 @@
     "_id": "781e5352c0441647",
     "name": "Mage Bane Mantle (dose) (Heroic)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mage-bane-mantle_b-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/mage-bane-mantle_veteran.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Heroic</li><li><strong>Grade:</strong> B</li><li><strong>Unit price:</strong> 60 gp</li><li><strong>Family:</strong> Arcane</li></ul>",
       "source": "Artifice & Alchemy",
@@ -3207,7 +3207,7 @@
     "_id": "a4d9ffac0248aebd",
     "name": "Great Dragon Heart (dose) (Legendary)",
     "type": "gear",
-    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-heart_a-grade.png",
+    "img": "modules/swade-artifice-alchemy/assets/icons/components-catalyst-doses/great-dragon-heart_heroic.png",
     "system": {
       "description": "<p>Used in consumables: one dose per PP of the effect at the power’s Rank. Also used in enchanted ammunition.</p><ul><li><strong>Component:</strong> Catalyst Dose</li><li><strong>Rank:</strong> Legendary</li><li><strong>Grade:</strong> A</li><li><strong>Unit price:</strong> 75 gp</li><li><strong>Family:</strong> Arcane</li></ul>",
       "source": "Artifice & Alchemy",

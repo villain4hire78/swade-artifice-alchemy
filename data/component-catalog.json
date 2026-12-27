@@ -7,7 +7,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/small-fire-elemental-cinder_e-grade.png",
+    "icon": "assets/icons/components-catalysts/small-fire-elemental-cinder_normal.png",
     "family": "Flame",
     "covers": "Fire Trappings, Fire brand, fire immunity, damage field",
     "displayName": "Small Fire Elemental Cinder (Novice Catalyst — Flame)"
@@ -20,7 +20,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/small-fire-elemental-cinder_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/small-fire-elemental-cinder_normal.png",
     "family": "Flame",
     "displayName": "Small Fire Elemental Cinder (dose) (Novice)"
   },
@@ -32,7 +32,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/fire-salamander-scale_d-grade.png",
+    "icon": "assets/icons/components-catalysts/fire-salamander-scale_novice.png",
     "family": "Flame",
     "covers": "Fire Trappings, Fire brand, fire immunity, damage field",
     "displayName": "Fire Salamander Scale (Seasoned Catalyst — Flame)"
@@ -45,7 +45,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/fire-salamander-scale_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/fire-salamander-scale_novice.png",
     "family": "Flame",
     "displayName": "Fire Salamander Scale (dose) (Seasoned)"
   },
@@ -57,7 +57,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/lava-golem-core_c-grade.png",
+    "icon": "assets/icons/components-catalysts/lava-golem-core_seasoned.png",
     "family": "Flame",
     "covers": "Fire Trappings, Fire brand, fire immunity, damage field",
     "displayName": "Lava Golem Core (Veteran Catalyst — Flame)"
@@ -70,7 +70,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/lava-golem-core_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/lava-golem-core_seasoned.png",
     "family": "Flame",
     "displayName": "Lava Golem Core (dose) (Veteran)"
   },
@@ -82,7 +82,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/elder-fire-elemental-heartcoal_b-grade.png",
+    "icon": "assets/icons/components-catalysts/elder-fire-elemental-heartcoal_veteran.png",
     "family": "Flame",
     "covers": "Fire Trappings, Fire brand, fire immunity, damage field",
     "displayName": "Elder Fire Elemental Heartcoal (Heroic Catalyst — Flame)"
@@ -95,7 +95,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/elder-fire-elemental-heartcoal_veteran.png",
     "family": "Flame",
     "displayName": "Elder Fire Elemental Heartcoal (dose) (Heroic)"
   },
@@ -107,7 +107,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/phoenix-pyre-ash_a-grade.png",
+    "icon": "assets/icons/components-catalysts/phoenix-pyre-ash_heroic.png",
     "family": "Flame",
     "covers": "Fire Trappings, Fire brand, fire immunity, damage field",
     "displayName": "Phoenix Pyre-Ash (Legendary Catalyst — Flame)"
@@ -120,7 +120,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/phoenix-pyre-ash_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/phoenix-pyre-ash_heroic.png",
     "family": "Flame",
     "displayName": "Phoenix Pyre-Ash (dose) (Legendary)"
   },
@@ -132,7 +132,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/frost-wolf-fang_e-grade.png",
+    "icon": "assets/icons/components-catalysts/frost-wolf-fang_normal.png",
     "family": "Frost",
     "covers": "Cold brand, cold immunity, ice Trappings",
     "displayName": "Frost Wolf Fang (Novice Catalyst — Frost)"
@@ -145,7 +145,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/frost-wolf-fang_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/frost-wolf-fang_normal.png",
     "family": "Frost",
     "displayName": "Frost Wolf Fang (dose) (Novice)"
   },
@@ -157,7 +157,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/yeti-rimehair_d-grade.png",
+    "icon": "assets/icons/components-catalysts/yeti-rimehair_novice.png",
     "family": "Frost",
     "covers": "Cold brand, cold immunity, ice Trappings",
     "displayName": "Yeti Rimehair (Seasoned Catalyst — Frost)"
@@ -170,7 +170,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/yeti-rimehair_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/yeti-rimehair_novice.png",
     "family": "Frost",
     "displayName": "Yeti Rimehair (dose) (Seasoned)"
   },
@@ -182,7 +182,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/frost-mammoth-ivory_c-grade.png",
+    "icon": "assets/icons/components-catalysts/frost-mammoth-ivory_seasoned.png",
     "family": "Frost",
     "covers": "Cold brand, cold immunity, ice Trappings",
     "displayName": "Frost Mammoth Ivory (Veteran Catalyst — Frost)"
@@ -195,7 +195,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/frost-mammoth-ivory_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/frost-mammoth-ivory_seasoned.png",
     "family": "Frost",
     "displayName": "Frost Mammoth Ivory (dose) (Veteran)"
   },
@@ -207,7 +207,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/frost-giant-heart-ice_b-grade.png",
+    "icon": "assets/icons/components-catalysts/frost-giant-heart-ice_veteran.png",
     "family": "Frost",
     "covers": "Cold brand, cold immunity, ice Trappings",
     "displayName": "Frost Giant Heart-Ice (Heroic Catalyst — Frost)"
@@ -220,7 +220,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/frost-giant-heart-ice_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/frost-giant-heart-ice_veteran.png",
     "family": "Frost",
     "displayName": "Frost Giant Heart-Ice (dose) (Heroic)"
   },
@@ -232,7 +232,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/great-dragon-rime-scale_a-grade.png",
+    "icon": "assets/icons/components-catalysts/great-dragon-rime-scale_heroic.png",
     "family": "Frost",
     "covers": "Cold brand, cold immunity, ice Trappings",
     "displayName": "Great Dragon Rime-Scale (Legendary Catalyst — Frost)"
@@ -245,7 +245,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/great-dragon-rime-scale_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/great-dragon-rime-scale_heroic.png",
     "family": "Frost",
     "displayName": "Great Dragon Rime-Scale (dose) (Legendary)"
   },
@@ -257,7 +257,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/small-air-elemental-mote_e-grade.png",
+    "icon": "assets/icons/components-catalysts/small-air-elemental-mote_normal.png",
     "family": "Storm",
     "covers": "Electricity brand, air, havoc, thunder",
     "displayName": "Small Air Elemental Mote (Novice Catalyst — Storm)"
@@ -270,7 +270,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/small-air-elemental-mote_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/small-air-elemental-mote_normal.png",
     "family": "Storm",
     "displayName": "Small Air Elemental Mote (dose) (Novice)"
   },
@@ -282,7 +282,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/air-elemental-vortex-core_d-grade.png",
+    "icon": "assets/icons/components-catalysts/air-elemental-vortex-core_novice.png",
     "family": "Storm",
     "covers": "Electricity brand, air, havoc, thunder",
     "displayName": "Air Elemental Vortex Core (Seasoned Catalyst — Storm)"
@@ -295,7 +295,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/air-elemental-vortex-core_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/air-elemental-vortex-core_novice.png",
     "family": "Storm",
     "displayName": "Air Elemental Vortex Core (dose) (Seasoned)"
   },
@@ -307,7 +307,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/roc-pinion_c-grade.png",
+    "icon": "assets/icons/components-catalysts/roc-pinion_seasoned.png",
     "family": "Storm",
     "covers": "Electricity brand, air, havoc, thunder",
     "displayName": "Roc Pinion (Veteran Catalyst — Storm)"
@@ -320,7 +320,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/roc-pinion_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/roc-pinion_seasoned.png",
     "family": "Storm",
     "displayName": "Roc Pinion (dose) (Veteran)"
   },
@@ -332,7 +332,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/elder-air-elemental-eye_b-grade.png",
+    "icon": "assets/icons/components-catalysts/elder-air-elemental-eye_veteran.png",
     "family": "Storm",
     "covers": "Electricity brand, air, havoc, thunder",
     "displayName": "Elder Air Elemental Eye (Heroic Catalyst — Storm)"
@@ -345,7 +345,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/elder-air-elemental-eye_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/elder-air-elemental-eye_veteran.png",
     "family": "Storm",
     "displayName": "Elder Air Elemental Eye (dose) (Heroic)"
   },
@@ -357,7 +357,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/storm-giant-thunder-heart_a-grade.png",
+    "icon": "assets/icons/components-catalysts/storm-giant-thunder-heart_heroic.png",
     "family": "Storm",
     "covers": "Electricity brand, air, havoc, thunder",
     "displayName": "Storm Giant Thunder-Heart (Legendary Catalyst — Storm)"
@@ -370,7 +370,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/storm-giant-thunder-heart_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/storm-giant-thunder-heart_heroic.png",
     "family": "Storm",
     "displayName": "Storm Giant Thunder-Heart (dose) (Legendary)"
   },
@@ -382,7 +382,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/small-earth-elemental-geode_e-grade.png",
+    "icon": "assets/icons/components-catalysts/small-earth-elemental-geode_normal.png",
     "family": "Stone",
     "covers": "Earth, burrow, barrier, petrification",
     "displayName": "Small Earth Elemental Geode (Novice Catalyst — Stone)"
@@ -395,7 +395,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/small-earth-elemental-geode_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/small-earth-elemental-geode_normal.png",
     "family": "Stone",
     "displayName": "Small Earth Elemental Geode (dose) (Novice)"
   },
@@ -407,7 +407,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/stone-gargoyle-grit_d-grade.png",
+    "icon": "assets/icons/components-catalysts/stone-gargoyle-grit_novice.png",
     "family": "Stone",
     "covers": "Earth, burrow, barrier, petrification",
     "displayName": "Stone Gargoyle Grit (Seasoned Catalyst — Stone)"
@@ -420,7 +420,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/stone-gargoyle-grit_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/stone-gargoyle-grit_novice.png",
     "family": "Stone",
     "displayName": "Stone Gargoyle Grit (dose) (Seasoned)"
   },
@@ -432,7 +432,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/basilisk-eye_c-grade.png",
+    "icon": "assets/icons/components-catalysts/basilisk-eye_seasoned.png",
     "family": "Stone",
     "covers": "Earth, burrow, barrier, petrification",
     "displayName": "Basilisk Eye (Veteran Catalyst — Stone)"
@@ -445,7 +445,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/basilisk-eye_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/basilisk-eye_seasoned.png",
     "family": "Stone",
     "displayName": "Basilisk Eye (dose) (Veteran)"
   },
@@ -457,7 +457,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/stone-golem-core_b-grade.png",
+    "icon": "assets/icons/components-catalysts/stone-golem-core_veteran.png",
     "family": "Stone",
     "covers": "Earth, burrow, barrier, petrification",
     "displayName": "Stone Golem Core (Heroic Catalyst — Stone)"
@@ -470,7 +470,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/stone-golem-core_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/stone-golem-core_veteran.png",
     "family": "Stone",
     "displayName": "Stone Golem Core (dose) (Heroic)"
   },
@@ -482,7 +482,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/elder-earth-elemental-heart_a-grade.png",
+    "icon": "assets/icons/components-catalysts/elder-earth-elemental-heart_heroic.png",
     "family": "Stone",
     "covers": "Earth, burrow, barrier, petrification",
     "displayName": "Elder Earth Elemental Heart (Legendary Catalyst — Stone)"
@@ -495,7 +495,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/elder-earth-elemental-heart_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/elder-earth-elemental-heart_heroic.png",
     "family": "Stone",
     "displayName": "Elder Earth Elemental Heart (dose) (Legendary)"
   },
@@ -507,7 +507,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/small-water-elemental-pearl_e-grade.png",
+    "icon": "assets/icons/components-catalysts/small-water-elemental-pearl_normal.png",
     "family": "Tide",
     "covers": "Water, Aquatic, environmental protection (water)",
     "displayName": "Small Water Elemental Pearl (Novice Catalyst — Tide)"
@@ -520,7 +520,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/small-water-elemental-pearl_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/small-water-elemental-pearl_normal.png",
     "family": "Tide",
     "displayName": "Small Water Elemental Pearl (dose) (Novice)"
   },
@@ -532,7 +532,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/mermaid-scale_d-grade.png",
+    "icon": "assets/icons/components-catalysts/mermaid-scale_novice.png",
     "family": "Tide",
     "covers": "Water, Aquatic, environmental protection (water)",
     "displayName": "Mermaid Scale (Seasoned Catalyst — Tide)"
@@ -545,7 +545,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/mermaid-scale_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/mermaid-scale_novice.png",
     "family": "Tide",
     "displayName": "Mermaid Scale (dose) (Seasoned)"
   },
@@ -557,7 +557,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/giant-octopus-ink-sac_c-grade.png",
+    "icon": "assets/icons/components-catalysts/giant-octopus-ink-sac_seasoned.png",
     "family": "Tide",
     "covers": "Water, Aquatic, environmental protection (water)",
     "displayName": "Giant Octopus Ink-Sac (Veteran Catalyst — Tide)"
@@ -570,7 +570,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/giant-octopus-ink-sac_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/giant-octopus-ink-sac_seasoned.png",
     "family": "Tide",
     "displayName": "Giant Octopus Ink-Sac (dose) (Veteran)"
   },
@@ -582,7 +582,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/elder-water-elemental-pearl_b-grade.png",
+    "icon": "assets/icons/components-catalysts/elder-water-elemental-pearl_veteran.png",
     "family": "Tide",
     "covers": "Water, Aquatic, environmental protection (water)",
     "displayName": "Elder Water Elemental Pearl (Heroic Catalyst — Tide)"
@@ -595,7 +595,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/elder-water-elemental-pearl_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/elder-water-elemental-pearl_veteran.png",
     "family": "Tide",
     "displayName": "Elder Water Elemental Pearl (dose) (Heroic)"
   },
@@ -607,7 +607,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/sea-serpent-heart-pearl_a-grade.png",
+    "icon": "assets/icons/components-catalysts/sea-serpent-heart-pearl_heroic.png",
     "family": "Tide",
     "covers": "Water, Aquatic, environmental protection (water)",
     "displayName": "Sea Serpent Heart-Pearl (Legendary Catalyst — Tide)"
@@ -620,7 +620,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/sea-serpent-heart-pearl_heroic.png",
     "family": "Tide",
     "displayName": "Sea Serpent Heart-Pearl (dose) (Legendary)"
   },
@@ -632,7 +632,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/slime-residue_e-grade.png",
+    "icon": "assets/icons/components-catalysts/slime-residue_normal.png",
     "family": "Corrosion",
     "covers": "Acid brand, rust, dissolving",
     "displayName": "Slime Residue (Novice Catalyst — Corrosion)"
@@ -645,7 +645,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/slime-residue_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/slime-residue_normal.png",
     "family": "Corrosion",
     "displayName": "Slime Residue (dose) (Novice)"
   },
@@ -657,7 +657,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/gelatinous-cube-core_d-grade.png",
+    "icon": "assets/icons/components-catalysts/gelatinous-cube-core_novice.png",
     "family": "Corrosion",
     "covers": "Acid brand, rust, dissolving",
     "displayName": "Gelatinous Cube Core (Seasoned Catalyst — Corrosion)"
@@ -670,7 +670,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/gelatinous-cube-core_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/gelatinous-cube-core_novice.png",
     "family": "Corrosion",
     "displayName": "Gelatinous Cube Core (dose) (Seasoned)"
   },
@@ -682,7 +682,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/rust-monster-antenna_c-grade.png",
+    "icon": "assets/icons/components-catalysts/rust-monster-antenna_seasoned.png",
     "family": "Corrosion",
     "covers": "Acid brand, rust, dissolving",
     "displayName": "Rust Monster Antenna (Veteran Catalyst — Corrosion)"
@@ -695,7 +695,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/rust-monster-antenna_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/rust-monster-antenna_seasoned.png",
     "family": "Corrosion",
     "displayName": "Rust Monster Antenna (dose) (Veteran)"
   },
@@ -707,7 +707,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/giant-spider-queen-venom_b-grade.png",
+    "icon": "assets/icons/components-catalysts/giant-spider-queen-venom_veteran.png",
     "family": "Corrosion",
     "covers": "Acid brand, rust, dissolving",
     "displayName": "Giant Spider Queen Venom (Heroic Catalyst — Corrosion)"
@@ -720,7 +720,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/giant-spider-queen-venom_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/giant-spider-queen-venom_veteran.png",
     "family": "Corrosion",
     "displayName": "Giant Spider Queen Venom (dose) (Heroic)"
   },
@@ -732,7 +732,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/great-dragon-bile_a-grade.png",
+    "icon": "assets/icons/components-catalysts/great-dragon-bile_heroic.png",
     "family": "Corrosion",
     "covers": "Acid brand, rust, dissolving",
     "displayName": "Great Dragon Bile (Legendary Catalyst — Corrosion)"
@@ -745,7 +745,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/great-dragon-bile_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/great-dragon-bile_heroic.png",
     "family": "Corrosion",
     "displayName": "Great Dragon Bile (dose) (Legendary)"
   },
@@ -757,7 +757,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/giant-crab-chitin_e-grade.png",
+    "icon": "assets/icons/components-catalysts/giant-crab-chitin_normal.png",
     "family": "Warding",
     "covers": "Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities",
     "displayName": "Giant Crab Chitin (Novice Catalyst — Warding)"
@@ -770,7 +770,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/giant-crab-chitin_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/giant-crab-chitin_normal.png",
     "family": "Warding",
     "displayName": "Giant Crab Chitin (dose) (Novice)"
   },
@@ -782,7 +782,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/golden-ram-fleece_d-grade.png",
+    "icon": "assets/icons/components-catalysts/golden-ram-fleece_novice.png",
     "family": "Warding",
     "covers": "Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities",
     "displayName": "Golden Ram Fleece (Seasoned Catalyst — Warding)"
@@ -795,7 +795,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/golden-ram-fleece_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/golden-ram-fleece_novice.png",
     "family": "Warding",
     "displayName": "Golden Ram Fleece (dose) (Seasoned)"
   },
@@ -807,7 +807,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/glass-golem-lens_c-grade.png",
+    "icon": "assets/icons/components-catalysts/glass-golem-lens_seasoned.png",
     "family": "Warding",
     "covers": "Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities",
     "displayName": "Glass Golem Lens (Veteran Catalyst — Warding)"
@@ -820,7 +820,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/glass-golem-lens_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/glass-golem-lens_seasoned.png",
     "family": "Warding",
     "displayName": "Glass Golem Lens (dose) (Veteran)"
   },
@@ -832,7 +832,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/metal-golem-plate_b-grade.png",
+    "icon": "assets/icons/components-catalysts/metal-golem-plate_veteran.png",
     "family": "Warding",
     "covers": "Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities",
     "displayName": "Metal Golem Plate (Heroic Catalyst — Warding)"
@@ -845,7 +845,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/metal-golem-plate_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/metal-golem-plate_veteran.png",
     "family": "Warding",
     "displayName": "Metal Golem Plate (dose) (Heroic)"
   },
@@ -857,7 +857,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/great-dragon-scale_a-grade.png",
+    "icon": "assets/icons/components-catalysts/great-dragon-scale_heroic.png",
     "family": "Warding",
     "covers": "Protection, deflection, arcane protection, sanctuary; Armor, Parry, Toughness, Soak bonuses; immunities",
     "displayName": "Great Dragon Scale (Legendary Catalyst — Warding)"
@@ -870,7 +870,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/great-dragon-scale_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/great-dragon-scale_heroic.png",
     "family": "Warding",
     "displayName": "Great Dragon Scale (dose) (Legendary)"
   },
@@ -882,7 +882,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/bugbear-knucklebone_e-grade.png",
+    "icon": "assets/icons/components-catalysts/bugbear-knucklebone_normal.png",
     "family": "Martial",
     "covers": "Attack, damage, AP bonuses; Combat Edges; smite, warrior's gift",
     "displayName": "Bugbear Knucklebone (Novice Catalyst — Martial)"
@@ -895,7 +895,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/bugbear-knucklebone_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/bugbear-knucklebone_normal.png",
     "family": "Martial",
     "displayName": "Bugbear Knucklebone (dose) (Novice)"
   },
@@ -907,7 +907,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/minotaur-horn_d-grade.png",
+    "icon": "assets/icons/components-catalysts/minotaur-horn_novice.png",
     "family": "Martial",
     "covers": "Attack, damage, AP bonuses; Combat Edges; smite, warrior's gift",
     "displayName": "Minotaur Horn (Seasoned Catalyst — Martial)"
@@ -920,7 +920,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/minotaur-horn_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/minotaur-horn_novice.png",
     "family": "Martial",
     "displayName": "Minotaur Horn (dose) (Seasoned)"
   },
@@ -932,7 +932,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/hill-giant-sinew_c-grade.png",
+    "icon": "assets/icons/components-catalysts/hill-giant-sinew_seasoned.png",
     "family": "Martial",
     "covers": "Attack, damage, AP bonuses; Combat Edges; smite, warrior's gift",
     "displayName": "Hill Giant Sinew (Veteran Catalyst — Martial)"
@@ -945,7 +945,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/hill-giant-sinew_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/hill-giant-sinew_seasoned.png",
     "family": "Martial",
     "displayName": "Hill Giant Sinew (dose) (Veteran)"
   },
@@ -957,7 +957,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/skeletal-champion-marrow_b-grade.png",
+    "icon": "assets/icons/components-catalysts/skeletal-champion-marrow_veteran.png",
     "family": "Martial",
     "covers": "Attack, damage, AP bonuses; Combat Edges; smite, warrior's gift",
     "displayName": "Skeletal Champion Marrow (Heroic Catalyst — Martial)"
@@ -970,7 +970,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/skeletal-champion-marrow_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/skeletal-champion-marrow_veteran.png",
     "family": "Martial",
     "displayName": "Skeletal Champion Marrow (dose) (Heroic)"
   },
@@ -982,7 +982,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/century-beast-fang_a-grade.png",
+    "icon": "assets/icons/components-catalysts/century-beast-fang_heroic.png",
     "family": "Martial",
     "covers": "Attack, damage, AP bonuses; Combat Edges; smite, warrior's gift",
     "displayName": "Century Beast Fang (Legendary Catalyst — Martial)"
@@ -995,7 +995,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/century-beast-fang_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/century-beast-fang_heroic.png",
     "family": "Martial",
     "displayName": "Century Beast Fang (dose) (Legendary)"
   },
@@ -1007,7 +1007,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/moss-man-bloom_e-grade.png",
+    "icon": "assets/icons/components-catalysts/moss-man-bloom_normal.png",
     "family": "Vitality",
     "covers": "Healing, relief, resurrection; Vigor and Strength boosts",
     "displayName": "Moss Man Bloom (Novice Catalyst — Vitality)"
@@ -1020,7 +1020,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/moss-man-bloom_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/moss-man-bloom_normal.png",
     "family": "Vitality",
     "displayName": "Moss Man Bloom (dose) (Novice)"
   },
@@ -1032,7 +1032,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/common-troll-blood_d-grade.png",
+    "icon": "assets/icons/components-catalysts/common-troll-blood_novice.png",
     "family": "Vitality",
     "covers": "Healing, relief, resurrection; Vigor and Strength boosts",
     "displayName": "Common Troll Blood (Seasoned Catalyst — Vitality)"
@@ -1045,7 +1045,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/common-troll-blood_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/common-troll-blood_novice.png",
     "family": "Vitality",
     "displayName": "Common Troll Blood (dose) (Seasoned)"
   },
@@ -1057,7 +1057,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/unicorn-horn-shaving_c-grade.png",
+    "icon": "assets/icons/components-catalysts/unicorn-horn-shaving_seasoned.png",
     "family": "Vitality",
     "covers": "Healing, relief, resurrection; Vigor and Strength boosts",
     "displayName": "Unicorn Horn Shaving (Veteran Catalyst — Vitality)"
@@ -1070,7 +1070,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/unicorn-horn-shaving_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/unicorn-horn-shaving_seasoned.png",
     "family": "Vitality",
     "displayName": "Unicorn Horn Shaving (dose) (Veteran)"
   },
@@ -1082,7 +1082,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/tree-folk-heartsap_b-grade.png",
+    "icon": "assets/icons/components-catalysts/tree-folk-heartsap_veteran.png",
     "family": "Vitality",
     "covers": "Healing, relief, resurrection; Vigor and Strength boosts",
     "displayName": "Tree Folk Heartsap (Heroic Catalyst — Vitality)"
@@ -1095,7 +1095,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/tree-folk-heartsap_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/tree-folk-heartsap_veteran.png",
     "family": "Vitality",
     "displayName": "Tree Folk Heartsap (dose) (Heroic)"
   },
@@ -1107,7 +1107,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/great-tree-heartsap_a-grade.png",
+    "icon": "assets/icons/components-catalysts/great-tree-heartsap_heroic.png",
     "family": "Vitality",
     "covers": "Healing, relief, resurrection; Vigor and Strength boosts",
     "displayName": "Great Tree Heartsap (Legendary Catalyst — Vitality)"
@@ -1120,7 +1120,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/great-tree-heartsap_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/great-tree-heartsap_heroic.png",
     "family": "Vitality",
     "displayName": "Great Tree Heartsap (dose) (Legendary)"
   },
@@ -1132,7 +1132,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/pixie-dust_e-grade.png",
+    "icon": "assets/icons/components-catalysts/pixie-dust_normal.png",
     "family": "Mind",
     "covers": "Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges",
     "displayName": "Pixie Dust (Novice Catalyst — Mind)"
@@ -1145,7 +1145,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/pixie-dust_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/pixie-dust_normal.png",
     "family": "Mind",
     "displayName": "Pixie Dust (dose) (Novice)"
   },
@@ -1157,7 +1157,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/nymphs-lock_d-grade.png",
+    "icon": "assets/icons/components-catalysts/nymphs-lock_novice.png",
     "family": "Mind",
     "covers": "Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges",
     "displayName": "Nymph's Lock (Seasoned Catalyst — Mind)"
@@ -1170,7 +1170,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/nymphs-lock_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/nymphs-lock_novice.png",
     "family": "Mind",
     "displayName": "Nymph's Lock (dose) (Seasoned)"
   },
@@ -1182,7 +1182,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/lamia-scale_c-grade.png",
+    "icon": "assets/icons/components-catalysts/lamia-scale_seasoned.png",
     "family": "Mind",
     "covers": "Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges",
     "displayName": "Lamia Scale (Veteran Catalyst — Mind)"
@@ -1195,7 +1195,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/lamia-scale_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/lamia-scale_seasoned.png",
     "family": "Mind",
     "displayName": "Lamia Scale (dose) (Veteran)"
   },
@@ -1207,7 +1207,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/naga-sorcerers-eye_b-grade.png",
+    "icon": "assets/icons/components-catalysts/naga-sorcerers-eye_veteran.png",
     "family": "Mind",
     "covers": "Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges",
     "displayName": "Naga Sorcerer's Eye (Heroic Catalyst — Mind)"
@@ -1220,7 +1220,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/naga-sorcerers-eye_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/naga-sorcerers-eye_veteran.png",
     "family": "Mind",
     "displayName": "Naga Sorcerer's Eye (dose) (Heroic)"
   },
@@ -1232,7 +1232,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/sphinx-riddle-stone_a-grade.png",
+    "icon": "assets/icons/components-catalysts/sphinx-riddle-stone_heroic.png",
     "family": "Mind",
     "covers": "Empathy, puppet, mind reading, fear, confusion, slumber; Smarts, Spirit, social and Leadership Edges",
     "displayName": "Sphinx Riddle-Stone (Legendary Catalyst — Mind)"
@@ -1245,7 +1245,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/sphinx-riddle-stone_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/sphinx-riddle-stone_heroic.png",
     "family": "Mind",
     "displayName": "Sphinx Riddle-Stone (dose) (Legendary)"
   },
@@ -1257,7 +1257,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/darkmantle-ink_e-grade.png",
+    "icon": "assets/icons/components-catalysts/darkmantle-ink_normal.png",
     "family": "Shadow",
     "covers": "Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery",
     "displayName": "Darkmantle Ink (Novice Catalyst — Shadow)"
@@ -1270,7 +1270,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/darkmantle-ink_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/darkmantle-ink_normal.png",
     "family": "Shadow",
     "displayName": "Darkmantle Ink (dose) (Novice)"
   },
@@ -1282,7 +1282,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/shadow-residue_d-grade.png",
+    "icon": "assets/icons/components-catalysts/shadow-residue_novice.png",
     "family": "Shadow",
     "covers": "Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery",
     "displayName": "Shadow Residue (Seasoned Catalyst — Shadow)"
@@ -1295,7 +1295,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/shadow-residue_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/shadow-residue_novice.png",
     "family": "Shadow",
     "displayName": "Shadow Residue (dose) (Seasoned)"
   },
@@ -1307,7 +1307,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/greater-changeling-skin_c-grade.png",
+    "icon": "assets/icons/components-catalysts/greater-changeling-skin_seasoned.png",
     "family": "Shadow",
     "covers": "Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery",
     "displayName": "Greater Changeling Skin (Veteran Catalyst — Shadow)"
@@ -1320,7 +1320,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/greater-changeling-skin_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/greater-changeling-skin_seasoned.png",
     "family": "Shadow",
     "displayName": "Greater Changeling Skin (dose) (Veteran)"
   },
@@ -1332,7 +1332,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/wraith-shroud_b-grade.png",
+    "icon": "assets/icons/components-catalysts/wraith-shroud_veteran.png",
     "family": "Shadow",
     "covers": "Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery",
     "displayName": "Wraith Shroud (Heroic Catalyst — Shadow)"
@@ -1345,7 +1345,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/wraith-shroud_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/wraith-shroud_veteran.png",
     "family": "Shadow",
     "displayName": "Wraith Shroud (dose) (Heroic)"
   },
@@ -1357,7 +1357,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/rakshasa-pelt_a-grade.png",
+    "icon": "assets/icons/components-catalysts/rakshasa-pelt_heroic.png",
     "family": "Shadow",
     "covers": "Invisibility, darkness, illusion, disguise, conceal arcana; Stealth and Thievery",
     "displayName": "Rakshasa Pelt (Legendary Catalyst — Shadow)"
@@ -1370,7 +1370,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/rakshasa-pelt_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/rakshasa-pelt_heroic.png",
     "family": "Shadow",
     "displayName": "Rakshasa Pelt (dose) (Legendary)"
   },
@@ -1382,7 +1382,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/giant-spider-silk-gland_e-grade.png",
+    "icon": "assets/icons/components-catalysts/giant-spider-silk-gland_normal.png",
     "family": "Motion",
     "covers": "Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics",
     "displayName": "Giant Spider Silk-Gland (Novice Catalyst — Motion)"
@@ -1395,7 +1395,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/giant-spider-silk-gland_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/giant-spider-silk-gland_normal.png",
     "family": "Motion",
     "displayName": "Giant Spider Silk-Gland (dose) (Novice)"
   },
@@ -1407,7 +1407,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/hippogriff-feather_d-grade.png",
+    "icon": "assets/icons/components-catalysts/hippogriff-feather_novice.png",
     "family": "Motion",
     "covers": "Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics",
     "displayName": "Hippogriff Feather (Seasoned Catalyst — Motion)"
@@ -1420,7 +1420,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/hippogriff-feather_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/hippogriff-feather_novice.png",
     "family": "Motion",
     "displayName": "Hippogriff Feather (dose) (Seasoned)"
   },
@@ -1432,7 +1432,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/pegasus-pinion_c-grade.png",
+    "icon": "assets/icons/components-catalysts/pegasus-pinion_seasoned.png",
     "family": "Motion",
     "covers": "Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics",
     "displayName": "Pegasus Pinion (Veteran Catalyst — Motion)"
@@ -1445,7 +1445,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/pegasus-pinion_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/pegasus-pinion_seasoned.png",
     "family": "Motion",
     "displayName": "Pegasus Pinion (dose) (Veteran)"
   },
@@ -1457,7 +1457,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/bottled-jinni-breath_b-grade.png",
+    "icon": "assets/icons/components-catalysts/bottled-jinni-breath_veteran.png",
     "family": "Motion",
     "covers": "Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics",
     "displayName": "Bottled Jinni Breath (Heroic Catalyst — Motion)"
@@ -1470,7 +1470,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/bottled-jinni-breath_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/bottled-jinni-breath_veteran.png",
     "family": "Motion",
     "displayName": "Bottled Jinni Breath (dose) (Heroic)"
   },
@@ -1482,7 +1482,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/nightmare-hoof_a-grade.png",
+    "icon": "assets/icons/components-catalysts/nightmare-hoof_heroic.png",
     "family": "Motion",
     "covers": "Speed, fly, teleport, wall walker; Pace, running die, jumping, Athletics",
     "displayName": "Nightmare Hoof (Legendary Catalyst — Motion)"
@@ -1495,7 +1495,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/nightmare-hoof_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/nightmare-hoof_heroic.png",
     "family": "Motion",
     "displayName": "Nightmare Hoof (dose) (Legendary)"
   },
@@ -1507,7 +1507,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/bird-of-prey-eye_e-grade.png",
+    "icon": "assets/icons/components-catalysts/bird-of-prey-eye_normal.png",
     "family": "Insight",
     "covers": "Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense",
     "displayName": "Bird of Prey Eye (Novice Catalyst — Insight)"
@@ -1520,7 +1520,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/bird-of-prey-eye_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/bird-of-prey-eye_normal.png",
     "family": "Insight",
     "displayName": "Bird of Prey Eye (dose) (Novice)"
   },
@@ -1532,7 +1532,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/peryton-antler_d-grade.png",
+    "icon": "assets/icons/components-catalysts/peryton-antler_novice.png",
     "family": "Insight",
     "covers": "Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense",
     "displayName": "Peryton Antler (Seasoned Catalyst — Insight)"
@@ -1545,7 +1545,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/peryton-antler_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/peryton-antler_novice.png",
     "family": "Insight",
     "displayName": "Peryton Antler (dose) (Seasoned)"
   },
@@ -1557,7 +1557,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/observer-eye_c-grade.png",
+    "icon": "assets/icons/components-catalysts/observer-eye_seasoned.png",
     "family": "Insight",
     "covers": "Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense",
     "displayName": "Observer Eye (Veteran Catalyst — Insight)"
@@ -1570,7 +1570,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/observer-eye_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/observer-eye_seasoned.png",
     "family": "Insight",
     "displayName": "Observer Eye (dose) (Veteran)"
   },
@@ -1582,7 +1582,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/cyclops-eye_b-grade.png",
+    "icon": "assets/icons/components-catalysts/cyclops-eye_veteran.png",
     "family": "Insight",
     "covers": "Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense",
     "displayName": "Cyclops Eye (Heroic Catalyst — Insight)"
@@ -1595,7 +1595,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/cyclops-eye_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/cyclops-eye_veteran.png",
     "family": "Insight",
     "displayName": "Cyclops Eye (dose) (Heroic)"
   },
@@ -1607,7 +1607,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/beyonder-lens_a-grade.png",
+    "icon": "assets/icons/components-catalysts/beyonder-lens_heroic.png",
     "family": "Insight",
     "covers": "Detect arcana, farsight, scrying, divination, locate, darksight; Notice, Danger Sense",
     "displayName": "Beyonder Lens (Legendary Catalyst — Insight)"
@@ -1620,7 +1620,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/beyonder-lens_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/beyonder-lens_heroic.png",
     "family": "Insight",
     "displayName": "Beyonder Lens (dose) (Legendary)"
   },
@@ -1632,7 +1632,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/ghoul-nail_e-grade.png",
+    "icon": "assets/icons/components-catalysts/ghoul-nail_normal.png",
     "family": "Necrotic",
     "covers": "Zombie, summon undead, drain Power Points, curse; death effects",
     "displayName": "Ghoul Nail (Novice Catalyst — Necrotic)"
@@ -1645,7 +1645,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/ghoul-nail_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/ghoul-nail_normal.png",
     "family": "Necrotic",
     "displayName": "Ghoul Nail (dose) (Novice)"
   },
@@ -1657,7 +1657,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/wight-grave-dust_d-grade.png",
+    "icon": "assets/icons/components-catalysts/wight-grave-dust_novice.png",
     "family": "Necrotic",
     "covers": "Zombie, summon undead, drain Power Points, curse; death effects",
     "displayName": "Wight Grave-Dust (Seasoned Catalyst — Necrotic)"
@@ -1670,7 +1670,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/wight-grave-dust_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/wight-grave-dust_novice.png",
     "family": "Necrotic",
     "displayName": "Wight Grave-Dust (dose) (Seasoned)"
   },
@@ -1682,7 +1682,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/mummy-wrappings_c-grade.png",
+    "icon": "assets/icons/components-catalysts/mummy-wrappings_seasoned.png",
     "family": "Necrotic",
     "covers": "Zombie, summon undead, drain Power Points, curse; death effects",
     "displayName": "Mummy Wrappings (Veteran Catalyst — Necrotic)"
@@ -1695,7 +1695,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/mummy-wrappings_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/mummy-wrappings_seasoned.png",
     "family": "Necrotic",
     "displayName": "Mummy Wrappings (dose) (Veteran)"
   },
@@ -1707,7 +1707,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/draugr-barrow-iron_b-grade.png",
+    "icon": "assets/icons/components-catalysts/draugr-barrow-iron_veteran.png",
     "family": "Necrotic",
     "covers": "Zombie, summon undead, drain Power Points, curse; death effects",
     "displayName": "Draugr Barrow-Iron (Heroic Catalyst — Necrotic)"
@@ -1720,7 +1720,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/draugr-barrow-iron_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/draugr-barrow-iron_veteran.png",
     "family": "Necrotic",
     "displayName": "Draugr Barrow-Iron (dose) (Heroic)"
   },
@@ -1732,7 +1732,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/lich-phylactery-shard_a-grade.png",
+    "icon": "assets/icons/components-catalysts/lich-phylactery-shard_heroic.png",
     "family": "Necrotic",
     "covers": "Zombie, summon undead, drain Power Points, curse; death effects",
     "displayName": "Lich Phylactery Shard (Legendary Catalyst — Necrotic)"
@@ -1745,7 +1745,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/lich-phylactery-shard_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/lich-phylactery-shard_heroic.png",
     "family": "Necrotic",
     "displayName": "Lich Phylactery Shard (dose) (Legendary)"
   },
@@ -1757,7 +1757,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/saints-ash_e-grade.png",
+    "icon": "assets/icons/components-catalysts/saints-ash_normal.png",
     "family": "Sacred",
     "covers": "Light, banish, Light brand, holy damage, anti-undead",
     "displayName": "Saint's Ash (Novice Catalyst — Sacred)"
@@ -1770,7 +1770,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/saints-ash_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/saints-ash_normal.png",
     "family": "Sacred",
     "displayName": "Saint's Ash (dose) (Novice)"
   },
@@ -1782,7 +1782,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/celestial-down_d-grade.png",
+    "icon": "assets/icons/components-catalysts/celestial-down_novice.png",
     "family": "Sacred",
     "covers": "Light, banish, Light brand, holy damage, anti-undead",
     "displayName": "Celestial Down (Seasoned Catalyst — Sacred)"
@@ -1795,7 +1795,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/celestial-down_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/celestial-down_novice.png",
     "family": "Sacred",
     "displayName": "Celestial Down (dose) (Seasoned)"
   },
@@ -1807,7 +1807,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/consecrated-choir-glass_c-grade.png",
+    "icon": "assets/icons/components-catalysts/consecrated-choir-glass_seasoned.png",
     "family": "Sacred",
     "covers": "Light, banish, Light brand, holy damage, anti-undead",
     "displayName": "Consecrated Choir-Glass (Veteran Catalyst — Sacred)"
@@ -1820,7 +1820,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/consecrated-choir-glass_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/consecrated-choir-glass_seasoned.png",
     "family": "Sacred",
     "displayName": "Consecrated Choir-Glass (dose) (Veteran)"
   },
@@ -1832,7 +1832,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/celestial-pinion_b-grade.png",
+    "icon": "assets/icons/components-catalysts/celestial-pinion_veteran.png",
     "family": "Sacred",
     "covers": "Light, banish, Light brand, holy damage, anti-undead",
     "displayName": "Celestial Pinion (Heroic Catalyst — Sacred)"
@@ -1845,7 +1845,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/celestial-pinion_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/celestial-pinion_veteran.png",
     "family": "Sacred",
     "displayName": "Celestial Pinion (dose) (Heroic)"
   },
@@ -1857,7 +1857,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/halo-fragment_a-grade.png",
+    "icon": "assets/icons/components-catalysts/halo-fragment_heroic.png",
     "family": "Sacred",
     "covers": "Light, banish, Light brand, holy damage, anti-undead",
     "displayName": "Halo Fragment (Legendary Catalyst — Sacred)"
@@ -1870,7 +1870,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/halo-fragment_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/halo-fragment_heroic.png",
     "family": "Sacred",
     "displayName": "Halo Fragment (dose) (Legendary)"
   },
@@ -1882,7 +1882,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/imp-horn_e-grade.png",
+    "icon": "assets/icons/components-catalysts/imp-horn_normal.png",
     "family": "Infernal",
     "covers": "Hellfire and Darkness brand, summon ally (demonic), corruption",
     "displayName": "Imp Horn (Novice Catalyst — Infernal)"
@@ -1895,7 +1895,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/imp-horn_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/imp-horn_normal.png",
     "family": "Infernal",
     "displayName": "Imp Horn (dose) (Novice)"
   },
@@ -1907,7 +1907,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/hellhound-fang_d-grade.png",
+    "icon": "assets/icons/components-catalysts/hellhound-fang_novice.png",
     "family": "Infernal",
     "covers": "Hellfire and Darkness brand, summon ally (demonic), corruption",
     "displayName": "Hellhound Fang (Seasoned Catalyst — Infernal)"
@@ -1920,7 +1920,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/hellhound-fang_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/hellhound-fang_novice.png",
     "family": "Infernal",
     "displayName": "Hellhound Fang (dose) (Seasoned)"
   },
@@ -1932,7 +1932,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/demonic-soldiers-brand_c-grade.png",
+    "icon": "assets/icons/components-catalysts/demonic-soldiers-brand_seasoned.png",
     "family": "Infernal",
     "covers": "Hellfire and Darkness brand, summon ally (demonic), corruption",
     "displayName": "Demonic Soldier's Brand (Veteran Catalyst — Infernal)"
@@ -1945,7 +1945,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/demonic-soldiers-brand_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/demonic-soldiers-brand_seasoned.png",
     "family": "Infernal",
     "displayName": "Demonic Soldier's Brand (dose) (Veteran)"
   },
@@ -1957,7 +1957,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/fury-talon_b-grade.png",
+    "icon": "assets/icons/components-catalysts/fury-talon_veteran.png",
     "family": "Infernal",
     "covers": "Hellfire and Darkness brand, summon ally (demonic), corruption",
     "displayName": "Fury Talon (Heroic Catalyst — Infernal)"
@@ -1970,7 +1970,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/fury-talon_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/fury-talon_veteran.png",
     "family": "Infernal",
     "displayName": "Fury Talon (dose) (Heroic)"
   },
@@ -1982,7 +1982,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/balor-heart-ember_a-grade.png",
+    "icon": "assets/icons/components-catalysts/balor-heart-ember_heroic.png",
     "family": "Infernal",
     "covers": "Hellfire and Darkness brand, summon ally (demonic), corruption",
     "displayName": "Balor Heart-Ember (Legendary Catalyst — Infernal)"
@@ -1995,7 +1995,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/balor-heart-ember_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/balor-heart-ember_heroic.png",
     "family": "Infernal",
     "displayName": "Balor Heart-Ember (dose) (Legendary)"
   },
@@ -2007,7 +2007,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/dire-wolf-fang_e-grade.png",
+    "icon": "assets/icons/components-catalysts/dire-wolf-fang_normal.png",
     "family": "Wild",
     "covers": "Beast friend, summon animal, shape change; Survival, Riding",
     "displayName": "Dire Wolf Fang (Novice Catalyst — Wild)"
@@ -2020,7 +2020,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/dire-wolf-fang_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/dire-wolf-fang_normal.png",
     "family": "Wild",
     "displayName": "Dire Wolf Fang (dose) (Novice)"
   },
@@ -2032,7 +2032,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/owlbear-plume_d-grade.png",
+    "icon": "assets/icons/components-catalysts/owlbear-plume_novice.png",
     "family": "Wild",
     "covers": "Beast friend, summon animal, shape change; Survival, Riding",
     "displayName": "Owlbear Plume (Seasoned Catalyst — Wild)"
@@ -2045,7 +2045,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/owlbear-plume_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/owlbear-plume_novice.png",
     "family": "Wild",
     "displayName": "Owlbear Plume (dose) (Seasoned)"
   },
@@ -2057,7 +2057,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/sabre-tooth-fang_c-grade.png",
+    "icon": "assets/icons/components-catalysts/sabre-tooth-fang_seasoned.png",
     "family": "Wild",
     "covers": "Beast friend, summon animal, shape change; Survival, Riding",
     "displayName": "Sabre-Tooth Fang (Veteran Catalyst — Wild)"
@@ -2070,7 +2070,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/sabre-tooth-fang_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/sabre-tooth-fang_seasoned.png",
     "family": "Wild",
     "displayName": "Sabre-Tooth Fang (dose) (Veteran)"
   },
@@ -2082,7 +2082,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/nature-spirit-seed_b-grade.png",
+    "icon": "assets/icons/components-catalysts/nature-spirit-seed_veteran.png",
     "family": "Wild",
     "covers": "Beast friend, summon animal, shape change; Survival, Riding",
     "displayName": "Nature Spirit Seed (Heroic Catalyst — Wild)"
@@ -2095,7 +2095,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/nature-spirit-seed_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/nature-spirit-seed_veteran.png",
     "family": "Wild",
     "displayName": "Nature Spirit Seed (dose) (Heroic)"
   },
@@ -2107,7 +2107,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/hydra-heart_a-grade.png",
+    "icon": "assets/icons/components-catalysts/hydra-heart_heroic.png",
     "family": "Wild",
     "covers": "Beast friend, summon animal, shape change; Survival, Riding",
     "displayName": "Hydra Heart (Legendary Catalyst — Wild)"
@@ -2120,7 +2120,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/hydra-heart_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/hydra-heart_heroic.png",
     "family": "Wild",
     "displayName": "Hydra Heart (dose) (Legendary)"
   },
@@ -2132,7 +2132,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-catalysts/glyph-chalk_e-grade.png",
+    "icon": "assets/icons/components-catalysts/glyph-chalk_normal.png",
     "family": "Arcane",
     "covers": "Dispel, detect arcana, arcane-skill bonuses, Spellweaver's Focus, Wellspring, Power Edges",
     "displayName": "Glyph Chalk (Novice Catalyst — Arcane)"
@@ -2145,7 +2145,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 15,
-    "icon": "assets/icons/components-catalyst-doses/glyph-chalk_e-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/glyph-chalk_normal.png",
     "family": "Arcane",
     "displayName": "Glyph Chalk (dose) (Novice)"
   },
@@ -2157,7 +2157,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-catalysts/serpentfolk-mage-scale_d-grade.png",
+    "icon": "assets/icons/components-catalysts/serpentfolk-mage-scale_novice.png",
     "family": "Arcane",
     "covers": "Dispel, detect arcana, arcane-skill bonuses, Spellweaver's Focus, Wellspring, Power Edges",
     "displayName": "Serpentfolk Mage Scale (Seasoned Catalyst — Arcane)"
@@ -2170,7 +2170,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 30,
-    "icon": "assets/icons/components-catalyst-doses/serpentfolk-mage-scale_d-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/serpentfolk-mage-scale_novice.png",
     "family": "Arcane",
     "displayName": "Serpentfolk Mage Scale (dose) (Seasoned)"
   },
@@ -2182,7 +2182,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-catalysts/ogre-mage-tusk_c-grade.png",
+    "icon": "assets/icons/components-catalysts/ogre-mage-tusk_seasoned.png",
     "family": "Arcane",
     "covers": "Dispel, detect arcana, arcane-skill bonuses, Spellweaver's Focus, Wellspring, Power Edges",
     "displayName": "Ogre Mage Tusk (Veteran Catalyst — Arcane)"
@@ -2195,7 +2195,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 45,
-    "icon": "assets/icons/components-catalyst-doses/ogre-mage-tusk_c-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/ogre-mage-tusk_seasoned.png",
     "family": "Arcane",
     "displayName": "Ogre Mage Tusk (dose) (Veteran)"
   },
@@ -2207,7 +2207,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-catalysts/mage-bane-mantle_b-grade.png",
+    "icon": "assets/icons/components-catalysts/mage-bane-mantle_veteran.png",
     "family": "Arcane",
     "covers": "Dispel, detect arcana, arcane-skill bonuses, Spellweaver's Focus, Wellspring, Power Edges",
     "displayName": "Mage Bane Mantle (Heroic Catalyst — Arcane)"
@@ -2220,7 +2220,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 60,
-    "icon": "assets/icons/components-catalyst-doses/mage-bane-mantle_b-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/mage-bane-mantle_veteran.png",
     "family": "Arcane",
     "displayName": "Mage Bane Mantle (dose) (Heroic)"
   },
@@ -2232,7 +2232,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-catalysts/great-dragon-heart_a-grade.png",
+    "icon": "assets/icons/components-catalysts/great-dragon-heart_heroic.png",
     "family": "Arcane",
     "covers": "Dispel, detect arcana, arcane-skill bonuses, Spellweaver's Focus, Wellspring, Power Edges",
     "displayName": "Great Dragon Heart (Legendary Catalyst — Arcane)"
@@ -2245,7 +2245,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 75,
-    "icon": "assets/icons/components-catalyst-doses/great-dragon-heart_a-grade.png",
+    "icon": "assets/icons/components-catalyst-doses/great-dragon-heart_heroic.png",
     "family": "Arcane",
     "displayName": "Great Dragon Heart (dose) (Legendary)"
   },
@@ -2257,7 +2257,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 300,
-    "icon": "assets/icons/components-reagents/glimmer-shard_e-grade.png",
+    "icon": "assets/icons/components-reagents/glimmer-shard_normal.png",
     "reservoirPP": 10,
     "displayName": "Glimmer Shard (Novice)"
   },
@@ -2269,7 +2269,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 10,
-    "icon": "assets/icons/components-reagent-dust/glimmer-shard_e-grade.png",
+    "icon": "assets/icons/components-reagent-dust/glimmer-shard_normal.png",
     "displayName": "Glimmer Shard Dust (Novice)"
   },
   {
@@ -2280,7 +2280,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 500,
-    "icon": "assets/icons/components-amplifiers/echo-quartz_e-grade.png",
+    "icon": "assets/icons/components-amplifiers/echo-quartz_normal.png",
     "displayName": "Echo Quartz (Novice)"
   },
   {
@@ -2291,7 +2291,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 20,
-    "icon": "assets/icons/components-amplifier-essences/echo-quartz-essence_e-grade.png",
+    "icon": "assets/icons/components-amplifier-essences/echo-quartz-essence_normal.png",
     "displayName": "Echo Quartz essence (Novice)"
   },
   {
@@ -2302,7 +2302,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 150,
-    "icon": "assets/icons/components-matrices/manadew-bead_e-grade.png",
+    "icon": "assets/icons/components-matrices/manadew-bead_normal.png",
     "modifierPP": 1,
     "displayName": "Manadew Bead (Novice)"
   },
@@ -2314,7 +2314,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 600,
-    "icon": "assets/icons/components-reagents/aetherite_d-grade.png",
+    "icon": "assets/icons/components-reagents/aetherite_novice.png",
     "reservoirPP": 25,
     "displayName": "Aetherite (Seasoned)"
   },
@@ -2326,7 +2326,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 20,
-    "icon": "assets/icons/components-reagent-dust/aetherite_d-grade.png",
+    "icon": "assets/icons/components-reagent-dust/aetherite_novice.png",
     "displayName": "Aetherite Dust (Seasoned)"
   },
   {
@@ -2337,7 +2337,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 1000,
-    "icon": "assets/icons/components-amplifiers/chime-silver-fork_d-grade.png",
+    "icon": "assets/icons/components-amplifiers/chime-silver-fork_novice.png",
     "displayName": "Chime-Silver Fork (Seasoned)"
   },
   {
@@ -2348,7 +2348,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 40,
-    "icon": "assets/icons/components-amplifier-essences/chime-silver-fork-essence_d-grade.png",
+    "icon": "assets/icons/components-amplifier-essences/chime-silver-fork-essence_novice.png",
     "displayName": "Chime-Silver Fork essence (Seasoned)"
   },
   {
@@ -2359,7 +2359,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-matrices/stillmana-pearl_d-grade.png",
+    "icon": "assets/icons/components-matrices/stillmana-pearl_novice.png",
     "modifierPP": 3,
     "displayName": "Stillmana Pearl (Seasoned)"
   },
@@ -2371,7 +2371,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 1200,
-    "icon": "assets/icons/components-reagents/arcanite-prism_c-grade.png",
+    "icon": "assets/icons/components-reagents/arcanite-prism_seasoned.png",
     "reservoirPP": 50,
     "displayName": "Arcanite Prism (Veteran)"
   },
@@ -2383,7 +2383,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 30,
-    "icon": "assets/icons/components-reagent-dust/arcanite-prism_c-grade.png",
+    "icon": "assets/icons/components-reagent-dust/arcanite-prism_seasoned.png",
     "displayName": "Arcanite Prism Dust (Veteran)"
   },
   {
@@ -2394,7 +2394,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 2000,
-    "icon": "assets/icons/components-amplifiers/resonant-moonstone_c-grade.png",
+    "icon": "assets/icons/components-amplifiers/resonant-moonstone_seasoned.png",
     "displayName": "Resonant Moonstone (Veteran)"
   },
   {
@@ -2405,7 +2405,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 100,
-    "icon": "assets/icons/components-amplifier-essences/resonant-moonstone-essence_c-grade.png",
+    "icon": "assets/icons/components-amplifier-essences/resonant-moonstone-essence_seasoned.png",
     "displayName": "Resonant Moonstone essence (Veteran)"
   },
   {
@@ -2416,7 +2416,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 700,
-    "icon": "assets/icons/components-matrices/leyglass-shard_c-grade.png",
+    "icon": "assets/icons/components-matrices/leyglass-shard_seasoned.png",
     "modifierPP": 6,
     "displayName": "Leyglass Shard (Veteran)"
   },
@@ -2428,7 +2428,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 2400,
-    "icon": "assets/icons/components-reagents/starheart-sapphire_b-grade.png",
+    "icon": "assets/icons/components-reagents/starheart-sapphire_veteran.png",
     "reservoirPP": 80,
     "displayName": "Starheart Sapphire (Heroic)"
   },
@@ -2440,7 +2440,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 40,
-    "icon": "assets/icons/components-reagent-dust/starheart-sapphire_b-grade.png",
+    "icon": "assets/icons/components-reagent-dust/starheart-sapphire_veteran.png",
     "displayName": "Starheart Sapphire Dust (Heroic)"
   },
   {
@@ -2451,7 +2451,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 4000,
-    "icon": "assets/icons/components-amplifiers/thunderglass-lens_b-grade.png",
+    "icon": "assets/icons/components-amplifiers/thunderglass-lens_veteran.png",
     "displayName": "Thunderglass Lens (Heroic)"
   },
   {
@@ -2462,7 +2462,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 200,
-    "icon": "assets/icons/components-amplifier-essences/thunderglass-lens-essence_b-grade.png",
+    "icon": "assets/icons/components-amplifier-essences/thunderglass-lens-essence_veteran.png",
     "displayName": "Thunderglass Lens essence (Heroic)"
   },
   {
@@ -2473,7 +2473,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 900,
-    "icon": "assets/icons/components-matrices/aether-ingot_b-grade.png",
+    "icon": "assets/icons/components-matrices/aether-ingot_veteran.png",
     "modifierPP": 9,
     "displayName": "Aether Ingot (Heroic)"
   },
@@ -2485,7 +2485,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 4800,
-    "icon": "assets/icons/components-reagents/primordial-diamond_a-grade.png",
+    "icon": "assets/icons/components-reagents/primordial-diamond_heroic.png",
     "reservoirPP": 100,
     "displayName": "Primordial Diamond (Legendary)"
   },
@@ -2497,7 +2497,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 50,
-    "icon": "assets/icons/components-reagent-dust/primordial-diamond_a-grade.png",
+    "icon": "assets/icons/components-reagent-dust/primordial-diamond_heroic.png",
     "displayName": "Primordial Diamond Dust (Legendary)"
   },
   {
@@ -2508,7 +2508,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 8000,
-    "icon": "assets/icons/components-amplifiers/eternity-gyre_a-grade.png",
+    "icon": "assets/icons/components-amplifiers/eternity-gyre_heroic.png",
     "displayName": "Eternity Gyre (Legendary)"
   },
   {
@@ -2519,7 +2519,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 400,
-    "icon": "assets/icons/components-amplifier-essences/eternity-gyre-essence_a-grade.png",
+    "icon": "assets/icons/components-amplifier-essences/eternity-gyre-essence_heroic.png",
     "displayName": "Eternity Gyre essence (Legendary)"
   },
   {
@@ -2530,7 +2530,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 1000,
-    "icon": "assets/icons/components-matrices/wellheart-crystal_a-grade.png",
+    "icon": "assets/icons/components-matrices/wellheart-crystal_heroic.png",
     "modifierPP": 12,
     "displayName": "Wellheart Crystal (Legendary)"
   },
@@ -2542,7 +2542,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 200,
-    "icon": "assets/icons/components-binders/rune-temper-oil_e-grade.png",
+    "icon": "assets/icons/components-binders/rune-temper-oil_normal.png",
     "form": "Weapon",
     "displayName": "Rune-Temper Oil (Novice)"
   },
@@ -2554,7 +2554,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 200,
-    "icon": "assets/icons/components-binders/warding-lacquer_e-grade.png",
+    "icon": "assets/icons/components-binders/warding-lacquer_normal.png",
     "form": "Armor",
     "displayName": "Warding Lacquer (Novice)"
   },
@@ -2566,7 +2566,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 200,
-    "icon": "assets/icons/components-binders/silver-filigree_e-grade.png",
+    "icon": "assets/icons/components-binders/silver-filigree_normal.png",
     "form": "Jewelry",
     "displayName": "Silver Filigree (Novice)"
   },
@@ -2578,7 +2578,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 200,
-    "icon": "assets/icons/components-binders/giant-spider-silk_e-grade.png",
+    "icon": "assets/icons/components-binders/giant-spider-silk_normal.png",
     "form": "Clothing",
     "displayName": "Giant Spider Silk (Novice)"
   },
@@ -2590,7 +2590,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 200,
-    "icon": "assets/icons/components-binders/rowan-core_e-grade.png",
+    "icon": "assets/icons/components-binders/rowan-core_normal.png",
     "form": "Focus",
     "displayName": "Rowan Core (Novice)"
   },
@@ -2602,7 +2602,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 200,
-    "icon": "assets/icons/components-binders/squid-ink-sigils_e-grade.png",
+    "icon": "assets/icons/components-binders/squid-ink-sigils_normal.png",
     "form": "Wondrous",
     "displayName": "Squid-Ink Sigils (Novice)"
   },
@@ -2614,7 +2614,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 5,
-    "icon": "assets/icons/components-vessels/spring-water-vial_e-grade.png",
+    "icon": "assets/icons/components-vessels/spring-water-vial_normal.png",
     "form": "Potion",
     "displayName": "Spring-Water Vial (Novice)"
   },
@@ -2626,7 +2626,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 5,
-    "icon": "assets/icons/components-vessels/lamp-oil-base_e-grade.png",
+    "icon": "assets/icons/components-vessels/lamp-oil-base_normal.png",
     "form": "Oil",
     "displayName": "Lamp-Oil Base (Novice)"
   },
@@ -2638,7 +2638,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 5,
-    "icon": "assets/icons/components-vessels/fired-clay-flask_e-grade.png",
+    "icon": "assets/icons/components-vessels/fired-clay-flask_normal.png",
     "form": "Bomb",
     "displayName": "Fired-Clay Flask (Novice)"
   },
@@ -2650,7 +2650,7 @@
     "rank": "Novice",
     "grade": "E",
     "priceGp": 5,
-    "icon": "assets/icons/components-vessels/vellum-and-iron-gall-ink_e-grade.png",
+    "icon": "assets/icons/components-vessels/vellum-and-iron-gall-ink_normal.png",
     "form": "Scroll",
     "displayName": "Vellum & Iron-Gall Ink (Novice)"
   },
@@ -2662,7 +2662,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-binders/troll-blood-quench_d-grade.png",
+    "icon": "assets/icons/components-binders/troll-blood-quench_novice.png",
     "form": "Weapon",
     "displayName": "Troll-Blood Quench (Seasoned)"
   },
@@ -2674,7 +2674,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-binders/cold-iron-rivets_d-grade.png",
+    "icon": "assets/icons/components-binders/cold-iron-rivets_novice.png",
     "form": "Armor",
     "displayName": "Cold-Iron Rivets (Seasoned)"
   },
@@ -2686,7 +2686,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-binders/moonsilver-setting_d-grade.png",
+    "icon": "assets/icons/components-binders/moonsilver-setting_novice.png",
     "form": "Jewelry",
     "displayName": "Moonsilver Setting (Seasoned)"
   },
@@ -2698,7 +2698,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-binders/arachne-silk_d-grade.png",
+    "icon": "assets/icons/components-binders/arachne-silk_novice.png",
     "form": "Clothing",
     "displayName": "Arachne Silk (Seasoned)"
   },
@@ -2710,7 +2710,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-binders/wyvern-sinew-core_d-grade.png",
+    "icon": "assets/icons/components-binders/wyvern-sinew-core_novice.png",
     "form": "Focus",
     "displayName": "Wyvern-Sinew Core (Seasoned)"
   },
@@ -2722,7 +2722,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 400,
-    "icon": "assets/icons/components-binders/octopus-ink-sigils_d-grade.png",
+    "icon": "assets/icons/components-binders/octopus-ink-sigils_novice.png",
     "form": "Wondrous",
     "displayName": "Octopus-Ink Sigils (Seasoned)"
   },
@@ -2734,7 +2734,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 10,
-    "icon": "assets/icons/components-vessels/moonwell-water_d-grade.png",
+    "icon": "assets/icons/components-vessels/moonwell-water_novice.png",
     "form": "Potion",
     "displayName": "Moonwell Water (Seasoned)"
   },
@@ -2746,7 +2746,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 10,
-    "icon": "assets/icons/components-vessels/ambergris-unguent_d-grade.png",
+    "icon": "assets/icons/components-vessels/ambergris-unguent_novice.png",
     "form": "Oil",
     "displayName": "Ambergris Unguent (Seasoned)"
   },
@@ -2758,7 +2758,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 10,
-    "icon": "assets/icons/components-vessels/blown-glass-sphere_d-grade.png",
+    "icon": "assets/icons/components-vessels/blown-glass-sphere_novice.png",
     "form": "Bomb",
     "displayName": "Blown-Glass Sphere (Seasoned)"
   },
@@ -2770,7 +2770,7 @@
     "rank": "Seasoned",
     "grade": "D",
     "priceGp": 10,
-    "icon": "assets/icons/components-vessels/kidskin-and-silver-ink_d-grade.png",
+    "icon": "assets/icons/components-vessels/kidskin-and-silver-ink_novice.png",
     "form": "Scroll",
     "displayName": "Kidskin & Silver Ink (Seasoned)"
   },
@@ -2782,7 +2782,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 800,
-    "icon": "assets/icons/components-binders/starsilver-inlay_c-grade.png",
+    "icon": "assets/icons/components-binders/starsilver-inlay_seasoned.png",
     "form": "Weapon",
     "displayName": "Starsilver Inlay (Veteran)"
   },
@@ -2794,7 +2794,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 800,
-    "icon": "assets/icons/components-binders/mithral-lacing_c-grade.png",
+    "icon": "assets/icons/components-binders/mithral-lacing_seasoned.png",
     "form": "Armor",
     "displayName": "Mithral Lacing (Veteran)"
   },
@@ -2806,7 +2806,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 800,
-    "icon": "assets/icons/components-binders/electrum-starsetting_c-grade.png",
+    "icon": "assets/icons/components-binders/electrum-starsetting_seasoned.png",
     "form": "Jewelry",
     "displayName": "Electrum Starsetting (Veteran)"
   },
@@ -2818,7 +2818,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 800,
-    "icon": "assets/icons/components-binders/spider-folk-weave_c-grade.png",
+    "icon": "assets/icons/components-binders/spider-folk-weave_seasoned.png",
     "form": "Clothing",
     "displayName": "Spider-Folk Weave (Veteran)"
   },
@@ -2830,7 +2830,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 800,
-    "icon": "assets/icons/components-binders/young-tree-heartwood-core_c-grade.png",
+    "icon": "assets/icons/components-binders/young-tree-heartwood-core_seasoned.png",
     "form": "Focus",
     "displayName": "Young Tree Heartwood Core (Veteran)"
   },
@@ -2842,7 +2842,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 800,
-    "icon": "assets/icons/components-binders/basilisk-blood-sigils_c-grade.png",
+    "icon": "assets/icons/components-binders/basilisk-blood-sigils_seasoned.png",
     "form": "Wondrous",
     "displayName": "Basilisk-Blood Sigils (Veteran)"
   },
@@ -2854,7 +2854,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 25,
-    "icon": "assets/icons/components-vessels/nymphs-tears_c-grade.png",
+    "icon": "assets/icons/components-vessels/nymphs-tears_seasoned.png",
     "form": "Potion",
     "displayName": "Nymph's Tears (Veteran)"
   },
@@ -2866,7 +2866,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 25,
-    "icon": "assets/icons/components-vessels/troll-fat-salve_c-grade.png",
+    "icon": "assets/icons/components-vessels/troll-fat-salve_seasoned.png",
     "form": "Oil",
     "displayName": "Troll-Fat Salve (Veteran)"
   },
@@ -2878,7 +2878,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 25,
-    "icon": "assets/icons/components-vessels/brass-shell_c-grade.png",
+    "icon": "assets/icons/components-vessels/brass-shell_seasoned.png",
     "form": "Bomb",
     "displayName": "Brass Shell (Veteran)"
   },
@@ -2890,7 +2890,7 @@
     "rank": "Veteran",
     "grade": "C",
     "priceGp": 25,
-    "icon": "assets/icons/components-vessels/wyvern-skin-vellum_c-grade.png",
+    "icon": "assets/icons/components-vessels/wyvern-skin-vellum_seasoned.png",
     "form": "Scroll",
     "displayName": "Wyvern-Skin Vellum (Veteran)"
   },
@@ -2902,7 +2902,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 1600,
-    "icon": "assets/icons/components-binders/dragons-blood-quench_b-grade.png",
+    "icon": "assets/icons/components-binders/dragons-blood-quench_veteran.png",
     "form": "Weapon",
     "displayName": "Dragon's-Blood Quench (Heroic)"
   },
@@ -2914,7 +2914,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 1600,
-    "icon": "assets/icons/components-binders/dragonhide-lining_b-grade.png",
+    "icon": "assets/icons/components-binders/dragonhide-lining_veteran.png",
     "form": "Armor",
     "displayName": "Dragonhide Lining (Heroic)"
   },
@@ -2926,7 +2926,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 1600,
-    "icon": "assets/icons/components-binders/platinum-sigil-setting_b-grade.png",
+    "icon": "assets/icons/components-binders/platinum-sigil-setting_veteran.png",
     "form": "Jewelry",
     "displayName": "Platinum Sigil-Setting (Heroic)"
   },
@@ -2938,7 +2938,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 1600,
-    "icon": "assets/icons/components-binders/moonweave-silk_b-grade.png",
+    "icon": "assets/icons/components-binders/moonweave-silk_veteran.png",
     "form": "Clothing",
     "displayName": "Moonweave Silk (Heroic)"
   },
@@ -2950,7 +2950,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 1600,
-    "icon": "assets/icons/components-binders/dragon-heartstring-core_b-grade.png",
+    "icon": "assets/icons/components-binders/dragon-heartstring-core_veteran.png",
     "form": "Focus",
     "displayName": "Dragon Heartstring Core (Heroic)"
   },
@@ -2962,7 +2962,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 1600,
-    "icon": "assets/icons/components-binders/phoenix-quill-sigils_b-grade.png",
+    "icon": "assets/icons/components-binders/phoenix-quill-sigils_veteran.png",
     "form": "Wondrous",
     "displayName": "Phoenix-Quill Sigils (Heroic)"
   },
@@ -2974,7 +2974,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 50,
-    "icon": "assets/icons/components-vessels/celestial-font-water_b-grade.png",
+    "icon": "assets/icons/components-vessels/celestial-font-water_veteran.png",
     "form": "Potion",
     "displayName": "Celestial Font Water (Heroic)"
   },
@@ -2986,7 +2986,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 50,
-    "icon": "assets/icons/components-vessels/wyvern-oil_b-grade.png",
+    "icon": "assets/icons/components-vessels/wyvern-oil_veteran.png",
     "form": "Oil",
     "displayName": "Wyvern Oil (Heroic)"
   },
@@ -2998,7 +2998,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 50,
-    "icon": "assets/icons/components-vessels/gargoyle-stone-shell_b-grade.png",
+    "icon": "assets/icons/components-vessels/gargoyle-stone-shell_veteran.png",
     "form": "Bomb",
     "displayName": "Gargoyle-Stone Shell (Heroic)"
   },
@@ -3010,7 +3010,7 @@
     "rank": "Heroic",
     "grade": "B",
     "priceGp": 50,
-    "icon": "assets/icons/components-vessels/dragonhide-vellum_b-grade.png",
+    "icon": "assets/icons/components-vessels/dragonhide-vellum_veteran.png",
     "form": "Scroll",
     "displayName": "Dragonhide Vellum (Heroic)"
   },
@@ -3022,7 +3022,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 3200,
-    "icon": "assets/icons/components-binders/adamantine-rune-wire_a-grade.png",
+    "icon": "assets/icons/components-binders/adamantine-rune-wire_heroic.png",
     "form": "Weapon",
     "displayName": "Adamantine Rune-Wire (Legendary)"
   },
@@ -3034,7 +3034,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 3200,
-    "icon": "assets/icons/components-binders/titan-sinew-lacing_a-grade.png",
+    "icon": "assets/icons/components-binders/titan-sinew-lacing_heroic.png",
     "form": "Armor",
     "displayName": "Titan-Sinew Lacing (Legendary)"
   },
@@ -3046,7 +3046,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 3200,
-    "icon": "assets/icons/components-binders/orichalcum-setting_a-grade.png",
+    "icon": "assets/icons/components-binders/orichalcum-setting_heroic.png",
     "form": "Jewelry",
     "displayName": "Orichalcum Setting (Legendary)"
   },
@@ -3058,7 +3058,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 3200,
-    "icon": "assets/icons/components-binders/starlight-weave_a-grade.png",
+    "icon": "assets/icons/components-binders/starlight-weave_heroic.png",
     "form": "Clothing",
     "displayName": "Starlight Weave (Legendary)"
   },
@@ -3070,7 +3070,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 3200,
-    "icon": "assets/icons/components-binders/great-tree-heartwood-core_a-grade.png",
+    "icon": "assets/icons/components-binders/great-tree-heartwood-core_heroic.png",
     "form": "Focus",
     "displayName": "Great Tree Heartwood Core (Legendary)"
   },
@@ -3082,7 +3082,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 3200,
-    "icon": "assets/icons/components-binders/living-gold-sigils_a-grade.png",
+    "icon": "assets/icons/components-binders/living-gold-sigils_heroic.png",
     "form": "Wondrous",
     "displayName": "Living-Gold Sigils (Legendary)"
   },
@@ -3094,7 +3094,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 100,
-    "icon": "assets/icons/components-vessels/water-of-the-first-spring_a-grade.png",
+    "icon": "assets/icons/components-vessels/water-of-the-first-spring_heroic.png",
     "form": "Potion",
     "displayName": "Water of the First Spring (Legendary)"
   },
@@ -3106,7 +3106,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 100,
-    "icon": "assets/icons/components-vessels/dragon-tallow_a-grade.png",
+    "icon": "assets/icons/components-vessels/dragon-tallow_heroic.png",
     "form": "Oil",
     "displayName": "Dragon Tallow (Legendary)"
   },
@@ -3118,7 +3118,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 100,
-    "icon": "assets/icons/components-vessels/adamantine-shell_a-grade.png",
+    "icon": "assets/icons/components-vessels/adamantine-shell_heroic.png",
     "form": "Bomb",
     "displayName": "Adamantine Shell (Legendary)"
   },
@@ -3130,7 +3130,7 @@
     "rank": "Legendary",
     "grade": "A",
     "priceGp": 100,
-    "icon": "assets/icons/components-vessels/gold-leaf-codex-sheet_a-grade.png",
+    "icon": "assets/icons/components-vessels/gold-leaf-codex-sheet_heroic.png",
     "form": "Scroll",
     "displayName": "Gold-Leaf Codex Sheet (Legendary)"
   },
@@ -3142,7 +3142,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/ichor-of-a-fallen-god_s-grade.png",
+    "icon": "assets/icons/components-relics/ichor-of-a-fallen-god_legendary.png",
     "relicRole": "Catalyst",
     "questOnly": true,
     "displayName": "Ichor of a Fallen God (Relic Catalyst)"
@@ -3155,7 +3155,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/ashes-of-a-dead-god_s-grade.png",
+    "icon": "assets/icons/components-relics/ashes-of-a-dead-god_legendary.png",
     "relicRole": "Catalyst",
     "questOnly": true,
     "displayName": "Ashes of a Dead God (Relic Catalyst)"
@@ -3168,7 +3168,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/first-phoenixs-feather_s-grade.png",
+    "icon": "assets/icons/components-relics/first-phoenixs-feather_legendary.png",
     "relicRole": "Catalyst",
     "questOnly": true,
     "displayName": "First Phoenix's Feather (Relic Catalyst)"
@@ -3181,7 +3181,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/scale-of-the-world-serpent_s-grade.png",
+    "icon": "assets/icons/components-relics/scale-of-the-world-serpent_legendary.png",
     "relicRole": "Catalyst",
     "questOnly": true,
     "displayName": "Scale of the World Serpent (Relic Catalyst)"
@@ -3194,7 +3194,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/tear-of-the-sea-god_s-grade.png",
+    "icon": "assets/icons/components-relics/tear-of-the-sea-god_legendary.png",
     "relicRole": "Catalyst",
     "questOnly": true,
     "displayName": "Tear of the Sea God (Relic Catalyst)"
@@ -3207,7 +3207,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 50000,
-    "icon": "assets/icons/components-relics/godtear_s-grade.png",
+    "icon": "assets/icons/components-relics/godtear_legendary.png",
     "relicRole": "Reagent",
     "questOnly": true,
     "displayName": "Godtear (Relic Reagent)"
@@ -3220,7 +3220,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 50000,
-    "icon": "assets/icons/components-relics/heartstone-of-a-titan_s-grade.png",
+    "icon": "assets/icons/components-relics/heartstone-of-a-titan_legendary.png",
     "relicRole": "Reagent",
     "questOnly": true,
     "displayName": "Heartstone of a Titan (Relic Reagent)"
@@ -3233,7 +3233,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 50000,
-    "icon": "assets/icons/components-relics/shard-of-the-celestial-throne_s-grade.png",
+    "icon": "assets/icons/components-relics/shard-of-the-celestial-throne_legendary.png",
     "relicRole": "Reagent",
     "questOnly": true,
     "displayName": "Shard of the Celestial Throne (Relic Reagent)"
@@ -3246,7 +3246,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 50000,
-    "icon": "assets/icons/components-relics/ember-of-the-first-fire_s-grade.png",
+    "icon": "assets/icons/components-relics/ember-of-the-first-fire_legendary.png",
     "relicRole": "Reagent",
     "questOnly": true,
     "displayName": "Ember of the First Fire (Relic Reagent)"
@@ -3259,7 +3259,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/oath-of-the-faithful_s-grade.png",
+    "icon": "assets/icons/components-relics/oath-of-the-faithful_legendary.png",
     "relicRole": "Binder",
     "questOnly": true,
     "displayName": "Oath of the Faithful (Relic Binder)"
@@ -3272,7 +3272,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/chain-link-from-the-prisons_s-grade.png",
+    "icon": "assets/icons/components-relics/chain-link-from-the-prisons_legendary.png",
     "relicRole": "Binder",
     "questOnly": true,
     "displayName": "Chain-Link from the Prisons (Relic Binder)"
@@ -3285,7 +3285,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/thread-of-order_s-grade.png",
+    "icon": "assets/icons/components-relics/thread-of-order_legendary.png",
     "relicRole": "Binder",
     "questOnly": true,
     "displayName": "Thread of Order (Relic Binder)"
@@ -3298,7 +3298,7 @@
     "rank": "Relic",
     "grade": "S",
     "priceGp": 25000,
-    "icon": "assets/icons/components-relics/seal-of-the-nexus_s-grade.png",
+    "icon": "assets/icons/components-relics/seal-of-the-nexus_legendary.png",
     "relicRole": "Binder",
     "questOnly": true,
     "displayName": "Seal of the Nexus (Relic Binder)"
